@@ -1,0 +1,2190 @@
+{
+    "[\"tfidf_only_minibatchkmeans_cluster_id\", \"0\"]": {
+        "category": "Lifestyle & Society",
+        "description": "Cluster covering social issues such as disability, mental health, migration, and cultural topics including music, sports, and film.",
+        "key_topics": [
+            "disability",
+            "mental health",
+            "refugee migration",
+            "music industry",
+            "sports",
+            "film industry"
+        ],
+        "confidence": 0.75
+    },
+    "[\"tfidf_only_minibatchkmeans_cluster_id\", \"1\"]": {
+        "category": "Technology",
+        "description": "News covering developments in cloud computing, software engineering, and DevOps practices.",
+        "key_topics": [
+            "AWS",
+            "cloud migration",
+            "DevOps",
+            "CI/CD",
+            "automation"
+        ],
+        "confidence": 0.97
+    },
+    "[\"tfidf_only_minibatchkmeans_cluster_id\", \"2\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Natural Language Processing",
+            "Computer Vision",
+            "Robotics",
+            "Datasets",
+            "Model Release",
+            "Teleoperated Demonstrations"
+        ],
+        "confidence": 0.92
+    },
+    "[\"tfidf_only_minibatchkmeans_cluster_id\", \"3\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology, scientific research, and data science education.",
+        "key_topics": [
+            "Mobile computing",
+            "Data science",
+            "Machine learning",
+            "Thermodynamics",
+            "Wastewater treatment"
+        ],
+        "confidence": 0.9
+    },
+    "[\"tfidf_only_minibatchkmeans_cluster_id\", \"4\"]": {
+        "category": "Science",
+        "description": "News covering scientific research, discoveries, and technological innovations across biology, chemistry, and environmental science.",
+        "key_topics": [
+            "Black widow spider",
+            "Artificial photosynthesis",
+            "Raspberry Pi",
+            "Free-range egg production",
+            "Workplace stress management"
+        ],
+        "confidence": 0.6
+    },
+    "[\"tfidf_only_minibatchkmeans_cluster_id\", \"5\"]": {
+        "category": "Entertainment & Media",
+        "description": "News covering releases and developments in movies, video games, and streaming entertainment.",
+        "key_topics": [
+            "Video games",
+            "Movies",
+            "Streaming releases",
+            "Console hardware",
+            "Gaming industry"
+        ],
+        "confidence": 0.92
+    },
+    "[\"tfidf_only_minibatchkmeans_cluster_id\", \"6\"]": {
+        "category": "Health",
+        "description": "News covering medical research, disease studies, and health-related treatments.",
+        "key_topics": [
+            "smoking",
+            "skin cancer",
+            "ADHD",
+            "diabetes diet",
+            "gene discovery",
+            "cancer screening"
+        ],
+        "confidence": 0.98
+    },
+    "[\"tfidf_only_minibatchkmeans_cluster_id\", \"7\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology, including web and mobile applications, AI language models, digital payment services, and related privacy concerns.",
+        "key_topics": [
+            "Web application development",
+            "Mobile application updates",
+            "Artificial intelligence language models",
+            "Digital payment services",
+            "Data privacy"
+        ],
+        "confidence": 0.99
+    },
+    "[\"tfidf_only_minibatchkmeans_cluster_id\", \"8\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Generative AI",
+            "Fintech",
+            "Linux productivity apps",
+            "AI agents",
+            "SAP AI",
+            "AI integration"
+        ],
+        "confidence": 0.97
+    },
+    "[\"tfidf_only_minibatchkmeans_cluster_id\", \"9\"]": {
+        "category": "Technology",
+        "description": "News covering developments in consumer electronics and hardware innovations.",
+        "key_topics": [
+            "portable audio devices",
+            "2-in-1 laptops",
+            "vitamin-infused wearable clothing",
+            "smartphone camera technology",
+            "high-density hard drives"
+        ],
+        "confidence": 0.92
+    },
+    "[\"tfidf_only_minibatchkmeans_cluster_id\", \"10\"]": {
+        "category": "Technology",
+        "description": "News covering developments in consumer electronics, software, and digital platforms.",
+        "key_topics": [
+            "Apple G5",
+            "Xbox 360",
+            "Mac mini",
+            "Withings cardio check-up",
+            "Snapchat Spotlight"
+        ],
+        "confidence": 0.9
+    },
+    "[\"tfidf_only_minibatchkmeans_cluster_id\", \"11\"]": {
+        "category": "Technology",
+        "description": "News about digital design, web development tools, and related technologies.",
+        "key_topics": [
+            "web design",
+            "responsive development",
+            "color theory"
+        ],
+        "confidence": 0.93
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_687629_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation, including software, cloud services, mobile updates, and development tools.",
+        "key_topics": [
+            "Online auction platform",
+            "AI customer support",
+            "Mobile OS update",
+            "Git version control",
+            "Sustainability debate"
+        ],
+        "confidence": 0.98
+    },
+    "[\"tfidf_only_hierarchical_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering advancements in digital infrastructure, networking, and cybersecurity solutions.",
+        "key_topics": [
+            "Data Centers",
+            "Edge Computing",
+            "Live Video Streaming",
+            "Post-Quantum Cryptography",
+            "DDoS Protection"
+        ],
+        "confidence": 0.95
+    },
+    "[\"tfidf_only_hierarchical_cluster_id\", \"2\"]": {
+        "category": "Technology",
+        "description": "Articles focused on web design, digital development, and design education.",
+        "key_topics": [
+            "web design",
+            "responsive design",
+            "Django authentication",
+            "design education",
+            "digital marketing",
+            "design criticism",
+            "user models"
+        ],
+        "confidence": 0.98
+    },
+    "[\"tfidf_only_hierarchical_cluster_id\", \"3\"]": {
+        "category": "Entertainment & Media",
+        "description": "News covering new releases and developments in the entertainment industry, including video games, streaming series, and related media products.",
+        "key_topics": [
+            "Video Games",
+            "Streaming Series",
+            "Game Releases",
+            "RPG",
+            "Action Games",
+            "Console Gaming"
+        ],
+        "confidence": 0.98
+    },
+    "[\"tfidf_only_hierarchical_cluster_id\", \"4\"]": {
+        "category": "Technology",
+        "description": "News focused on software development practices, DevOps tooling, and cloud deployment technologies.",
+        "key_topics": [
+            "Continuous Integration",
+            "DevOps",
+            "GitLab",
+            "Cloud Deployment",
+            "Automated Testing"
+        ],
+        "confidence": 0.97
+    },
+    "[\"tfidf_only_hierarchical_cluster_id\", \"5\"]": {
+        "category": "Health",
+        "description": "News covering medical research, health studies, and related topics.",
+        "key_topics": [
+            "placebo effect",
+            "breast-feeding",
+            "cognitive decline",
+            "radiation exposure"
+        ],
+        "confidence": 0.95
+    },
+    "[\"tfidf_only_hierarchical_cluster_id\", \"6\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation, focusing on AWS cloud services and related tools.",
+        "key_topics": [
+            "AWS IAM",
+            "AWS Fargate",
+            "VPC endpoints",
+            "G-Cloud UK procurement",
+            "AWS Quick",
+            "Trusted Advisor"
+        ],
+        "confidence": 0.99
+    },
+    "[\"tfidf_only_hierarchical_cluster_id\", \"7\"]": {
+        "category": "Technology",
+        "description": "News covering developments in machine learning, natural language processing, and related infrastructure",
+        "key_topics": [
+            "Machine Learning",
+            "Natural Language Processing",
+            "Model Training",
+            "Inference Optimization",
+            "Kubernetes"
+        ],
+        "confidence": 0.98
+    },
+    "[\"tfidf_only_hierarchical_cluster_id\", \"8\"]": {
+        "category": "Technology",
+        "description": "News covering research, applications, and educational resources related to artificial intelligence, machine learning, and related computational fields.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Computer Vision",
+            "Data Science Education",
+            "Self-supervised Learning",
+            "Neural Networks"
+        ],
+        "confidence": 0.99
+    },
+    "[\"tfidf_only_hierarchical_cluster_id\", \"9\"]": {
+        "category": "Science",
+        "description": "Articles covering scientific research and studies, including astronomy, climate science, and related environmental investigations.",
+        "key_topics": [
+            "Astronomy",
+            "Atmospheric CO2",
+            "Climate modeling",
+            "High Elevation Antarctic Telescope",
+            "Human metabolic CO2 production"
+        ],
+        "confidence": 0.75
+    },
+    "[\"tfidf_only_hierarchical_cluster_id\", \"10\"]": {
+        "category": "Technology",
+        "description": "News covering advancements in software interfaces, AI agents, and hardware integration for creative and developer tools.",
+        "key_topics": [
+            "Disposable user interfaces",
+            "AI coding agents",
+            "OpenAI GPT models",
+            "Anthropic AI auditing",
+            "NVIDIA Omniverse"
+        ],
+        "confidence": 0.98
+    },
+    "[\"tfidf_only_hierarchical_cluster_id\", \"11\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Wearable technology",
+            "Cybersecurity",
+            "Cloud computing",
+            "Digital entertainment"
+        ],
+        "confidence": 0.95
+    },
+    "[\"semantic_only_minibatchkmeans_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Machine Learning",
+            "Data Science",
+            "Open-Source Software",
+            "Python",
+            "GitHub Actions"
+        ],
+        "confidence": 0.98
+    },
+    "[\"semantic_only_minibatchkmeans_cluster_id\", \"1\"]": {
+        "category": "Entertainment & Media",
+        "description": "The cluster focuses on cultural and artistic content, including interviews with writers and performers, discussions of music and video games, and reviews of films and art exhibitions.",
+        "key_topics": [
+            "Music",
+            "Video Games",
+            "Comedy",
+            "Film",
+            "Art Exhibitions"
+        ],
+        "confidence": 0.85
+    },
+    "[\"semantic_only_minibatchkmeans_cluster_id\", \"2\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Machine learning",
+            "Neuroprosthetics",
+            "GPU acceleration",
+            "CPU compatibility",
+            "Robotics"
+        ],
+        "confidence": 0.93
+    },
+    "[\"semantic_only_minibatchkmeans_cluster_id\", \"3\"]": {
+        "category": "Technology",
+        "description": "News covering advances in autonomous transportation and enterprise artificial intelligence adoption and security.",
+        "key_topics": [
+            "autonomous vehicles",
+            "AI agents",
+            "cybersecurity",
+            "cloud AI services",
+            "enterprise AI integration"
+        ],
+        "confidence": 0.97
+    },
+    "[\"semantic_only_minibatchkmeans_cluster_id\", \"4\"]": {
+        "category": "Technology",
+        "description": "News covering developments in cloud computing and related services across various sectors.",
+        "key_topics": [
+            "AWS",
+            "cloud computing",
+            "data management",
+            "security",
+            "healthcare IT"
+        ],
+        "confidence": 0.97
+    },
+    "[\"semantic_only_minibatchkmeans_cluster_id\", \"5\"]": {
+        "category": "Health",
+        "description": "News covering medical research on disease mechanisms, genetics, and therapeutic prospects.",
+        "key_topics": [
+            "myotonic dystrophy",
+            "sensory integration",
+            "stress hormones",
+            "CFTR mutation",
+            "brain genetics"
+        ],
+        "confidence": 0.96
+    },
+    "[\"semantic_only_minibatchkmeans_cluster_id\", \"6\"]": {
+        "category": "Technology",
+        "description": "News covering user experience, web design, and digital creativity topics.",
+        "key_topics": [
+            "User Experience",
+            "Web Design",
+            "Digital Photography",
+            "Design Strategy",
+            "Creative Design"
+        ],
+        "confidence": 0.9
+    },
+    "[\"semantic_only_minibatchkmeans_cluster_id\", \"8\"]": {
+        "category": "Technology",
+        "description": "News covering advancements in software development practices, automation, and sustainability within DevOps and CI/CD environments.",
+        "key_topics": [
+            "DevOps",
+            "CI/CD",
+            "Automation",
+            "Carbon footprint measurement",
+            "Security alert handling"
+        ],
+        "confidence": 0.93
+    },
+    "[\"semantic_only_minibatchkmeans_cluster_id\", \"9\"]": {
+        "category": "Technology",
+        "description": "News focusing on developments in consumer electronics, software applications, and hardware innovations.",
+        "key_topics": [
+            "Video streaming applications",
+            "Smartphone patent licensing",
+            "Portable media accessories",
+            "Linux distributions",
+            "Commercial aircraft technology"
+        ],
+        "confidence": 0.92
+    },
+    "[\"semantic_only_minibatchkmeans_cluster_id\", \"10\"]": {
+        "category": "Technology",
+        "description": "Coverage of technology initiatives, digital infrastructure, and cybersecurity developments.",
+        "key_topics": [
+            "Open Source",
+            "SCADA Security",
+            "Cloud Computing",
+            "Digital Public Goods",
+            "Cybersecurity"
+        ],
+        "confidence": 0.92
+    },
+    "[\"semantic_only_minibatchkmeans_cluster_id\", \"11\"]": {
+        "category": "Technology",
+        "description": "News covering advancements and best practices in web development technologies, programming languages, and related tools.",
+        "key_topics": [
+            "Battery Status API",
+            "JavaScript performance optimization",
+            "CSS Grid Layout",
+            "Node.js",
+            "MongoDB"
+        ],
+        "confidence": 0.99
+    },
+    "[\"semantic_only_dbscan_min5_eps0_649111_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News focused on digital technologies, cloud services, AI applications, and software development practices.",
+        "key_topics": [
+            "AWS Skill Builder",
+            "AI-driven conversation analytics",
+            "Continuous Integration",
+            "LinkedIn Business accounts",
+            "Unemployment data in China"
+        ],
+        "confidence": 0.92
+    },
+    "[\"semantic_only_hierarchical_cluster_id\", \"0\"]": {
+        "category": "Entertainment & Media",
+        "description": "Audio programs ranging from sports commentary and comedic satire to documentary storytelling, all presented in a media‑focused format.",
+        "key_topics": [
+            "cricket",
+            "climate change",
+            "satire",
+            "race relations",
+            "historical events"
+        ],
+        "confidence": 0.8
+    },
+    "[\"semantic_only_hierarchical_cluster_id\", \"1\"]": {
+        "category": "Health",
+        "description": "News covering medical research, treatments, and health-related studies.",
+        "key_topics": [
+            "stem cells",
+            "regenerative medicine",
+            "coffee health benefits",
+            "antigen microarrays",
+            "autoimmune disease"
+        ],
+        "confidence": 0.92
+    },
+    "[\"semantic_only_hierarchical_cluster_id\", \"2\"]": {
+        "category": "Technology",
+        "description": "News covering advancements and applications of artificial intelligence and related technologies.",
+        "key_topics": [
+            "AI implementation",
+            "GPT-4o platform",
+            "Open-source African language dataset",
+            "Machine learning trends",
+            "Automation of customer service"
+        ],
+        "confidence": 0.98
+    },
+    "[\"semantic_only_hierarchical_cluster_id\", \"3\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Open-source language models",
+            "Model quantization",
+            "Datasets for model evaluation",
+            "Spatial reasoning benchmarks",
+            "Lightweight Linux distributions"
+        ],
+        "confidence": 0.97
+    },
+    "[\"semantic_only_hierarchical_cluster_id\", \"4\"]": {
+        "category": "Technology",
+        "description": "News covering developments in cloud computing, enterprise services, and technology infrastructure.",
+        "key_topics": [
+            "AWS",
+            "cloud services",
+            "SaaS",
+            "data security",
+            "search analytics"
+        ],
+        "confidence": 0.98
+    },
+    "[\"semantic_only_hierarchical_cluster_id\", \"5\"]": {
+        "category": "Education",
+        "description": "News covering educational resources, programs, and career development in data science and analytics.",
+        "key_topics": [
+            "Data Science",
+            "Machine Learning",
+            "Online Courses",
+            "Career Development",
+            "Graduate Programs",
+            "Certification"
+        ],
+        "confidence": 0.95
+    },
+    "[\"semantic_only_hierarchical_cluster_id\", \"6\"]": {
+        "category": "Technology",
+        "description": "Updates and releases for the GitLab platform, highlighting new AI features, DevSecOps enhancements, and user interface improvements.",
+        "key_topics": [
+            "GitLab",
+            "AI integration",
+            "DevSecOps",
+            "CI/CD",
+            "code reviews"
+        ],
+        "confidence": 0.99
+    },
+    "[\"semantic_only_hierarchical_cluster_id\", \"7\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "User Experience",
+            "Web Design",
+            "React Native",
+            "Browser Security",
+            "UI Development"
+        ],
+        "confidence": 0.96
+    },
+    "[\"semantic_only_hierarchical_cluster_id\", \"8\"]": {
+        "category": "Technology",
+        "description": "Cluster covers advances and regulatory discussions in artificial intelligence across health, finance, software development, immersive media, and industry applications.",
+        "key_topics": [
+            "AI regulation in healthcare",
+            "ChatGPT finance automation",
+            "PyTorch 2.8 release",
+            "immersive media empathy",
+            "NVIDIA AI assistants"
+        ],
+        "confidence": 0.97
+    },
+    "[\"semantic_only_hierarchical_cluster_id\", \"9\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Product portfolio management",
+            "Artificial Intelligence leadership",
+            "Autonomous nanorobotics",
+            "Social media memorialization",
+            "Chemical communication in biology"
+        ],
+        "confidence": 0.85
+    },
+    "[\"semantic_only_hierarchical_cluster_id\", \"10\"]": {
+        "category": "Technology",
+        "description": "News covering updates and features in cloud services, developer tools, and digital security.",
+        "key_topics": [
+            "Amazon OpenSearch Service",
+            "Cloudflare Connect",
+            "dash.cloudflare.com",
+            "Xfinity DIY home security",
+            "GitHub organization invitations"
+        ],
+        "confidence": 0.97
+    },
+    "[\"semantic_only_hierarchical_cluster_id\", \"11\"]": {
+        "category": "Technology",
+        "description": "News covering developments in consumer electronics and technology products.",
+        "key_topics": [
+            "Apple Watch",
+            "Sonos speaker",
+            "Shokz headphones",
+            "e-commerce holiday sales"
+        ],
+        "confidence": 0.92
+    },
+    "[\"hybrid_minibatchkmeans_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Windows security updates",
+            "air traffic control infrastructure",
+            "quantitative trading research",
+            "GitHub API changes",
+            "RFID retail technology"
+        ],
+        "confidence": 0.92
+    },
+    "[\"hybrid_minibatchkmeans_cluster_id\", \"1\"]": {
+        "category": "Technology",
+        "description": "News covering recent advancements and features in digital technology, software, and user privacy tools.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Cloud Connectivity",
+            "Parental Controls",
+            "Low-Emission Zones",
+            "VPN",
+            "Proxy"
+        ],
+        "confidence": 0.98
+    },
+    "[\"hybrid_minibatchkmeans_cluster_id\", \"2\"]": {
+        "category": "Health",
+        "description": "News covering health and medical research, including mental health, disease treatments, and related studies.",
+        "key_topics": [
+            "anxiety",
+            "depression",
+            "restless legs syndrome",
+            "ADHD",
+            "bacteriophage therapy",
+            "antibiotic resistance",
+            "mental health research"
+        ],
+        "confidence": 0.93
+    },
+    "[\"hybrid_minibatchkmeans_cluster_id\", \"3\"]": {
+        "category": "Technology",
+        "description": "News covering developments in datasets and machine learning models across diverse domains such as speech, conversation, aviation, and meteorology.",
+        "key_topics": [
+            "datasets",
+            "speech recognition",
+            "chatbot training",
+            "aviation telemetry",
+            "hail classification"
+        ],
+        "confidence": 0.98
+    },
+    "[\"hybrid_minibatchkmeans_cluster_id\", \"4\"]": {
+        "category": "Technology",
+        "description": "A cluster of podcasts that explore how digital technology and innovation shape culture, information preservation, and the future of professional practices.",
+        "key_topics": [
+            "Internet Archive",
+            "AI in medicine",
+            "digital preservation",
+            "robotics",
+            "digital libraries"
+        ],
+        "confidence": 0.78
+    },
+    "[\"hybrid_minibatchkmeans_cluster_id\", \"5\"]": {
+        "category": "Technology",
+        "description": "News covering developments in consumer electronics, mobile communications, and emerging technologies such as AI and autonomous systems.",
+        "key_topics": [
+            "Mobile carriers and plans",
+            "Consumer electronics devices",
+            "Artificial intelligence",
+            "Autonomous vehicles",
+            "Audio technology"
+        ],
+        "confidence": 0.95
+    },
+    "[\"hybrid_minibatchkmeans_cluster_id\", \"6\"]": {
+        "category": "Technology",
+        "description": "News focused on software development tools, DevOps platforms, and programming resources.",
+        "key_topics": [
+            "GitLab DevOps Platform",
+            "Python Documentation",
+            "Service-Oriented Architecture",
+            "Linux Project Management Apps",
+            "SMB Tool Consolidation"
+        ],
+        "confidence": 0.92
+    },
+    "[\"hybrid_minibatchkmeans_cluster_id\", \"7\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation, focusing on data science, AI and software tools.",
+        "key_topics": [
+            "Data Science",
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Data Engineering",
+            "Python Libraries",
+            "AI Assistants"
+        ],
+        "confidence": 0.95
+    },
+    "[\"hybrid_minibatchkmeans_cluster_id\", \"9\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital infrastructure, including cloud services, data storage, and security.",
+        "key_topics": [
+            "cloud computing",
+            "data storage",
+            "security vulnerabilities",
+            "AWS services",
+            "infrastructure as a service"
+        ],
+        "confidence": 0.97
+    },
+    "[\"hybrid_minibatchkmeans_cluster_id\", \"10\"]": {
+        "category": "Technology",
+        "description": "News focusing on web development tools, browser technologies, and developer resources.",
+        "key_topics": [
+            "web accessibility",
+            "browser extensions",
+            "data science in the browser",
+            "software development",
+            "open-source projects"
+        ],
+        "confidence": 0.97
+    },
+    "[\"hybrid_minibatchkmeans_cluster_id\", \"11\"]": {
+        "category": "Technology",
+        "description": "Content focusing on digital design tools, creative software, and the application of technology to visual arts and interactive experiences.",
+        "key_topics": [
+            "Photoshop",
+            "illustration",
+            "digital design",
+            "outdoor play technology",
+            "design guidelines"
+        ],
+        "confidence": 0.92
+    },
+    "[\"hybrid_dbscan_min5_eps0_639429_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology, digital platforms, and software practices.",
+        "key_topics": [
+            "Cloud Training",
+            "AI‑Driven Empathy Coaching",
+            "LinkedIn Business Features",
+            "Continuous Integration",
+            "Chinese Unemployment Trends"
+        ],
+        "confidence": 0.92
+    },
+    "[\"hybrid_hierarchical_cluster_id\", \"0\"]": {
+        "category": "Sports",
+        "description": "News covering sports events and related discussions.",
+        "key_topics": [
+            "football",
+            "world cup",
+            "broadcast",
+            "sports commentary",
+            "athlete career"
+        ],
+        "confidence": 0.85
+    },
+    "[\"hybrid_hierarchical_cluster_id\", \"1\"]": {
+        "category": "Technology",
+        "description": "News covering developments in software engineering tools, DevSecOps, GitOps, and AI-driven automation within the GitLab ecosystem.",
+        "key_topics": [
+            "GitOps",
+            "DevSecOps",
+            "GitLab",
+            "AI Agent Platform",
+            "Compliance Standards",
+            "Security Automation",
+            "Kubernetes"
+        ],
+        "confidence": 0.95
+    },
+    "[\"hybrid_hierarchical_cluster_id\", \"2\"]": {
+        "category": "Technology",
+        "description": "The cluster covers recent developments and updates related to consumer electronic hardware, particularly gaming consoles, VR headsets, and portable charging solutions.",
+        "key_topics": [
+            "Gaming Hardware",
+            "Virtual Reality",
+            "Portable Solar Charger",
+            "Console Industry",
+            "Hardware Teardown"
+        ],
+        "confidence": 0.93
+    },
+    "[\"hybrid_hierarchical_cluster_id\", \"3\"]": {
+        "category": "Technology",
+        "description": "News covering developments in cloud computing, AWS services, and related technology.",
+        "key_topics": [
+            "Cloud services",
+            "AWS",
+            "Security",
+            "Cost management",
+            "Virtual desktops"
+        ],
+        "confidence": 0.98
+    },
+    "[\"hybrid_hierarchical_cluster_id\", \"4\"]": {
+        "category": "Technology",
+        "description": "News covering advances in artificial intelligence, natural language processing, and machine learning techniques applied to language translation, predictive analytics, and data modeling.",
+        "key_topics": [
+            "Machine Translation",
+            "Natural Language Processing",
+            "Deep Learning",
+            "Predictive Maintenance",
+            "Quantile Regression"
+        ],
+        "confidence": 0.98
+    },
+    "[\"hybrid_hierarchical_cluster_id\", \"5\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology related to machine learning models, datasets, and open‑source AI tools.",
+        "key_topics": [
+            "Machine Learning Models",
+            "Datasets",
+            "Open‑Source AI",
+            "Computer Vision",
+            "Natural Language Processing"
+        ],
+        "confidence": 0.93
+    },
+    "[\"hybrid_hierarchical_cluster_id\", \"6\"]": {
+        "category": "Politics",
+        "description": "News focusing on political developments, electoral processes, and legal controversies across various contexts.",
+        "key_topics": [
+            "Mexican elections",
+            "TikTok political campaigns",
+            "electoral authority censorship",
+            "AI music copyright lawsuit",
+            "Hamas-Fatah reconciliation"
+        ],
+        "confidence": 0.9
+    },
+    "[\"hybrid_hierarchical_cluster_id\", \"7\"]": {
+        "category": "Technology",
+        "description": "Articles focused on web development practices, front-end technologies, and user experience design.",
+        "key_topics": [
+            "CSS",
+            "Front-End Development",
+            "User Experience",
+            "Web Privacy",
+            "Design Tools"
+        ],
+        "confidence": 0.97
+    },
+    "[\"hybrid_hierarchical_cluster_id\", \"8\"]": {
+        "category": "Technology",
+        "description": "News covering developments in consumer electronics, mobile devices, and personal computing technology.",
+        "key_topics": [
+            "Consumer electronics",
+            "Mobile devices",
+            "Smartphones",
+            "Laptops",
+            "Bluetooth",
+            "Battery life"
+        ],
+        "confidence": 0.92
+    },
+    "[\"hybrid_hierarchical_cluster_id\", \"9\"]": {
+        "category": "Science",
+        "description": "Research and discoveries in biological and genetic sciences.",
+        "key_topics": [
+            "fly attractant",
+            "mammalian cargo transport",
+            "hidden genetic variants",
+            "tick saliva proteins",
+            "Lyme disease vaccine"
+        ],
+        "confidence": 0.98
+    },
+    "[\"hybrid_hierarchical_cluster_id\", \"10\"]": {
+        "category": "Technology",
+        "description": "Coverage of recent software and cloud innovations, open‑source policy changes, and digital transformation initiatives.",
+        "key_topics": [
+            "AI planning agent",
+            "GitLab platform",
+            "GitHub Actions Node migration",
+            "open‑source law",
+            "cloud partner network",
+            "IoT data lake"
+        ],
+        "confidence": 0.97
+    },
+    "[\"hybrid_hierarchical_cluster_id\", \"11\"]": {
+        "category": "Technology",
+        "description": "News covering advances and applications in machine learning, deep learning, and AI technologies.",
+        "key_topics": [
+            "Machine Learning",
+            "Deep Learning",
+            "Artificial Intelligence",
+            "Model Fine-Tuning",
+            "OpenAI",
+            "Cybersecurity"
+        ],
+        "confidence": 0.97
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Software Development",
+            "Cybersecurity",
+            "Digital Payments",
+            "Data Management",
+            "Content Strategy"
+        ],
+        "confidence": 0.93,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"1\"]": {
+        "category": "Technology",
+        "description": "News covering legal disputes and intellectual property issues within the technology sector.",
+        "key_topics": [
+            "Trade Secrets",
+            "Artificial Intelligence",
+            "Legal Disputes",
+            "Intellectual Property",
+            "Tech Industry Competition"
+        ],
+        "confidence": 0.9,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"2\"]": {
+        "category": "Technology",
+        "description": "News covering Meta’s advancements in virtual and augmented reality platforms and associated social and gaming applications.",
+        "key_topics": [
+            "Virtual Reality",
+            "Augmented Reality",
+            "Meta Platforms",
+            "Social Apps",
+            "Gaming"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"3\"]": {
+        "category": "Technology",
+        "description": "News about new AI models and advancements in artificial intelligence technology.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "AI Models",
+            "Automation",
+            "Cost Efficiency"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"4\"]": {
+        "category": "Technology",
+        "description": "News covering initiatives that advance artificial intelligence research and development.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Open-source Projects",
+            "AI Scholarships and Education",
+            "AI Funding and Grants",
+            "AI Applications in Archaeology"
+        ],
+        "confidence": 0.95,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"5\"]": {
+        "category": "Technology",
+        "description": "News about advances in artificial intelligence and deep learning frameworks, focusing on research and education.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Deep Learning",
+            "PyTorch",
+            "Machine Learning",
+            "OpenAI",
+            "Research",
+            "Education"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"6\"]": {
+        "category": "Technology",
+        "description": "Coverage of enterprise adoption of AI technologies in business contexts.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Enterprise AI",
+            "ChatGPT",
+            "Business Automation",
+            "Productivity Gains"
+        ],
+        "confidence": 0.99,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"7\"]": {
+        "category": "Technology",
+        "description": "News covering mobile network performance, 5G technology, and internet connectivity.",
+        "key_topics": [
+            "5G connectivity",
+            "mobile carriers",
+            "network performance",
+            "internet speed",
+            "IoT adoption"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"8\"]": {
+        "category": "Technology",
+        "description": "News focused on mobile phone security measures, hacking prevention, and related tech safeguards.",
+        "key_topics": [
+            "Mobile security",
+            "SIM swapping protection",
+            "Password management",
+            "NSA security guidelines"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"9\"]": {
+        "category": "Technology",
+        "description": "News focusing on mobile device security, app privacy settings, and malware threats.",
+        "key_topics": [
+            "Smartphone privacy",
+            "App permissions",
+            "Spyware",
+            "Malware",
+            "Security best practices"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"10\"]": {
+        "category": "Technology",
+        "description": "Coverage of AI agent technologies, open-source frameworks, and memory systems for autonomous agents.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Open-source AI Frameworks",
+            "AI Agents",
+            "Memory Systems",
+            "LLM Integration"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"11\"]": {
+        "category": "Technology",
+        "description": "News covering installation and deployment options for software platforms.",
+        "key_topics": [
+            "GitLab",
+            "self‑managed installation",
+            "cloud platforms",
+            "SaaS",
+            "Kubernetes"
+        ],
+        "confidence": 0.99,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"12\"]": {
+        "category": "Technology",
+        "description": "Coverage of GitLab’s partner ecosystem, including cloud and AI tool integrations that enhance DevSecOps workflows.",
+        "key_topics": [
+            "GitLab",
+            "DevSecOps",
+            "Cloud Integration",
+            "AI-Powered Code Review",
+            "Security Tools"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"13\"]": {
+        "category": "Technology",
+        "description": "Articles discuss using Git Bash on Windows for command-line Git and Bash command usage, including installation and basic commands.",
+        "key_topics": [
+            "Version Control",
+            "Command Line Interface",
+            "Git",
+            "Windows Development",
+            "Shell Emulation"
+        ],
+        "confidence": 0.99,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"14\"]": {
+        "category": "Technology",
+        "description": "News about software development tools and platform enhancements.",
+        "key_topics": [
+            "GitLab",
+            "Embedded Views",
+            "GitLab Query Language (GLQL)",
+            "Work Tracking",
+            "Jira Migration"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"15\"]": {
+        "category": "Technology",
+        "description": "Articles focus on Git version control practices, command usage, workflow optimization, and related container orchestration concepts like Kubernetes.",
+        "key_topics": [
+            "Git",
+            "Version Control",
+            "Git Workflows",
+            "Kubernetes",
+            "Container Orchestration"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"16\"]": {
+        "category": "Technology",
+        "description": "News about quantum computing services and research in the cloud.",
+        "key_topics": [
+            "Quantum computing",
+            "Cloud services",
+            "Hardware",
+            "Hybrid algorithms",
+            "SDK"
+        ],
+        "confidence": 0.99,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"17\"]": {
+        "category": "Technology",
+        "description": "News covering the use of cloud technology to support video game development, deployment, and player experience.",
+        "key_topics": [
+            "Cloud computing",
+            "Game development",
+            "Gaming infrastructure",
+            "Machine learning",
+            "Player analytics",
+            "Game streaming"
+        ],
+        "confidence": 0.99,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"18\"]": {
+        "category": "Technology",
+        "description": "News covering the adoption and implementation of Amazon's Just Walk Out technology across various sectors.",
+        "key_topics": [
+            "Checkout-free retail",
+            "Computer vision",
+            "RFID",
+            "Autonomous shopping",
+            "Operational efficiency"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"19\"]": {
+        "category": "Business & Finance",
+        "description": "News covering Amazon’s vendor agreements, compliance requirements, and related policies.",
+        "key_topics": [
+            "Vendor agreements",
+            "Compliance requirements",
+            "Insurance",
+            "Personnel suitability",
+            "Legal jurisdiction"
+        ],
+        "confidence": 0.92,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"20\"]": {
+        "category": "Technology",
+        "description": "News about AWS Open Data programs facilitating cloud-based data sharing and storage for researchers and developers.",
+        "key_topics": [
+            "Cloud Computing",
+            "Data Sharing",
+            "Open Data",
+            "AWS",
+            "Data Governance"
+        ],
+        "confidence": 0.99,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"21\"]": {
+        "category": "Technology",
+        "description": "News about AI-powered tools that streamline business processes and data analysis.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Business Process Automation",
+            "Data Analytics",
+            "CRM Automation",
+            "HR Automation"
+        ],
+        "confidence": 0.96,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"22\"]": {
+        "category": "Technology",
+        "description": "Software development practices and tools that improve code quality, testing, and maintenance.",
+        "key_topics": [
+            "Code Quality",
+            "Unit Testing",
+            "Code Refactoring",
+            "Debugging",
+            "AWS Development Tools"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"23\"]": {
+        "category": "Technology",
+        "description": "News about cloud security enhancements and data protection features in cloud services.",
+        "key_topics": [
+            "Cloud Security",
+            "Data Loss Prevention",
+            "Cloudflare One",
+            "AWS",
+            "GCP"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"24\"]": {
+        "category": "Technology",
+        "description": "News about cloud storage solutions eliminating egress fees.",
+        "key_topics": [
+            "Cloud Storage",
+            "Object Storage",
+            "S3 Compatibility",
+            "Data Migration",
+            "Cost Optimization",
+            "Cloudflare R2"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"25\"]": {
+        "category": "Technology",
+        "description": "News covering advances in web technologies, APIs, and developer tools.",
+        "key_topics": [
+            "WebXR API",
+            "JavaScript ES6",
+            "WebRTC",
+            "Mozilla development",
+            "Web developer tools"
+        ],
+        "confidence": 0.99,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"26\"]": {
+        "category": "Technology",
+        "description": "News about advances in AI and computer vision using TensorFlow.js and MediaPipe for real‑time pose and object detection on web and mobile platforms.",
+        "key_topics": [
+            "Machine Learning",
+            "Computer Vision",
+            "Web Development"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"27\"]": {
+        "category": "Technology",
+        "description": "Coverage of modern data infrastructure technologies, including distributed databases, messaging systems, and search engines.",
+        "key_topics": [
+            "Distributed Databases",
+            "Messaging Systems",
+            "Data Pipelines",
+            "Search Engines",
+            "Container Orchestration"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"28\"]": {
+        "category": "Technology",
+        "description": "News focusing on artificial intelligence, synthetic data, and ongoing maintenance practices in AI systems.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Synthetic Data",
+            "AI Maintenance",
+            "Model Training",
+            "Data Drift",
+            "AI Governance"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"29\"]": {
+        "category": "Technology",
+        "description": "News covering advances in data management, distributed storage, and system performance optimization.",
+        "key_topics": [
+            "Data caching",
+            "Distributed storage systems",
+            "Performance optimization",
+            "Cloud data warehouses",
+            "System diagnosis"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"30\"]": {
+        "category": "Technology",
+        "description": "News focusing on advanced hardware and software security research, including defenses against side‑channel and speculative execution attacks.",
+        "key_topics": [
+            "Hardware security",
+            "Side‑channel attacks",
+            "Speculative execution defenses",
+            "Formal verification",
+            "Secure hardware wallets"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"31\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Algorithms & Complexity",
+            "Robotics & Automation",
+            "Computer Vision & Sensor Systems",
+            "3D Modeling & Simulation",
+            "Brain Networks & Neural Modeling",
+            "Traffic Optimization & Mobility"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"32\"]": {
+        "category": "Technology",
+        "description": "News on AI model optimization and inference on NVIDIA GPUs.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Deep Learning",
+            "GPU Computing",
+            "Inference Optimization",
+            "NVIDIA"
+        ],
+        "confidence": 0.93,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"33\"]": {
+        "category": "Technology",
+        "description": "News focused on software development practices, cloud services, and organizational aspects of tech teams.",
+        "key_topics": [
+            "Cloud Computing",
+            "Scalable Architecture",
+            "Microservices Migration",
+            "Software Estimation",
+            "Team Management"
+        ],
+        "confidence": 0.95,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"34\"]": {
+        "category": "Technology",
+        "description": "News covering developments in consumer technology and AI-powered voice assistants.",
+        "key_topics": [
+            "Voice Assistants",
+            "Smart Home Integration",
+            "Artificial Intelligence",
+            "User Privacy",
+            "Subscription Services"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"35\"]": {
+        "category": "Technology",
+        "description": "News about new artificial intelligence tools and platforms that enhance productivity and creativity across various sectors.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Education Technology",
+            "Creative AI",
+            "Freelancing Platforms",
+            "AI Assistants"
+        ],
+        "confidence": 0.96,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"36\"]": {
+        "category": "Technology",
+        "description": "Legal disputes over the use of copyrighted music and literature in training AI models.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Copyright law",
+            "Music industry",
+            "AI training data",
+            "Legal disputes"
+        ],
+        "confidence": 0.92,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"37\"]": {
+        "category": "Technology",
+        "description": "News covering robotics competitions and autonomous vehicle challenges.",
+        "key_topics": [
+            "Robotics",
+            "Automation",
+            "Artificial Intelligence",
+            "Competitions",
+            "Autonomous Vehicles"
+        ],
+        "confidence": 0.93,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"38\"]": {
+        "category": "Technology",
+        "description": "News covering advancements in personal and corporate security technologies, such as GPS-enabled phones and safety devices.",
+        "key_topics": [
+            "Mobile security",
+            "GPS tracking",
+            "Personal safety devices",
+            "Cybersecurity",
+            "Wearable technology"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"39\"]": {
+        "category": "Technology",
+        "description": "News covering advances in robotics and security technology.",
+        "key_topics": [
+            "Robotics",
+            "Security Systems",
+            "Unmanned Vehicles",
+            "Surveillance Technology",
+            "Military Technology"
+        ],
+        "confidence": 0.92,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"40\"]": {
+        "category": "Technology",
+        "description": "News covering advancements in mobile and wireless technologies and their applications.",
+        "key_topics": [
+            "Mobile communication",
+            "Mesh networking",
+            "Traffic monitoring",
+            "Location privacy",
+            "Driving behavior tracking",
+            "Motion input devices"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"41\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Education Technology",
+            "Learning Platforms"
+        ],
+        "confidence": 0.8,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"42\"]": {
+        "category": "Technology",
+        "description": "Articles focus on personal computer security and privacy measures, such as home surveillance setups, biometric authentication, hardware security keys, system settings to prevent malware, and password backup and encryption.",
+        "key_topics": [
+            "Personal Computer Security",
+            "Biometric Authentication",
+            "Hardware Security Keys",
+            "Malware Prevention",
+            "Password Backup and Encryption"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"43\"]": {
+        "category": "Technology",
+        "description": "News about artificial intelligence developments and their impact on search and productivity tools from leading tech companies.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Search Engine Innovation",
+            "AI Integration",
+            "Tech Competition"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"44\"]": {
+        "category": "Technology",
+        "description": "News covering developments in artificial intelligence, its safety, and ethical implications.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "AI Safety",
+            "Bias and Fairness",
+            "Generative Models",
+            "Machine Learning"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_484292_cluster_id\", \"45\"]": {
+        "category": "Technology",
+        "description": "News about advancements in artificial intelligence and large language models from major technology companies.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Language Models",
+            "Chatbots",
+            "Google AI",
+            "Gemini",
+            "PaLM",
+            "Baidu AI"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_536623_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology, electronics, and digital innovations across various industries.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Gaming",
+            "Electronics",
+            "Neural Interfaces"
+        ],
+        "confidence": 0.85,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_536623_cluster_id\", \"1\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Cloud Computing",
+            "API Integration",
+            "Machine Learning Inference",
+            "Data Analytics"
+        ],
+        "confidence": 0.99,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_536623_cluster_id\", \"2\"]": {
+        "category": "Technology",
+        "description": "News covering advances in artificial intelligence and autonomous systems for vehicles and robotics.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Autonomous Vehicles",
+            "Robotics",
+            "Machine Learning Models",
+            "Open-Source Software"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_536623_cluster_id\", \"3\"]": {
+        "category": "Technology",
+        "description": "Articles focusing on software development practices, cloud usage, architectural strategies, and management in technology teams.",
+        "key_topics": [
+            "Cloud Services",
+            "Software Architecture",
+            "Microservices",
+            "Project Estimation",
+            "Team Management"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_536623_cluster_id\", \"4\"]": {
+        "category": "Technology",
+        "description": "News about Apple’s handling of AI agent integration and security measures in its operating system.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Apple",
+            "Disk Access",
+            "Privacy",
+            "macOS",
+            "Security",
+            "AI Agents",
+            "Software"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_581640_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Web Extensions",
+            "Mobile Connectivity",
+            "Automotive Infotainment",
+            "Application Security",
+            "Data Science"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min5_eps0_625267_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering technology developments, software, and AI across various sectors.",
+        "key_topics": [
+            "Software Development",
+            "Artificial Intelligence",
+            "Gaming",
+            "Environmental Science",
+            "Politics"
+        ],
+        "confidence": 0.8,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min10_eps0_530406_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Cybersecurity",
+            "Internet of Things",
+            "Mobile Technology",
+            "Software Development"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min10_eps0_530406_cluster_id\", \"1\"]": {
+        "category": "Technology",
+        "description": "News covering AI-driven software tools that automate business processes across various functional areas.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Business Automation",
+            "Enterprise Software",
+            "Legal Technology",
+            "HR Technology",
+            "Sales Automation"
+        ],
+        "confidence": 0.96,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min10_eps0_530406_cluster_id\", \"2\"]": {
+        "category": "Technology",
+        "description": "Articles focus on AI platforms and tools that consolidate multiple AI models and enable automation across business workflows.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Software Platforms",
+            "Automation",
+            "AI Integration",
+            "Productivity Tools"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min10_eps0_581009_cluster_id\", \"0\"]": {
+        "category": "Other",
+        "description": "News covering a mix of technology, space science, and personal finance topics.",
+        "key_topics": [
+            "Machine Learning Deployment",
+            "Space Exploration",
+            "Personal Finance",
+            "Smartphones",
+            "Asteroid Landing"
+        ],
+        "confidence": 0.75,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min10_eps0_626840_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering advancements and releases in consumer technology and related software.",
+        "key_topics": [
+            "Consumer electronics",
+            "Gaming",
+            "Artificial intelligence"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_dbscan_min10_eps0_668079_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Mobile auctions",
+            "Generative AI",
+            "Android OS updates",
+            "Version control best practices"
+        ],
+        "confidence": 0.95,
+        "manual_review_required": false
+    },
+    "[\"tfidf_only_hierarchical_cluster_id\", \"1\"]": {
+        "category": "Technology",
+        "description": "Coverage of technology-related developments and their impact on media, entertainment, and digital rights.",
+        "key_topics": [
+            "Deep Fakes",
+            "Digital Rights Management",
+            "Media Production",
+            "Technology in Film"
+        ],
+        "confidence": 0.75,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_minibatchkmeans_cluster_id\", \"7\"]": {
+        "category": "Science",
+        "description": "News covering scientific research and discoveries in Earth, planetary, and environmental sciences.",
+        "key_topics": [
+            "Climate Change",
+            "Geology",
+            "Planetary Science",
+            "Methane Emissions",
+            "Environmental Activism"
+        ],
+        "confidence": 0.85,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_dbscan_min5_eps0_523477_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Gaming",
+            "Design & UX",
+            "Data Science",
+            "Consumer Electronics",
+            "Cloud Services"
+        ],
+        "confidence": 0.92,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_dbscan_min5_eps0_523477_cluster_id\", \"1\"]": {
+        "category": "Technology",
+        "description": "News covering peer‑to‑peer file sharing technology, BitTorrent clients, private tracker communities, and related legal and technical developments.",
+        "key_topics": [
+            "Peer‑to‑Peer file sharing",
+            "BitTorrent technology",
+            "Private torrent trackers",
+            "Software updates",
+            "Copyright enforcement"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_dbscan_min5_eps0_523477_cluster_id\", \"2\"]": {
+        "category": "Technology",
+        "description": "News on digital transformation and telecom technology within large enterprises.",
+        "key_topics": [
+            "Digital transformation",
+            "DevSecOps",
+            "Telecommunications infrastructure"
+        ],
+        "confidence": 0.92,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_dbscan_min5_eps0_523477_cluster_id\", \"3\"]": {
+        "category": "Technology",
+        "description": "News covering the use of software engineering practices and platforms to deliver rapid, secure data insights for disaster response and insurance.",
+        "key_topics": [
+            "DevSecOps",
+            "CI/CD automation",
+            "Data analytics",
+            "Disaster intelligence",
+            "Security compliance"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_dbscan_min5_eps0_523477_cluster_id\", \"4\"]": {
+        "category": "Technology",
+        "description": "Coverage of a critical software vulnerability in the Pillow Python library and guidance for mitigation using GitLab tools.",
+        "key_topics": [
+            "Software Vulnerability",
+            "Python Library",
+            "GitLab",
+            "Cybersecurity",
+            "Dependency Scanning"
+        ],
+        "confidence": 0.99,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_dbscan_min5_eps0_523477_cluster_id\", \"5\"]": {
+        "category": "Technology",
+        "description": "News covering regulatory developments affecting technology products, focusing on drone policies and national security concerns.",
+        "key_topics": [
+            "Drone regulations",
+            "National security concerns",
+            "FCC policy",
+            "Technology bans",
+            "Consumer device updates"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_dbscan_min5_eps0_523477_cluster_id\", \"6\"]": {
+        "category": "World Affairs",
+        "description": "International news focusing on nuclear security, geopolitical tensions, and diplomatic efforts in the Asia‑Pacific region.",
+        "key_topics": [
+            "Nuclear Security Summit",
+            "North Korea’s Nuclear Program",
+            "International Nuclear Policy",
+            "Russia’s Space Weaponization",
+            "Regional Geopolitical Tensions"
+        ],
+        "confidence": 0.9,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_dbscan_min5_eps0_523477_cluster_id\", \"7\"]": {
+        "category": "Technology",
+        "description": "News covering developments in software, mobile apps, and web-based tools.",
+        "key_topics": [
+            "Software",
+            "Mobile Applications",
+            "RSS Readers",
+            "Cloud Services",
+            "Automation"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_dbscan_min5_eps0_523477_cluster_id\", \"8\"]": {
+        "category": "Technology",
+        "description": "Coverage of enterprise technology trends, security, AI, and hardware developments.",
+        "key_topics": [
+            "Enterprise Technology",
+            "Cybersecurity",
+            "Artificial Intelligence",
+            "Hardware"
+        ],
+        "confidence": 0.92,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_dbscan_min5_eps0_554005_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Software Development",
+            "Cloud Security",
+            "Data Science Education"
+        ],
+        "confidence": 0.93,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_dbscan_min5_eps0_554005_cluster_id\", \"1\"]": {
+        "category": "Technology",
+        "description": "News covering the use of technology platforms to deliver rapid disaster intelligence and support insurance and regulatory compliance.",
+        "key_topics": [
+            "DevSecOps",
+            "Disaster Intelligence",
+            "CI/CD Automation",
+            "Insurance Services",
+            "Compliance Standards"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_dbscan_min5_eps0_554005_cluster_id\", \"2\"]": {
+        "category": "Technology",
+        "description": "News covering enterprise technology topics such as cybersecurity, AI integration, hardware updates, and infrastructure.",
+        "key_topics": [
+            "Cybersecurity",
+            "Artificial Intelligence",
+            "Hardware",
+            "Enterprise technology"
+        ],
+        "confidence": 0.96,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_dbscan_min5_eps0_582058_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Headless CMS",
+            "Cloud Storage",
+            "Streaming Technology",
+            "Space Probes"
+        ],
+        "confidence": 0.88,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_dbscan_min5_eps0_608499_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News focusing on technology developments, including cloud services, AI, and digital platform features.",
+        "key_topics": [
+            "Cloud Computing",
+            "Artificial Intelligence",
+            "Digital Platforms",
+            "Business Services",
+            "Social Media"
+        ],
+        "confidence": 0.92,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_dbscan_min10_eps0_565260_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering developments in software, AI, security, and digital infrastructure.",
+        "key_topics": [
+            "Software Development",
+            "Artificial Intelligence",
+            "Cybersecurity",
+            "Cloud Computing",
+            "Design and Prototyping"
+        ],
+        "confidence": 0.92,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_dbscan_min10_eps0_592905_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering advances in technology, software, and digital infrastructure.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Cybersecurity",
+            "Cloud Computing",
+            "Data Analytics",
+            "Mobile Devices"
+        ],
+        "confidence": 0.99,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_dbscan_min10_eps0_617465_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "LED Lighting",
+            "Artificial Intelligence",
+            "Online Professional Services",
+            "Agile Development",
+            "CI/CD"
+        ],
+        "confidence": 0.92,
+        "manual_review_required": false
+    },
+    "[\"semantic_only_dbscan_min10_eps0_640975_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology, including cloud computing, AI, software development practices, online platforms, and workforce implications.",
+        "key_topics": [
+            "Cloud Computing",
+            "Artificial Intelligence",
+            "Software Development Practices",
+            "Online Learning Platforms",
+            "Professional Networking Platforms"
+        ],
+        "confidence": 0.95,
+        "manual_review_required": false
+    },
+    "[\"hybrid_minibatchkmeans_cluster_id\", \"8\"]": {
+        "category": "Science",
+        "description": "News covering scientific research and discoveries.",
+        "key_topics": [
+            "Greenhouse gas discovery",
+            "Atmospheric chemistry",
+            "Electrical conduction",
+            "Physics",
+            "Environmental science"
+        ],
+        "confidence": 0.9,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min5_eps0_512522_cluster_id\", \"9\"]": {
+        "category": "Technology",
+        "description": "News covering HP’s ink cartridge lawsuits, price wars, and consumer workarounds related to inkjet printer technology.",
+        "key_topics": [
+            "Class action lawsuit",
+            "Patent infringement",
+            "Price competition",
+            "Consumer workarounds"
+        ],
+        "confidence": 0.95,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min5_eps0_512522_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "Technology news covering consumer electronics, battery safety, smartphones, and autonomous drone innovations.",
+        "key_topics": [
+            "Consumer Electronics",
+            "Battery Safety",
+            "Mobile Devices",
+            "Autonomous Drones"
+        ],
+        "confidence": 0.92,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min5_eps0_512522_cluster_id\", \"1\"]": {
+        "category": "Technology",
+        "description": "News covering advances in artificial intelligence and machine learning models.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Natural Language Processing",
+            "Multimodal Models",
+            "Open Source AI",
+            "Edge AI"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min5_eps0_512522_cluster_id\", \"2\"]": {
+        "category": "Technology",
+        "description": "News covering innovations in software, digital platforms, and cloud-based development tools.",
+        "key_topics": [
+            "Audio Streaming",
+            "DevSecOps",
+            "Software Development",
+            "Cloud Integration"
+        ],
+        "confidence": 0.93,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min5_eps0_512522_cluster_id\", \"3\"]": {
+        "category": "Technology",
+        "description": "News covering technological advancements in software development and security automation, specifically DevSecOps solutions for rapid disaster intelligence deployment.",
+        "key_topics": [
+            "DevSecOps",
+            "CI/CD automation",
+            "disaster intelligence",
+            "security compliance",
+            "insurance data delivery"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min5_eps0_512522_cluster_id\", \"4\"]": {
+        "category": "Technology",
+        "description": "Coverage of Cloudflare’s product updates and platform innovations focused on infrastructure, developer tools, and performance enhancements.",
+        "key_topics": [
+            "Cloudflare Workers",
+            "Durable Objects",
+            "Data Migration"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min5_eps0_512522_cluster_id\", \"5\"]": {
+        "category": "Technology",
+        "description": "Updates on tools and techniques for building, extending, and deploying machine learning pipelines and models.",
+        "key_topics": [
+            "Machine Learning Pipelines",
+            "TensorFlow Extended (TFX)",
+            "Open-Source AI Tools",
+            "Model Deployment",
+            "Infrastructure Orchestration"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min5_eps0_512522_cluster_id\", \"6\"]": {
+        "category": "Entertainment & Media",
+        "description": "Coverage of arts and cultural events, including music, visual arts, and community showcases.",
+        "key_topics": [
+            "Arts and Culture",
+            "Community Engagement",
+            "Music Performance",
+            "Visual Arts Exhibition",
+            "Dance and Film"
+        ],
+        "confidence": 0.9,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min5_eps0_512522_cluster_id\", \"7\"]": {
+        "category": "Technology",
+        "description": "Coverage of U.S. regulatory actions concerning drone technology and national security concerns.",
+        "key_topics": [
+            "Drone Technology",
+            "FCC Regulation",
+            "National Security",
+            "Data Privacy",
+            "LiDAR",
+            "Chinese Manufacturing",
+            "Policy Debate"
+        ],
+        "confidence": 0.92,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min5_eps0_512522_cluster_id\", \"8\"]": {
+        "category": "World Affairs",
+        "description": "News covering international security and geopolitical developments centered on nuclear issues and regional stability.",
+        "key_topics": [
+            "Nuclear security",
+            "North Korea",
+            "Regional stability",
+            "International diplomacy",
+            "Missile testing"
+        ],
+        "confidence": 0.88,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min5_eps0_512522_cluster_id\", \"10\"]": {
+        "category": "Technology",
+        "description": "News covering advancements and releases of digital content aggregation tools and software for Mac and mobile platforms.",
+        "key_topics": [
+            "RSS Reader Development",
+            "Content Aggregation Apps",
+            "Mac OS Software",
+            "Automation Integration",
+            "Cross-Platform Syncing"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min5_eps0_512522_cluster_id\", \"11\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Cybersecurity",
+            "Enterprise technology",
+            "Hardware",
+            "Cloud computing"
+        ],
+        "confidence": 0.9,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min5_eps0_512522_cluster_id\", \"12\"]": {
+        "category": "Technology",
+        "description": "AI-powered photo editing software, bundles, and subscription services for photographers and designers.",
+        "key_topics": [
+            "AI photo editing",
+            "Software bundles",
+            "Digital image editing",
+            "Photography tools",
+            "Subscription services"
+        ],
+        "confidence": 0.97,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min5_eps0_543173_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Tablet PCs",
+            "Multi-room Audio",
+            "Enterprise Data",
+            "Consumer Electronics"
+        ],
+        "confidence": 0.85,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min5_eps0_543173_cluster_id\", \"1\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology and digital innovation.",
+        "key_topics": [
+            "DevSecOps",
+            "CI/CD",
+            "Disaster intelligence",
+            "Insurance technology",
+            "Automation",
+            "Compliance"
+        ],
+        "confidence": 0.96,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min5_eps0_571283_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering advancements and trends in technology and digital innovation.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Hardware",
+            "Software Development",
+            "Consumer Electronics",
+            "Cloud Computing"
+        ],
+        "confidence": 0.92,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min5_eps0_597903_cluster_id\", \"0\"]": {
+        "category": "Science",
+        "description": "Coverage of scientific research and developments across multiple disciplines.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Medical Research",
+            "Semiconductor Supply Chain",
+            "Biology",
+            "Geology"
+        ],
+        "confidence": 0.85,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min10_eps0_553815_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "Coverage of recent advancements and implementations in technology, particularly AI, cloud solutions, and enterprise software.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Cloud Migration",
+            "Enterprise Software",
+            "Legal Technology"
+        ],
+        "confidence": 0.92,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min10_eps0_581130_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering developments in technology across multiple domains.",
+        "key_topics": [
+            "Digital Cameras",
+            "FinTech",
+            "Machine Learning",
+            "Virtual Reality",
+            "Software Updates",
+            "AI in Interviews"
+        ],
+        "confidence": 0.98,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min10_eps0_606380_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering advances in technology, including hardware, software, and digital services.",
+        "key_topics": [
+            "Artificial Intelligence",
+            "Software Development",
+            "Digital Platforms",
+            "Hardware Innovations",
+            "DevOps Practices"
+        ],
+        "confidence": 0.9,
+        "manual_review_required": false
+    },
+    "[\"hybrid_dbscan_min10_eps0_631321_cluster_id\", \"0\"]": {
+        "category": "Technology",
+        "description": "News covering digital innovations, software tools, and online platforms.",
+        "key_topics": [
+            "Cloud Computing",
+            "Artificial Intelligence",
+            "Software Development",
+            "Online Services",
+            "Digital Training"
+        ],
+        "confidence": 0.92,
+        "manual_review_required": false
+    }
+}

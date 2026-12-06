@@ -1,0 +1,1462 @@
+[
+    {
+        "representation": "tfidf_only",
+        "algorithm": "MiniBatchKMeans",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 7268,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.4097137153148651,
+                "max_intra_cluster_distance": 0.6773097515106201
+            },
+            {
+                "cluster_id": 1,
+                "cluster_size": 19269,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.7298749685287476,
+                "max_intra_cluster_distance": 0.9735464453697205
+            },
+            {
+                "cluster_id": 2,
+                "cluster_size": 5266,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5608012676239014,
+                "max_intra_cluster_distance": 0.8856147527694702
+            },
+            {
+                "cluster_id": 3,
+                "cluster_size": 11643,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6769253015518188,
+                "max_intra_cluster_distance": 0.9079976081848145
+            },
+            {
+                "cluster_id": 4,
+                "cluster_size": 9645,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6203863024711609,
+                "max_intra_cluster_distance": 0.9292511343955994
+            },
+            {
+                "cluster_id": 5,
+                "cluster_size": 3899,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5285347700119019,
+                "max_intra_cluster_distance": 0.8954593539237976
+            },
+            {
+                "cluster_id": 6,
+                "cluster_size": 7973,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5770201683044434,
+                "max_intra_cluster_distance": 0.8617159724235535
+            },
+            {
+                "cluster_id": 7,
+                "cluster_size": 4838,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6540981531143188,
+                "max_intra_cluster_distance": 0.8821204900741577
+            },
+            {
+                "cluster_id": 8,
+                "cluster_size": 10001,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6909789443016052,
+                "max_intra_cluster_distance": 0.9119369387626648
+            },
+            {
+                "cluster_id": 9,
+                "cluster_size": 10194,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.594772219657898,
+                "max_intra_cluster_distance": 0.8991267681121826
+            },
+            {
+                "cluster_id": 10,
+                "cluster_size": 11756,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6910268664360046,
+                "max_intra_cluster_distance": 0.9657466411590576
+            },
+            {
+                "cluster_id": 11,
+                "cluster_size": 5837,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5060011744499207,
+                "max_intra_cluster_distance": 0.8610343933105469
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": 0.6832517981529236,
+        "minimum_inter_cluster_centroid_distance": 0.3597474992275238,
+        "separation_status": "completed"
+    },
+    {
+        "representation": "tfidf_only",
+        "algorithm": "DBSCAN_min5_eps0.484292",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 89424,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.7712093591690063,
+                "max_intra_cluster_distance": 0.9359661340713501
+            },
+            {
+                "cluster_id": 1,
+                "cluster_size": 20,
+                "sample_size": 20,
+                "mean_intra_cluster_distance": 0.29317885637283325,
+                "max_intra_cluster_distance": 0.5080961585044861
+            },
+            {
+                "cluster_id": 2,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.33299270272254944,
+                "max_intra_cluster_distance": 0.43093568086624146
+            },
+            {
+                "cluster_id": 3,
+                "cluster_size": 6,
+                "sample_size": 6,
+                "mean_intra_cluster_distance": 0.3060716390609741,
+                "max_intra_cluster_distance": 0.36475566029548645
+            },
+            {
+                "cluster_id": 4,
+                "cluster_size": 8,
+                "sample_size": 8,
+                "mean_intra_cluster_distance": 0.3457033038139343,
+                "max_intra_cluster_distance": 0.4338078498840332
+            },
+            {
+                "cluster_id": 5,
+                "cluster_size": 10,
+                "sample_size": 10,
+                "mean_intra_cluster_distance": 0.33951467275619507,
+                "max_intra_cluster_distance": 0.4450714886188507
+            },
+            {
+                "cluster_id": 6,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.3121870160102844,
+                "max_intra_cluster_distance": 0.3767739534378052
+            },
+            {
+                "cluster_id": 7,
+                "cluster_size": 6,
+                "sample_size": 6,
+                "mean_intra_cluster_distance": 0.2981804609298706,
+                "max_intra_cluster_distance": 0.3992646336555481
+            },
+            {
+                "cluster_id": 8,
+                "cluster_size": 4,
+                "sample_size": 4,
+                "mean_intra_cluster_distance": 0.3188961446285248,
+                "max_intra_cluster_distance": 0.3692249357700348
+            },
+            {
+                "cluster_id": 9,
+                "cluster_size": 3,
+                "sample_size": 3,
+                "mean_intra_cluster_distance": 0.25462964177131653,
+                "max_intra_cluster_distance": 0.2695547938346863
+            },
+            {
+                "cluster_id": 10,
+                "cluster_size": 13,
+                "sample_size": 13,
+                "mean_intra_cluster_distance": 0.38030725717544556,
+                "max_intra_cluster_distance": 0.49588513374328613
+            },
+            {
+                "cluster_id": 11,
+                "cluster_size": 8,
+                "sample_size": 8,
+                "mean_intra_cluster_distance": 0.2583198547363281,
+                "max_intra_cluster_distance": 0.43116167187690735
+            },
+            {
+                "cluster_id": 12,
+                "cluster_size": 7,
+                "sample_size": 7,
+                "mean_intra_cluster_distance": 0.27726468443870544,
+                "max_intra_cluster_distance": 0.39620116353034973
+            },
+            {
+                "cluster_id": 13,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.2573348879814148,
+                "max_intra_cluster_distance": 0.30466726422309875
+            },
+            {
+                "cluster_id": 14,
+                "cluster_size": 4,
+                "sample_size": 4,
+                "mean_intra_cluster_distance": 0.29089733958244324,
+                "max_intra_cluster_distance": 0.35619673132896423
+            },
+            {
+                "cluster_id": 15,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.33128705620765686,
+                "max_intra_cluster_distance": 0.37750059366226196
+            },
+            {
+                "cluster_id": 16,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.30353355407714844,
+                "max_intra_cluster_distance": 0.3708614706993103
+            },
+            {
+                "cluster_id": 17,
+                "cluster_size": 6,
+                "sample_size": 6,
+                "mean_intra_cluster_distance": 0.324211984872818,
+                "max_intra_cluster_distance": 0.3790852725505829
+            },
+            {
+                "cluster_id": 18,
+                "cluster_size": 8,
+                "sample_size": 8,
+                "mean_intra_cluster_distance": 0.3182215392589569,
+                "max_intra_cluster_distance": 0.37572211027145386
+            },
+            {
+                "cluster_id": 19,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.2961329519748688,
+                "max_intra_cluster_distance": 0.36298856139183044
+            },
+            {
+                "cluster_id": 20,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.2947930693626404,
+                "max_intra_cluster_distance": 0.38609346747398376
+            },
+            {
+                "cluster_id": 21,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.3129090666770935,
+                "max_intra_cluster_distance": 0.34127718210220337
+            },
+            {
+                "cluster_id": 22,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.33448949456214905,
+                "max_intra_cluster_distance": 0.39912357926368713
+            },
+            {
+                "cluster_id": 23,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.23371967673301697,
+                "max_intra_cluster_distance": 0.3612351417541504
+            },
+            {
+                "cluster_id": 24,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.3089204430580139,
+                "max_intra_cluster_distance": 0.35516151785850525
+            },
+            {
+                "cluster_id": 25,
+                "cluster_size": 1130,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.3109608292579651,
+                "max_intra_cluster_distance": 0.6622292995452881
+            },
+            {
+                "cluster_id": 26,
+                "cluster_size": 8,
+                "sample_size": 8,
+                "mean_intra_cluster_distance": 0.3601320683956146,
+                "max_intra_cluster_distance": 0.4324883222579956
+            },
+            {
+                "cluster_id": 27,
+                "cluster_size": 7,
+                "sample_size": 7,
+                "mean_intra_cluster_distance": 0.34562280774116516,
+                "max_intra_cluster_distance": 0.449333131313324
+            },
+            {
+                "cluster_id": 28,
+                "cluster_size": 4,
+                "sample_size": 4,
+                "mean_intra_cluster_distance": 0.29461470246315,
+                "max_intra_cluster_distance": 0.362470418214798
+            },
+            {
+                "cluster_id": 29,
+                "cluster_size": 4,
+                "sample_size": 4,
+                "mean_intra_cluster_distance": 0.31094348430633545,
+                "max_intra_cluster_distance": 0.343378484249115
+            },
+            {
+                "cluster_id": 30,
+                "cluster_size": 7,
+                "sample_size": 7,
+                "mean_intra_cluster_distance": 0.3329905867576599,
+                "max_intra_cluster_distance": 0.41428712010383606
+            },
+            {
+                "cluster_id": 31,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.3376278281211853,
+                "max_intra_cluster_distance": 0.4328811764717102
+            },
+            {
+                "cluster_id": 32,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.27925723791122437,
+                "max_intra_cluster_distance": 0.4034677743911743
+            },
+            {
+                "cluster_id": 33,
+                "cluster_size": 9,
+                "sample_size": 9,
+                "mean_intra_cluster_distance": 4.542107490124181e-08,
+                "max_intra_cluster_distance": 4.542107490124181e-08
+            },
+            {
+                "cluster_id": 34,
+                "cluster_size": 9,
+                "sample_size": 9,
+                "mean_intra_cluster_distance": 0.40418049693107605,
+                "max_intra_cluster_distance": 0.5566611289978027
+            },
+            {
+                "cluster_id": 35,
+                "cluster_size": 8,
+                "sample_size": 8,
+                "mean_intra_cluster_distance": 0.37696611881256104,
+                "max_intra_cluster_distance": 0.4458269476890564
+            },
+            {
+                "cluster_id": 36,
+                "cluster_size": 4,
+                "sample_size": 4,
+                "mean_intra_cluster_distance": 0.318401038646698,
+                "max_intra_cluster_distance": 0.45015785098075867
+            },
+            {
+                "cluster_id": 37,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.3051937520503998,
+                "max_intra_cluster_distance": 0.36738845705986023
+            },
+            {
+                "cluster_id": 38,
+                "cluster_size": 7,
+                "sample_size": 7,
+                "mean_intra_cluster_distance": 0.3611147105693817,
+                "max_intra_cluster_distance": 0.44778332114219666
+            },
+            {
+                "cluster_id": 39,
+                "cluster_size": 8,
+                "sample_size": 8,
+                "mean_intra_cluster_distance": 0.32755428552627563,
+                "max_intra_cluster_distance": 0.4035702347755432
+            },
+            {
+                "cluster_id": 40,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.3601091802120209,
+                "max_intra_cluster_distance": 0.4134021997451782
+            },
+            {
+                "cluster_id": 41,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.1849949061870575,
+                "max_intra_cluster_distance": 0.3242131173610687
+            },
+            {
+                "cluster_id": 42,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.3416036069393158,
+                "max_intra_cluster_distance": 0.3880726099014282
+            },
+            {
+                "cluster_id": 43,
+                "cluster_size": 4,
+                "sample_size": 4,
+                "mean_intra_cluster_distance": 0.29779019951820374,
+                "max_intra_cluster_distance": 0.33108067512512207
+            },
+            {
+                "cluster_id": 44,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.35810765624046326,
+                "max_intra_cluster_distance": 0.4275723397731781
+            },
+            {
+                "cluster_id": 45,
+                "cluster_size": 4,
+                "sample_size": 4,
+                "mean_intra_cluster_distance": 0.2982875108718872,
+                "max_intra_cluster_distance": 0.31443890929222107
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": 0.9820822477340698,
+        "minimum_inter_cluster_centroid_distance": 0.4368099570274353,
+        "separation_status": "completed"
+    },
+    {
+        "representation": "tfidf_only",
+        "algorithm": "DBSCAN_min5_eps0.536623",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 102633,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.76906418800354,
+                "max_intra_cluster_distance": 0.99152010679245
+            },
+            {
+                "cluster_id": 1,
+                "cluster_size": 4,
+                "sample_size": 4,
+                "mean_intra_cluster_distance": 0.3570011258125305,
+                "max_intra_cluster_distance": 0.4133749008178711
+            },
+            {
+                "cluster_id": 2,
+                "cluster_size": 4,
+                "sample_size": 4,
+                "mean_intra_cluster_distance": 0.3158995509147644,
+                "max_intra_cluster_distance": 0.4309609830379486
+            },
+            {
+                "cluster_id": 3,
+                "cluster_size": 9,
+                "sample_size": 9,
+                "mean_intra_cluster_distance": 4.542107490124181e-08,
+                "max_intra_cluster_distance": 4.542107490124181e-08
+            },
+            {
+                "cluster_id": 4,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.33640819787979126,
+                "max_intra_cluster_distance": 0.40291494131088257
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": 0.8494929075241089,
+        "minimum_inter_cluster_centroid_distance": 0.6693644523620605,
+        "separation_status": "completed"
+    },
+    {
+        "representation": "tfidf_only",
+        "algorithm": "DBSCAN_min5_eps0.581640",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 106621,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.7701404094696045,
+                "max_intra_cluster_distance": 0.9783744812011719
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": null,
+        "minimum_inter_cluster_centroid_distance": null,
+        "separation_status": "insufficient_clusters"
+    },
+    {
+        "representation": "tfidf_only",
+        "algorithm": "DBSCAN_min5_eps0.625267",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 107496,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.7708462476730347,
+                "max_intra_cluster_distance": 0.9634525179862976
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": null,
+        "minimum_inter_cluster_centroid_distance": null,
+        "separation_status": "insufficient_clusters"
+    },
+    {
+        "representation": "tfidf_only",
+        "algorithm": "DBSCAN_min10_eps0.530406",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 99949,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.7681279182434082,
+                "max_intra_cluster_distance": 0.9726259112358093
+            },
+            {
+                "cluster_id": 1,
+                "cluster_size": 7,
+                "sample_size": 7,
+                "mean_intra_cluster_distance": 0.3786056637763977,
+                "max_intra_cluster_distance": 0.4572092890739441
+            },
+            {
+                "cluster_id": 2,
+                "cluster_size": 8,
+                "sample_size": 8,
+                "mean_intra_cluster_distance": 0.3737472891807556,
+                "max_intra_cluster_distance": 0.4472149610519409
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": 0.6405431628227234,
+        "minimum_inter_cluster_centroid_distance": 0.5432606935501099,
+        "separation_status": "completed"
+    },
+    {
+        "representation": "tfidf_only",
+        "algorithm": "DBSCAN_min10_eps0.581009",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 106319,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.7731565237045288,
+                "max_intra_cluster_distance": 0.9653817415237427
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": null,
+        "minimum_inter_cluster_centroid_distance": null,
+        "separation_status": "insufficient_clusters"
+    },
+    {
+        "representation": "tfidf_only",
+        "algorithm": "DBSCAN_min10_eps0.626840",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 107481,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.7695253491401672,
+                "max_intra_cluster_distance": 0.9865722060203552
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": null,
+        "minimum_inter_cluster_centroid_distance": null,
+        "separation_status": "insufficient_clusters"
+    },
+    {
+        "representation": "tfidf_only",
+        "algorithm": "DBSCAN_min10_eps0.668079",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 107587,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.7711532115936279,
+                "max_intra_cluster_distance": 0.9679652452468872
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": null,
+        "minimum_inter_cluster_centroid_distance": null,
+        "separation_status": "insufficient_clusters"
+    },
+    {
+        "representation": "tfidf_only",
+        "algorithm": "Hierarchical",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 1440,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5465387105941772,
+                "max_intra_cluster_distance": 0.8577128052711487
+            },
+            {
+                "cluster_id": 1,
+                "cluster_size": 7296,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.41333895921707153,
+                "max_intra_cluster_distance": 0.73037189245224
+            },
+            {
+                "cluster_id": 2,
+                "cluster_size": 5646,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.48902490735054016,
+                "max_intra_cluster_distance": 0.7959800362586975
+            },
+            {
+                "cluster_id": 3,
+                "cluster_size": 4560,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5410837531089783,
+                "max_intra_cluster_distance": 0.8344216346740723
+            },
+            {
+                "cluster_id": 4,
+                "cluster_size": 4876,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6421158313751221,
+                "max_intra_cluster_distance": 0.8820816278457642
+            },
+            {
+                "cluster_id": 5,
+                "cluster_size": 6116,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.544723629951477,
+                "max_intra_cluster_distance": 0.8855557441711426
+            },
+            {
+                "cluster_id": 6,
+                "cluster_size": 10025,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6309745907783508,
+                "max_intra_cluster_distance": 0.8943819403648376
+            },
+            {
+                "cluster_id": 7,
+                "cluster_size": 4995,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5514687299728394,
+                "max_intra_cluster_distance": 0.9126696586608887
+            },
+            {
+                "cluster_id": 8,
+                "cluster_size": 8897,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6746070384979248,
+                "max_intra_cluster_distance": 0.901882529258728
+            },
+            {
+                "cluster_id": 9,
+                "cluster_size": 13976,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6584852337837219,
+                "max_intra_cluster_distance": 0.9029262661933899
+            },
+            {
+                "cluster_id": 10,
+                "cluster_size": 10523,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.7204113602638245,
+                "max_intra_cluster_distance": 0.9328626990318298
+            },
+            {
+                "cluster_id": 11,
+                "cluster_size": 29239,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.703748345375061,
+                "max_intra_cluster_distance": 0.9883040189743042
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": 0.7310991883277893,
+        "minimum_inter_cluster_centroid_distance": 0.37083810567855835,
+        "separation_status": "completed"
+    },
+    {
+        "representation": "semantic_only",
+        "algorithm": "MiniBatchKMeans",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 10446,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6072322726249695,
+                "max_intra_cluster_distance": 0.7532237768173218
+            },
+            {
+                "cluster_id": 1,
+                "cluster_size": 7844,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.47842615842819214,
+                "max_intra_cluster_distance": 0.7110033631324768
+            },
+            {
+                "cluster_id": 2,
+                "cluster_size": 13904,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6248210668563843,
+                "max_intra_cluster_distance": 0.7805713415145874
+            },
+            {
+                "cluster_id": 3,
+                "cluster_size": 9297,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5902469754219055,
+                "max_intra_cluster_distance": 0.7717733383178711
+            },
+            {
+                "cluster_id": 4,
+                "cluster_size": 10615,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5328177213668823,
+                "max_intra_cluster_distance": 0.7938249707221985
+            },
+            {
+                "cluster_id": 5,
+                "cluster_size": 8787,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5846899151802063,
+                "max_intra_cluster_distance": 0.7929766178131104
+            },
+            {
+                "cluster_id": 6,
+                "cluster_size": 4921,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5132634043693542,
+                "max_intra_cluster_distance": 0.7600915431976318
+            },
+            {
+                "cluster_id": 7,
+                "cluster_size": 7682,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5658392310142517,
+                "max_intra_cluster_distance": 0.740917980670929
+            },
+            {
+                "cluster_id": 8,
+                "cluster_size": 4395,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5392558574676514,
+                "max_intra_cluster_distance": 0.7691463232040405
+            },
+            {
+                "cluster_id": 9,
+                "cluster_size": 15789,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6016200184822083,
+                "max_intra_cluster_distance": 0.7529993653297424
+            },
+            {
+                "cluster_id": 10,
+                "cluster_size": 10970,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6196313500404358,
+                "max_intra_cluster_distance": 0.7965732216835022
+            },
+            {
+                "cluster_id": 11,
+                "cluster_size": 2939,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5163254737854004,
+                "max_intra_cluster_distance": 0.77195143699646
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": 0.5645650625228882,
+        "minimum_inter_cluster_centroid_distance": 0.32269731163978577,
+        "separation_status": "completed"
+    },
+    {
+        "representation": "semantic_only",
+        "algorithm": "DBSCAN_min5_eps0.523477",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 103891,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6815105080604553,
+                "max_intra_cluster_distance": 0.8983307480812073
+            },
+            {
+                "cluster_id": 1,
+                "cluster_size": 4,
+                "sample_size": 4,
+                "mean_intra_cluster_distance": 0.3275769352912903,
+                "max_intra_cluster_distance": 0.3800109326839447
+            },
+            {
+                "cluster_id": 2,
+                "cluster_size": 7,
+                "sample_size": 7,
+                "mean_intra_cluster_distance": 0.15724904835224152,
+                "max_intra_cluster_distance": 0.4619414806365967
+            },
+            {
+                "cluster_id": 3,
+                "cluster_size": 7,
+                "sample_size": 7,
+                "mean_intra_cluster_distance": 0.08219262212514877,
+                "max_intra_cluster_distance": 0.216913104057312
+            },
+            {
+                "cluster_id": 4,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.24796085059642792,
+                "max_intra_cluster_distance": 0.2936786115169525
+            },
+            {
+                "cluster_id": 5,
+                "cluster_size": 6,
+                "sample_size": 6,
+                "mean_intra_cluster_distance": 0.3240022361278534,
+                "max_intra_cluster_distance": 0.41657358407974243
+            },
+            {
+                "cluster_id": 6,
+                "cluster_size": 6,
+                "sample_size": 6,
+                "mean_intra_cluster_distance": 0.3466111123561859,
+                "max_intra_cluster_distance": 0.4415152370929718
+            },
+            {
+                "cluster_id": 7,
+                "cluster_size": 6,
+                "sample_size": 6,
+                "mean_intra_cluster_distance": 0.32412996888160706,
+                "max_intra_cluster_distance": 0.3974166214466095
+            },
+            {
+                "cluster_id": 8,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.18381625413894653,
+                "max_intra_cluster_distance": 0.24638794362545013
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": 0.7506473064422607,
+        "minimum_inter_cluster_centroid_distance": 0.48513999581336975,
+        "separation_status": "completed"
+    },
+    {
+        "representation": "semantic_only",
+        "algorithm": "DBSCAN_min5_eps0.554005",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 106913,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6801179051399231,
+                "max_intra_cluster_distance": 0.880736768245697
+            },
+            {
+                "cluster_id": 1,
+                "cluster_size": 7,
+                "sample_size": 7,
+                "mean_intra_cluster_distance": 0.08219262212514877,
+                "max_intra_cluster_distance": 0.21691308915615082
+            },
+            {
+                "cluster_id": 2,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.18381623923778534,
+                "max_intra_cluster_distance": 0.24638794362545013
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": 0.6595838069915771,
+        "minimum_inter_cluster_centroid_distance": 0.6163336634635925,
+        "separation_status": "completed"
+    },
+    {
+        "representation": "semantic_only",
+        "algorithm": "DBSCAN_min5_eps0.582058",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 107509,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6787328124046326,
+                "max_intra_cluster_distance": 0.8450136184692383
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": null,
+        "minimum_inter_cluster_centroid_distance": null,
+        "separation_status": "insufficient_clusters"
+    },
+    {
+        "representation": "semantic_only",
+        "algorithm": "DBSCAN_min5_eps0.608499",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 107582,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6765787601470947,
+                "max_intra_cluster_distance": 0.8677977323532104
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": null,
+        "minimum_inter_cluster_centroid_distance": null,
+        "separation_status": "insufficient_clusters"
+    },
+    {
+        "representation": "semantic_only",
+        "algorithm": "DBSCAN_min10_eps0.565260",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 107179,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6775251030921936,
+                "max_intra_cluster_distance": 0.8735512495040894
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": null,
+        "minimum_inter_cluster_centroid_distance": null,
+        "separation_status": "insufficient_clusters"
+    },
+    {
+        "representation": "semantic_only",
+        "algorithm": "DBSCAN_min10_eps0.592905",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 107555,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6738684177398682,
+                "max_intra_cluster_distance": 0.8608855605125427
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": null,
+        "minimum_inter_cluster_centroid_distance": null,
+        "separation_status": "insufficient_clusters"
+    },
+    {
+        "representation": "semantic_only",
+        "algorithm": "DBSCAN_min10_eps0.617465",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 107587,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6807094812393188,
+                "max_intra_cluster_distance": 0.8682729005813599
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": null,
+        "minimum_inter_cluster_centroid_distance": null,
+        "separation_status": "insufficient_clusters"
+    },
+    {
+        "representation": "semantic_only",
+        "algorithm": "DBSCAN_min10_eps0.640975",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 107589,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6760794520378113,
+                "max_intra_cluster_distance": 0.8640581369400024
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": null,
+        "minimum_inter_cluster_centroid_distance": null,
+        "separation_status": "insufficient_clusters"
+    },
+    {
+        "representation": "semantic_only",
+        "algorithm": "Hierarchical",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 7154,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.4680091440677643,
+                "max_intra_cluster_distance": 0.708085834980011
+            },
+            {
+                "cluster_id": 1,
+                "cluster_size": 4897,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5055760741233826,
+                "max_intra_cluster_distance": 0.7353388071060181
+            },
+            {
+                "cluster_id": 2,
+                "cluster_size": 4770,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5518518090248108,
+                "max_intra_cluster_distance": 0.8449317216873169
+            },
+            {
+                "cluster_id": 3,
+                "cluster_size": 4878,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.49112048745155334,
+                "max_intra_cluster_distance": 0.6932891607284546
+            },
+            {
+                "cluster_id": 4,
+                "cluster_size": 9224,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5156804919242859,
+                "max_intra_cluster_distance": 0.7882035970687866
+            },
+            {
+                "cluster_id": 5,
+                "cluster_size": 5255,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5448850989341736,
+                "max_intra_cluster_distance": 0.757378101348877
+            },
+            {
+                "cluster_id": 6,
+                "cluster_size": 4608,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5589725971221924,
+                "max_intra_cluster_distance": 0.8560521006584167
+            },
+            {
+                "cluster_id": 7,
+                "cluster_size": 6998,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5541720390319824,
+                "max_intra_cluster_distance": 0.843248724937439
+            },
+            {
+                "cluster_id": 8,
+                "cluster_size": 9673,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.642253041267395,
+                "max_intra_cluster_distance": 0.792686402797699
+            },
+            {
+                "cluster_id": 9,
+                "cluster_size": 16576,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6137685775756836,
+                "max_intra_cluster_distance": 0.8251841068267822
+            },
+            {
+                "cluster_id": 10,
+                "cluster_size": 7715,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6425281763076782,
+                "max_intra_cluster_distance": 0.7972741723060608
+            },
+            {
+                "cluster_id": 11,
+                "cluster_size": 25841,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6253843307495117,
+                "max_intra_cluster_distance": 0.7851758003234863
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": 0.5757516622543335,
+        "minimum_inter_cluster_centroid_distance": 0.2993876338005066,
+        "separation_status": "completed"
+    },
+    {
+        "representation": "hybrid",
+        "algorithm": "MiniBatchKMeans",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 9155,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6075474619865417,
+                "max_intra_cluster_distance": 0.7489063143730164
+            },
+            {
+                "cluster_id": 1,
+                "cluster_size": 9157,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6256087422370911,
+                "max_intra_cluster_distance": 0.7796990275382996
+            },
+            {
+                "cluster_id": 2,
+                "cluster_size": 12010,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5731393098831177,
+                "max_intra_cluster_distance": 0.7673056125640869
+            },
+            {
+                "cluster_id": 3,
+                "cluster_size": 5049,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.4833231270313263,
+                "max_intra_cluster_distance": 0.7501688599586487
+            },
+            {
+                "cluster_id": 4,
+                "cluster_size": 7571,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.4640980064868927,
+                "max_intra_cluster_distance": 0.6958205103874207
+            },
+            {
+                "cluster_id": 5,
+                "cluster_size": 16921,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6010059118270874,
+                "max_intra_cluster_distance": 0.7842198610305786
+            },
+            {
+                "cluster_id": 6,
+                "cluster_size": 6128,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5758106708526611,
+                "max_intra_cluster_distance": 0.7953191995620728
+            },
+            {
+                "cluster_id": 7,
+                "cluster_size": 15424,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6121405959129333,
+                "max_intra_cluster_distance": 0.7816902995109558
+            },
+            {
+                "cluster_id": 8,
+                "cluster_size": 8564,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5727494359016418,
+                "max_intra_cluster_distance": 0.7384788393974304
+            },
+            {
+                "cluster_id": 9,
+                "cluster_size": 10397,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5233906507492065,
+                "max_intra_cluster_distance": 0.7377880811691284
+            },
+            {
+                "cluster_id": 10,
+                "cluster_size": 2053,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.461658775806427,
+                "max_intra_cluster_distance": 0.7201353311538696
+            },
+            {
+                "cluster_id": 11,
+                "cluster_size": 5160,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5027174949645996,
+                "max_intra_cluster_distance": 0.7523955702781677
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": 0.570586621761322,
+        "minimum_inter_cluster_centroid_distance": 0.27043265104293823,
+        "separation_status": "completed"
+    },
+    {
+        "representation": "hybrid",
+        "algorithm": "DBSCAN_min5_eps0.512522",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 103603,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6697012782096863,
+                "max_intra_cluster_distance": 0.866381824016571
+            },
+            {
+                "cluster_id": 1,
+                "cluster_size": 6,
+                "sample_size": 6,
+                "mean_intra_cluster_distance": 0.31367042660713196,
+                "max_intra_cluster_distance": 0.38571926951408386
+            },
+            {
+                "cluster_id": 2,
+                "cluster_size": 8,
+                "sample_size": 8,
+                "mean_intra_cluster_distance": 0.1305132508277893,
+                "max_intra_cluster_distance": 0.44651395082473755
+            },
+            {
+                "cluster_id": 3,
+                "cluster_size": 7,
+                "sample_size": 7,
+                "mean_intra_cluster_distance": 0.08210520446300507,
+                "max_intra_cluster_distance": 0.20819391310214996
+            },
+            {
+                "cluster_id": 4,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.3037719428539276,
+                "max_intra_cluster_distance": 0.35727423429489136
+            },
+            {
+                "cluster_id": 5,
+                "cluster_size": 4,
+                "sample_size": 4,
+                "mean_intra_cluster_distance": 0.29796990752220154,
+                "max_intra_cluster_distance": 0.413943350315094
+            },
+            {
+                "cluster_id": 6,
+                "cluster_size": 4,
+                "sample_size": 4,
+                "mean_intra_cluster_distance": 0.19786997139453888,
+                "max_intra_cluster_distance": 0.29206547141075134
+            },
+            {
+                "cluster_id": 7,
+                "cluster_size": 6,
+                "sample_size": 6,
+                "mean_intra_cluster_distance": 0.319114625453949,
+                "max_intra_cluster_distance": 0.41106081008911133
+            },
+            {
+                "cluster_id": 8,
+                "cluster_size": 6,
+                "sample_size": 6,
+                "mean_intra_cluster_distance": 0.34369611740112305,
+                "max_intra_cluster_distance": 0.44173726439476013
+            },
+            {
+                "cluster_id": 9,
+                "cluster_size": 4,
+                "sample_size": 4,
+                "mean_intra_cluster_distance": 0.2506249248981476,
+                "max_intra_cluster_distance": 0.3343302607536316
+            },
+            {
+                "cluster_id": 10,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.29213857650756836,
+                "max_intra_cluster_distance": 0.3488350808620453
+            },
+            {
+                "cluster_id": 11,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.18565306067466736,
+                "max_intra_cluster_distance": 0.2482750415802002
+            },
+            {
+                "cluster_id": 12,
+                "cluster_size": 5,
+                "sample_size": 5,
+                "mean_intra_cluster_distance": 0.3119000494480133,
+                "max_intra_cluster_distance": 0.3697711229324341
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": 0.7792375087738037,
+        "minimum_inter_cluster_centroid_distance": 0.49648192524909973,
+        "separation_status": "completed"
+    },
+    {
+        "representation": "hybrid",
+        "algorithm": "DBSCAN_min5_eps0.543173",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 106819,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6723902821540833,
+                "max_intra_cluster_distance": 0.8514430522918701
+            },
+            {
+                "cluster_id": 1,
+                "cluster_size": 7,
+                "sample_size": 7,
+                "mean_intra_cluster_distance": 0.08210520446300507,
+                "max_intra_cluster_distance": 0.20819391310214996
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": 0.6166295409202576,
+        "minimum_inter_cluster_centroid_distance": 0.6166295409202576,
+        "separation_status": "completed"
+    },
+    {
+        "representation": "hybrid",
+        "algorithm": "DBSCAN_min5_eps0.571283",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 107507,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6672989726066589,
+                "max_intra_cluster_distance": 0.8456369042396545
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": null,
+        "minimum_inter_cluster_centroid_distance": null,
+        "separation_status": "insufficient_clusters"
+    },
+    {
+        "representation": "hybrid",
+        "algorithm": "DBSCAN_min5_eps0.597903",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 107577,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6718626618385315,
+                "max_intra_cluster_distance": 0.8457484841346741
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": null,
+        "minimum_inter_cluster_centroid_distance": null,
+        "separation_status": "insufficient_clusters"
+    },
+    {
+        "representation": "hybrid",
+        "algorithm": "DBSCAN_min10_eps0.553815",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 107089,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.672167956829071,
+                "max_intra_cluster_distance": 0.857177734375
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": null,
+        "minimum_inter_cluster_centroid_distance": null,
+        "separation_status": "insufficient_clusters"
+    },
+    {
+        "representation": "hybrid",
+        "algorithm": "DBSCAN_min10_eps0.581130",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 107543,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6763527989387512,
+                "max_intra_cluster_distance": 0.8481282591819763
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": null,
+        "minimum_inter_cluster_centroid_distance": null,
+        "separation_status": "insufficient_clusters"
+    },
+    {
+        "representation": "hybrid",
+        "algorithm": "DBSCAN_min10_eps0.606380",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 107587,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6743531823158264,
+                "max_intra_cluster_distance": 0.8634289503097534
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": null,
+        "minimum_inter_cluster_centroid_distance": null,
+        "separation_status": "insufficient_clusters"
+    },
+    {
+        "representation": "hybrid",
+        "algorithm": "DBSCAN_min10_eps0.631321",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 107588,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6704719066619873,
+                "max_intra_cluster_distance": 0.8606599569320679
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": null,
+        "minimum_inter_cluster_centroid_distance": null,
+        "separation_status": "insufficient_clusters"
+    },
+    {
+        "representation": "hybrid",
+        "algorithm": "Hierarchical",
+        "intra_cluster": [
+            {
+                "cluster_id": 0,
+                "cluster_size": 7345,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.4628891348838806,
+                "max_intra_cluster_distance": 0.7320446968078613
+            },
+            {
+                "cluster_id": 1,
+                "cluster_size": 2883,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.48817870020866394,
+                "max_intra_cluster_distance": 0.7001746892929077
+            },
+            {
+                "cluster_id": 2,
+                "cluster_size": 5352,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5560482144355774,
+                "max_intra_cluster_distance": 0.7593579888343811
+            },
+            {
+                "cluster_id": 3,
+                "cluster_size": 9169,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5153942704200745,
+                "max_intra_cluster_distance": 0.7791067957878113
+            },
+            {
+                "cluster_id": 4,
+                "cluster_size": 3865,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5347979664802551,
+                "max_intra_cluster_distance": 0.8530957698822021
+            },
+            {
+                "cluster_id": 5,
+                "cluster_size": 4920,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.4847368896007538,
+                "max_intra_cluster_distance": 0.8111841678619385
+            },
+            {
+                "cluster_id": 6,
+                "cluster_size": 6660,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5888321995735168,
+                "max_intra_cluster_distance": 0.7487606406211853
+            },
+            {
+                "cluster_id": 7,
+                "cluster_size": 6588,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5454854965209961,
+                "max_intra_cluster_distance": 0.8073487281799316
+            },
+            {
+                "cluster_id": 8,
+                "cluster_size": 21979,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6191322803497314,
+                "max_intra_cluster_distance": 0.8218676447868347
+            },
+            {
+                "cluster_id": 9,
+                "cluster_size": 11112,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.5688478946685791,
+                "max_intra_cluster_distance": 0.7870790362358093
+            },
+            {
+                "cluster_id": 10,
+                "cluster_size": 15405,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.6383923888206482,
+                "max_intra_cluster_distance": 0.7779503464698792
+            },
+            {
+                "cluster_id": 11,
+                "cluster_size": 12311,
+                "sample_size": 500,
+                "mean_intra_cluster_distance": 0.62157142162323,
+                "max_intra_cluster_distance": 0.8312858939170837
+            }
+        ],
+        "mean_inter_cluster_centroid_distance": 0.5771160125732422,
+        "minimum_inter_cluster_centroid_distance": 0.2851274311542511,
+        "separation_status": "completed"
+    }
+]

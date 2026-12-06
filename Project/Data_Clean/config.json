@@ -1,0 +1,29 @@
+
+{
+    "input_csv": "Scraper_Data/scrapped_data.csv",
+
+    "output_csv": "Clean_Data/clean_data.csv",
+
+    "summary_json": "Clean_Data/summary.json",
+
+    "required_fields": [
+        "title",
+        "url",
+        "content"
+    ],
+
+    "min_title_chars": 5,
+
+    "min_content_chars": 100,
+
+    "failed_status_values": [
+        "failed",
+        "error",
+        "timeout",
+        "blocked"
+    ],
+
+    "progress_interval": 10000,
+
+    "log_level": "INFO"
+}

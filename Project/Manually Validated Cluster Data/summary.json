@@ -1,0 +1,35 @@
+{
+    "total_articles": 107589,
+    "num_clusters": 5,
+    "label_mapping": {
+        "Entertainment": 0,
+        "Health": 1,
+        "Lifestyle": 2,
+        "Science": 3,
+        "Technology": 4
+    },
+    "cluster_distribution": {
+        "Entertainment": {
+            "count": 3899,
+            "percentage": 3.62
+        },
+        "Health": {
+            "count": 7973,
+            "percentage": 7.41
+        },
+        "Lifestyle": {
+            "count": 7268,
+            "percentage": 6.76
+        },
+        "Science": {
+            "count": 9645,
+            "percentage": 8.96
+        },
+        "Technology": {
+            "count": 78804,
+            "percentage": 73.25
+        }
+    },
+    "labeling_methodology": "TF-IDF + K-Means unsupervised clustering followed by LLM-assisted topic labeling and manual validation across 5 concise single-word categories.",
+    "generated_at": "2026-12-05T08:32:10.049087"
+}

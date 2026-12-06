@@ -1,0 +1,156 @@
+{
+    "feature_engineering": {
+        "stage": "Feature Engineering",
+        "status": "completed",
+        "created_at": "2026-11-29T17:18:08.200523+00:00",
+        "input_file": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\processed_data.csv",
+        "processed_data_file": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\processed_data.csv",
+        "feature_index_file": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\feature_index.csv",
+        "total_input_articles": 109949,
+        "successfully_processed": 107589,
+        "excluded_articles": 2360,
+        "input_columns": {
+            "title": "title",
+            "summary": "summary",
+            "article_id": "article_id"
+        },
+        "text_preprocessing": {
+            "html_entities_decoded": true,
+            "html_tags_removed": true,
+            "whitespace_normalized": true,
+            "empty_titles_fallback_to_summary": true
+        },
+        "representations": {
+            "tfidf": {
+                "method": "TF-IDF",
+                "settings": {
+                    "max_features": 20000,
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "min_df": 2,
+                    "max_df": 0.98,
+                    "stop_words": "english",
+                    "sublinear_tf": true,
+                    "use_idf": true,
+                    "smooth_idf": true,
+                    "dtype": "float32"
+                },
+                "title": {
+                    "shape": [
+                        107589,
+                        20000
+                    ],
+                    "vocabulary_size": 20000,
+                    "nnz": 782058,
+                    "output": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\features\\tfidf_title_features.npz"
+                },
+                "summary": {
+                    "shape": [
+                        107589,
+                        20000
+                    ],
+                    "vocabulary_size": 20000,
+                    "nnz": 4064867,
+                    "output": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\features\\tfidf_summary_features.npz"
+                },
+                "combined": {
+                    "shape": [
+                        107589,
+                        20000
+                    ],
+                    "vocabulary_size": 20000,
+                    "nnz": 4374087,
+                    "output": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\features\\tfidf_combined_features.npz"
+                }
+            },
+            "tfidf_svd": {
+                "enabled": true,
+                "output": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\features\\tfidf_svd_features.npy",
+                "results": {
+                    "components": 100,
+                    "explained_variance_ratio": 0.0987476333975792,
+                    "explained_variance_percentage": 9.8748,
+                    "shape": [
+                        107589,
+                        100
+                    ],
+                    "output": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\features\\tfidf_svd_features.npy"
+                }
+            },
+            "semantic_embeddings": {
+                "enabled": true,
+                "model": "sentence-transformers/all-MiniLM-L6-v2",
+                "dimension": 384,
+                "settings": {
+                    "enabled": true,
+                    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+                    "embedding_dimension": 384,
+                    "max_sequence_length": 256,
+                    "batch_size": 64,
+                    "title_weight": 2.0,
+                    "summary_weight": 1.0,
+                    "normalize_embeddings": true,
+                    "device": "auto"
+                },
+                "results": {
+                    "device": "cpu",
+                    "dimension": 384,
+                    "title_output": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\features\\semantic_title_embeddings.npy",
+                    "summary_output": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\features\\semantic_summary_embeddings.npy",
+                    "combined_output": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\features\\semantic_embeddings.npy",
+                    "shape": [
+                        107589,
+                        384
+                    ]
+                }
+            }
+        },
+        "feature_index": {
+            "rows": 107589,
+            "mapping": "feature_index maps numerical feature rows to original article records."
+        },
+        "validation": {
+            "tfidf_shapes": {
+                "title": [
+                    107589,
+                    20000
+                ],
+                "summary": [
+                    107589,
+                    20000
+                ],
+                "combined": [
+                    107589,
+                    20000
+                ]
+            },
+            "semantic_shapes": {
+                "title": [
+                    107589,
+                    384
+                ],
+                "summary": [
+                    107589,
+                    384
+                ],
+                "combined": [
+                    107589,
+                    384
+                ]
+            },
+            "index_rows": 107589
+        },
+        "technical_decisions": [
+            "Title and summary are represented separately to allow independent comparison.",
+            "Combined title and summary representations are generated for downstream clustering.",
+            "TF-IDF captures statistical word importance and n-gram information.",
+            "SentenceTransformer embeddings capture semantic relationships.",
+            "Truncated SVD reduces the dimensionality of the combined TF-IDF representation.",
+            "Numerical arrays are stored separately and referenced through feature_index."
+        ],
+        "input_signature": "442011bce8d5a7106f2b908f04b4efe48e42ec0d5fc8726835609728537bcf2c",
+        "elapsed_seconds": 2197.81
+    }
+}

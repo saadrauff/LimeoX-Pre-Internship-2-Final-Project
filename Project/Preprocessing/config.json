@@ -1,0 +1,113 @@
+
+{
+    "provider": "Google Gemini",
+    "model": "gemini-3.1-flash-lite",
+
+    "input_file": "Clean_Data/clean_data.csv",
+    "output_file": "Processed_Data/processed_data.csv",
+
+    "checkpoint_file": "Preprocessing/.summarization_checkpoint.jsonl",
+    "report_file": "Processed_Data/summary.json",
+    "log_file": "Preprocessing/summarization.log",
+
+    "batch_size": 20,
+    "max_workers": 8,
+
+    "max_input_chars_per_article": 6000,
+    "max_output_tokens": 8192,
+
+    "preferred_summary_sentences": 3,
+    "max_summary_sentences": 5,
+
+    "temperature": 0.2,
+
+    "max_retries": 4,
+    "retry_delay_seconds": 10,
+    "request_timeout_seconds": 180,
+
+    "save_output_every_batches": 5,
+    "save_report_every_batches": 10,
+
+    "feature_engineering": {
+        "input_file": "Processed_Data/processed_data.csv",
+        "processed_output": "Processed_Data/processed_data.csv",
+
+        "report_file": "Processed_Data/summary.json",
+        "preprocessing_report_file": "Preprocessing/summary.json",
+
+        "index_output": "Processed_Data/feature_index.csv",
+
+        "tfidf_title_output": "Processed_Data/features/tfidf_title_features.npz",
+        "tfidf_summary_output": "Processed_Data/features/tfidf_summary_features.npz",
+        "tfidf_combined_output": "Processed_Data/features/tfidf_combined_features.npz",
+
+        "tfidf_svd_output": "Processed_Data/features/tfidf_svd_features.npy",
+
+        "semantic_title_output": "Processed_Data/features/semantic_title_embeddings.npy",
+        "semantic_summary_output": "Processed_Data/features/semantic_summary_embeddings.npy",
+        "semantic_output": "Processed_Data/features/semantic_embeddings.npy",
+
+        "checkpoint_file": "Preprocessing/.feature_checkpoint.json",
+        "manifest_file": "Processed_Data/features/feature_manifest.json",
+
+        "title_column": "title",
+        "summary_column": "summary",
+        "id_column": "article_id",
+
+        "tfidf": {
+            "max_features": 20000,
+            "ngram_range": [1, 2],
+            "min_df": 2,
+            "max_df": 0.98,
+            "stop_words": "english",
+            "sublinear_tf": true,
+            "use_idf": true,
+            "smooth_idf": true,
+            "dtype": "float32"
+        },
+
+        "svd": {
+            "enabled": true,
+            "n_components": 100,
+            "random_state": 42,
+            "n_iter": 7
+        },
+
+        "semantic": {
+            "enabled": true,
+            "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+            "embedding_dimension": 384,
+            "max_sequence_length": 256,
+            "title_weight": 2.0,
+            "summary_weight": 1.0,
+            "normalize_embeddings": true,
+            "batch_size": 64,
+            "device": "auto"
+        },
+
+        "processing": {
+            "random_seed": 42,
+            "exclude_empty_summaries": true,
+            "resume_enabled": true,
+            "overwrite_existing": true,
+            "update_processed_csv": true
+        }
+    },
+
+   "data_splitting": {
+    "input_data": "Processed_Data/processed_data.csv",
+    "cluster_data": "Cluster_Data/cluster_data.csv",
+    "cluster_labels": "Cluster_Data/labeling/cluster_labels.csv",
+    "output_dir": "Train-Test_Data",
+    "cluster_column": "hybrid_hierarchical_cluster_id",
+    "article_id_column": "article_id",
+    "cluster_id_column": "cluster_id",
+    "label_column": "broad_category",
+    "train_ratio": 0.70,
+    "validation_ratio": 0.15,
+    "test_ratio": 0.15,
+    "random_state": 42,
+    "stratified": true,
+    "minimum_class_samples": 5
+}
+}

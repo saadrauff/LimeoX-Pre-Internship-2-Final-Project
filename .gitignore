@@ -1,0 +1,17 @@
+﻿*
+!.gitignore
+!.gitattributes
+!Project/
+!Project/**
+Project/**/__pycache__/
+Project/**/*.pyc
+Project/**/.ipynb_checkpoints/
+Project/Model_Result/best_model.pt
+Project/Model_Result/checkpoint/
+Project/Model_Result/best_model_hf/rng_state.pth
+Project/Model_Result/best_model_hf/scaler.pt
+Project/Model_Result/best_model_hf/scheduler.pt
+Project/Model_Result/best_model_hf/training_args.bin
+Project/**/*.npy
+Project/**/*.npz
+Project/**/*.joblib

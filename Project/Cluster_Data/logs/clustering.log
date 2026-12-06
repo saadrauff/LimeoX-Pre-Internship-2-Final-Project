@@ -1,0 +1,1010 @@
+2026-11-30 20:14:42,709 | INFO | ===========================================================================
+2026-11-30 20:14:42,713 | INFO | NEWS ARTICLE MULTI-REPRESENTATION CLUSTERING
+2026-11-30 20:14:42,714 | INFO | ===========================================================================
+2026-11-30 20:14:42,715 | INFO | ===========================================================================
+2026-11-30 20:14:42,715 | INFO | LOADING AND ALIGNING CLUSTERING INPUTS
+2026-11-30 20:14:42,716 | INFO | ===========================================================================
+2026-11-30 20:14:42,716 | INFO | Reading processed dataset: C:\Users\muham\OneDrive\Desktop\Project\Processed_Data\processed_data.csv
+2026-11-30 20:15:26,286 | INFO | Reading feature index: C:\Users\muham\OneDrive\Desktop\Project\Processed_Data\feature_index.csv
+2026-11-30 20:15:27,624 | INFO | Loading TF-IDF feature matrix
+2026-11-30 20:15:27,659 | INFO | Loading semantic feature matrix
+2026-11-30 20:15:27,665 | INFO | Original row counts | dataset=109949 | feature_index=107589 | tfidf=107589 | semantic=107589
+2026-11-30 20:15:29,501 | INFO | Aligning processed dataset with feature index using article_id
+2026-11-30 20:15:31,567 | INFO | ---------------------------------------------------------------------------
+2026-11-30 20:15:31,573 | INFO | INPUT ALIGNMENT COMPLETED SUCCESSFULLY
+2026-11-30 20:15:31,573 | INFO | ---------------------------------------------------------------------------
+2026-11-30 20:15:31,573 | INFO | Original processed dataset rows: 109949
+2026-11-30 20:15:31,574 | INFO | Feature index rows: 107589
+2026-11-30 20:15:31,574 | INFO | Excluded dataset rows without feature vectors: 2360
+2026-11-30 20:15:31,574 | INFO | Final aligned dataset rows: 107589
+2026-11-30 20:15:31,575 | INFO | TF-IDF matrix shape: (107589, 100)
+2026-11-30 20:15:31,576 | INFO | Semantic matrix shape: (107589, 384)
+2026-11-30 20:15:31,576 | INFO | Article ID alignment: VERIFIED
+2026-11-30 20:15:31,576 | INFO | ===========================================================================
+2026-11-30 20:15:31,662 | INFO | ===========================================================================
+2026-11-30 20:15:31,662 | INFO | STARTING REPRESENTATION: tfidf_only
+2026-11-30 20:15:31,663 | INFO | ===========================================================================
+2026-11-30 20:15:32,155 | INFO | Representation built | name=tfidf_only | shape=(107589, 100)
+2026-11-30 20:15:32,157 | INFO | PCA starting | rows=107589 | dimensions=100 | components=50
+2026-11-30 20:15:34,408 | INFO | PCA completed | shape=(107589, 50) | explained_variance=0.6380
+2026-11-30 20:15:35,306 | INFO | MiniBatchKMeans starting | rows=107589 | clusters=12
+2026-11-30 20:15:37,116 | INFO | MiniBatchKMeans completed | clusters=12
+2026-11-30 20:15:46,535 | INFO | Visualization saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\tfidf_only\plots\minibatchkmeans.png
+2026-11-30 20:15:46,958 | INFO | RESULT | representation=tfidf_only | algorithm=MiniBatchKMeans | clusters=12 | noise=0 | silhouette=0.12615089118480682
+2026-11-30 20:15:47,566 | INFO | DBSCAN epsilon candidates | min_samples=5 | values=[0.6876289427280426]
+2026-11-30 20:15:47,567 | INFO | Starting experiment: DBSCAN_min5_eps0.687629
+2026-11-30 20:15:47,567 | INFO | DBSCAN starting | rows=107589 | eps=0.687629 | min_samples=5
+2026-11-30 20:15:47,603 | INFO | DBSCAN pass 1: core detection.
+2026-11-30 20:15:51,365 | INFO | DBSCAN core progress: 10240/107589 | core=10235
+2026-11-30 20:15:54,144 | INFO | DBSCAN core progress: 20224/107589 | core=20219
+2026-11-30 20:15:56,600 | INFO | DBSCAN core progress: 30208/107589 | core=30203
+2026-11-30 20:15:58,965 | INFO | DBSCAN core progress: 40192/107589 | core=40187
+2026-11-30 20:16:01,044 | INFO | DBSCAN core progress: 50176/107589 | core=50170
+2026-11-30 20:16:03,021 | INFO | DBSCAN core progress: 60160/107589 | core=60154
+2026-11-30 20:16:05,418 | INFO | DBSCAN core progress: 70144/107589 | core=70137
+2026-11-30 20:16:07,448 | INFO | DBSCAN core progress: 80128/107589 | core=80121
+2026-11-30 20:16:10,004 | INFO | DBSCAN core progress: 90112/107589 | core=90105
+2026-11-30 20:16:12,369 | INFO | DBSCAN core progress: 100096/107589 | core=100088
+2026-11-30 20:16:13,956 | INFO | DBSCAN core progress: 107589/107589 | core=107580
+2026-11-30 20:16:13,959 | INFO | DBSCAN core points: 107580/107589
+2026-11-30 20:16:13,960 | INFO | DBSCAN pass 2: core connectivity.
+2026-11-30 20:16:14,180 | INFO | DBSCAN connectivity: 256/107580
+2026-11-30 20:16:28,546 | INFO | DBSCAN connectivity: 10240/107580
+2026-11-30 20:16:37,894 | INFO | DBSCAN connectivity: 20224/107580
+2026-11-30 20:16:48,850 | INFO | DBSCAN connectivity: 30208/107580
+2026-11-30 20:17:06,415 | INFO | DBSCAN connectivity: 40192/107580
+2026-11-30 20:17:26,680 | INFO | DBSCAN connectivity: 50176/107580
+2026-11-30 20:17:48,591 | INFO | DBSCAN connectivity: 60160/107580
+2026-11-30 20:18:21,538 | INFO | DBSCAN connectivity: 70144/107580
+2026-11-30 20:18:36,139 | INFO | DBSCAN connectivity: 80128/107580
+2026-11-30 20:18:47,641 | INFO | DBSCAN connectivity: 90112/107580
+2026-11-30 20:18:58,038 | INFO | DBSCAN connectivity: 100096/107580
+2026-11-30 20:19:01,995 | INFO | DBSCAN pass 3: border assignment.
+2026-11-30 20:19:02,026 | INFO | DBSCAN border progress: 9/9
+2026-11-30 20:19:02,051 | INFO | DBSCAN completed | clusters=1 | noise=2 | noise_percentage=0.00%
+2026-11-30 20:19:03,169 | INFO | Visualization saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\tfidf_only\plots\dbscan_min5_eps0_687629.png
+2026-11-30 20:19:03,213 | INFO | RESULT | representation=tfidf_only | algorithm=DBSCAN_min5_eps0.687629 | clusters=1 | noise=2 | silhouette=None
+2026-11-30 20:19:03,878 | INFO | Hierarchical starting | rows=107589 | micro_clusters=1000 | target_clusters=12
+2026-11-30 20:19:10,359 | INFO | Micro-clustering completed | rows=107589 | centers=1000
+2026-11-30 20:19:10,359 | INFO | Custom Ward merging | centers=1000 | target=12
+2026-11-30 20:19:10,655 | INFO | Ward initial distances created | pairs=499500
+2026-11-30 20:19:10,741 | INFO | Ward progress | merges=100/988 | remaining_clusters=900 | heap_size=594067
+2026-11-30 20:19:10,814 | INFO | Ward progress | merges=200/988 | remaining_clusters=800 | heap_size=678518
+2026-11-30 20:19:10,896 | INFO | Ward progress | merges=300/988 | remaining_clusters=700 | heap_size=752783
+2026-11-30 20:19:10,944 | INFO | Ward progress | merges=400/988 | remaining_clusters=600 | heap_size=816715
+2026-11-30 20:19:10,999 | INFO | Ward progress | merges=500/988 | remaining_clusters=500 | heap_size=869660
+2026-11-30 20:19:11,049 | INFO | Ward progress | merges=600/988 | remaining_clusters=400 | heap_size=911063
+2026-11-30 20:19:11,117 | INFO | Ward progress | merges=700/988 | remaining_clusters=300 | heap_size=935822
+2026-11-30 20:19:11,296 | INFO | Ward progress | merges=800/988 | remaining_clusters=200 | heap_size=929053
+2026-11-30 20:19:12,784 | INFO | Ward progress | merges=900/988 | remaining_clusters=100 | heap_size=556390
+2026-11-30 20:19:14,953 | INFO | Ward progress | merges=988/988 | remaining_clusters=12 | heap_size=833
+2026-11-30 20:19:14,956 | INFO | Custom Ward completed | centers=1000 | merges=988 | clusters=12
+2026-11-30 20:19:14,959 | INFO | Hierarchical article assignment completed | rows=107589 | clusters=12
+2026-11-30 20:19:14,973 | INFO | Hierarchical completed | rows=107589 | clusters=12 | model=C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\tfidf_only\models\hierarchical_model.joblib
+2026-11-30 20:19:16,228 | INFO | Visualization saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\tfidf_only\plots\hierarchical.png
+2026-11-30 20:19:16,243 | INFO | RESULT | representation=tfidf_only | algorithm=Hierarchical | clusters=12 | noise=0 | silhouette=0.1246844232082367
+2026-11-30 20:19:16,460 | INFO | Representation completed: tfidf_only | duration=224.80 seconds
+2026-11-30 20:21:16,538 | INFO | ===========================================================================
+2026-11-30 20:21:17,190 | INFO | STARTING REPRESENTATION: semantic_only
+2026-11-30 20:21:17,192 | INFO | ===========================================================================
+2026-11-30 20:21:28,629 | INFO | Representation built | name=semantic_only | shape=(107589, 384)
+2026-11-30 20:21:28,632 | INFO | PCA starting | rows=107589 | dimensions=384 | components=50
+2026-11-30 20:21:46,705 | INFO | PCA completed | shape=(107589, 50) | explained_variance=0.5059
+2026-11-30 20:21:47,315 | INFO | MiniBatchKMeans starting | rows=107589 | clusters=12
+2026-11-30 20:21:48,632 | INFO | MiniBatchKMeans completed | clusters=12
+2026-11-30 20:21:50,655 | INFO | Visualization saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\semantic_only\plots\minibatchkmeans.png
+2026-11-30 20:21:50,693 | INFO | RESULT | representation=semantic_only | algorithm=MiniBatchKMeans | clusters=12 | noise=0 | silhouette=0.091667540371418
+2026-11-30 20:21:51,052 | INFO | DBSCAN epsilon candidates | min_samples=5 | values=[0.6491113066673279]
+2026-11-30 20:21:51,053 | INFO | Starting experiment: DBSCAN_min5_eps0.649111
+2026-11-30 20:21:51,053 | INFO | DBSCAN starting | rows=107589 | eps=0.649111 | min_samples=5
+2026-11-30 20:21:51,057 | INFO | DBSCAN pass 1: core detection.
+2026-11-30 20:21:59,668 | INFO | DBSCAN core progress: 10240/107589 | core=10240
+2026-11-30 20:22:03,002 | INFO | DBSCAN core progress: 20224/107589 | core=20224
+2026-11-30 20:22:05,264 | INFO | DBSCAN core progress: 30208/107589 | core=30208
+2026-11-30 20:22:07,873 | INFO | DBSCAN core progress: 40192/107589 | core=40191
+2026-11-30 20:22:10,237 | INFO | DBSCAN core progress: 50176/107589 | core=50174
+2026-11-30 20:22:14,075 | INFO | DBSCAN core progress: 60160/107589 | core=60157
+2026-11-30 20:22:17,434 | INFO | DBSCAN core progress: 70144/107589 | core=70141
+2026-11-30 20:22:19,726 | INFO | DBSCAN core progress: 80128/107589 | core=80125
+2026-11-30 20:22:21,977 | INFO | DBSCAN core progress: 90112/107589 | core=90109
+2026-11-30 20:22:24,102 | INFO | DBSCAN core progress: 100096/107589 | core=100093
+2026-11-30 20:22:25,669 | INFO | DBSCAN core progress: 107589/107589 | core=107586
+2026-11-30 20:22:25,670 | INFO | DBSCAN core points: 107586/107589
+2026-11-30 20:22:25,670 | INFO | DBSCAN pass 2: core connectivity.
+2026-11-30 20:22:26,294 | INFO | DBSCAN connectivity: 256/107586
+2026-11-30 20:22:37,893 | INFO | DBSCAN connectivity: 10240/107586
+2026-11-30 20:22:47,455 | INFO | DBSCAN connectivity: 20224/107586
+2026-11-30 20:23:02,651 | INFO | DBSCAN connectivity: 30208/107586
+2026-11-30 20:23:14,202 | INFO | DBSCAN connectivity: 40192/107586
+2026-11-30 20:23:38,446 | INFO | DBSCAN connectivity: 50176/107586
+2026-11-30 20:24:03,820 | INFO | DBSCAN connectivity: 60160/107586
+2026-11-30 20:24:38,322 | INFO | DBSCAN connectivity: 70144/107586
+2026-11-30 20:24:51,307 | INFO | DBSCAN connectivity: 80128/107586
+2026-11-30 20:25:01,288 | INFO | DBSCAN connectivity: 90112/107586
+2026-11-30 20:25:15,861 | INFO | DBSCAN connectivity: 100096/107586
+2026-11-30 20:25:22,007 | INFO | DBSCAN pass 3: border assignment.
+2026-11-30 20:25:22,019 | INFO | DBSCAN border progress: 3/3
+2026-11-30 20:25:22,024 | INFO | DBSCAN completed | clusters=1 | noise=0 | noise_percentage=0.00%
+2026-11-30 20:25:24,547 | INFO | Visualization saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\semantic_only\plots\dbscan_min5_eps0_649111.png
+2026-11-30 20:25:24,619 | INFO | RESULT | representation=semantic_only | algorithm=DBSCAN_min5_eps0.649111 | clusters=1 | noise=0 | silhouette=None
+2026-11-30 20:25:25,384 | INFO | Hierarchical starting | rows=107589 | micro_clusters=1000 | target_clusters=12
+2026-11-30 20:25:36,229 | INFO | Micro-clustering completed | rows=107589 | centers=1000
+2026-11-30 20:25:36,230 | INFO | Custom Ward merging | centers=1000 | target=12
+2026-11-30 20:25:45,325 | INFO | Ward initial distances created | pairs=499500
+2026-11-30 20:25:45,530 | INFO | Ward progress | merges=100/988 | remaining_clusters=900 | heap_size=594125
+2026-11-30 20:25:45,683 | INFO | Ward progress | merges=200/988 | remaining_clusters=800 | heap_size=678611
+2026-11-30 20:25:45,834 | INFO | Ward progress | merges=300/988 | remaining_clusters=700 | heap_size=752905
+2026-11-30 20:25:45,941 | INFO | Ward progress | merges=400/988 | remaining_clusters=600 | heap_size=816514
+2026-11-30 20:25:46,061 | INFO | Ward progress | merges=500/988 | remaining_clusters=500 | heap_size=869219
+2026-11-30 20:25:46,191 | INFO | Ward progress | merges=600/988 | remaining_clusters=400 | heap_size=909420
+2026-11-30 20:25:46,378 | INFO | Ward progress | merges=700/988 | remaining_clusters=300 | heap_size=929247
+2026-11-30 20:25:47,111 | INFO | Ward progress | merges=800/988 | remaining_clusters=200 | heap_size=879061
+2026-11-30 20:25:51,432 | INFO | Ward progress | merges=900/988 | remaining_clusters=100 | heap_size=346134
+2026-11-30 20:25:53,241 | INFO | Ward progress | merges=988/988 | remaining_clusters=12 | heap_size=1217
+2026-11-30 20:25:53,246 | INFO | Custom Ward completed | centers=1000 | merges=988 | clusters=12
+2026-11-30 20:25:53,255 | INFO | Hierarchical article assignment completed | rows=107589 | clusters=12
+2026-11-30 20:25:53,306 | INFO | Hierarchical completed | rows=107589 | clusters=12 | model=C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\semantic_only\models\hierarchical_model.joblib
+2026-11-30 20:25:55,991 | INFO | Visualization saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\semantic_only\plots\hierarchical.png
+2026-11-30 20:25:56,445 | INFO | RESULT | representation=semantic_only | algorithm=Hierarchical | clusters=12 | noise=0 | silhouette=0.08166253566741943
+2026-11-30 20:25:58,328 | INFO | Representation completed: semantic_only | duration=281.14 seconds
+2026-11-30 20:27:43,800 | INFO | ===========================================================================
+2026-11-30 20:27:43,900 | INFO | STARTING REPRESENTATION: hybrid
+2026-11-30 20:27:43,900 | INFO | ===========================================================================
+2026-11-30 20:27:53,701 | INFO | Representation built | name=hybrid | shape=(107589, 484)
+2026-11-30 20:27:53,764 | INFO | PCA starting | rows=107589 | dimensions=484 | components=50
+2026-11-30 20:28:25,848 | INFO | PCA completed | shape=(107589, 50) | explained_variance=0.4959
+2026-11-30 20:28:31,363 | INFO | MiniBatchKMeans starting | rows=107589 | clusters=12
+2026-11-30 20:28:32,850 | INFO | MiniBatchKMeans completed | clusters=12
+2026-11-30 20:28:36,138 | INFO | Visualization saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\hybrid\plots\minibatchkmeans.png
+2026-11-30 20:28:36,388 | INFO | RESULT | representation=hybrid | algorithm=MiniBatchKMeans | clusters=12 | noise=0 | silhouette=0.09876635670661926
+2026-11-30 20:28:37,332 | INFO | DBSCAN epsilon candidates | min_samples=5 | values=[0.6394294023513794]
+2026-11-30 20:28:37,333 | INFO | Starting experiment: DBSCAN_min5_eps0.639429
+2026-11-30 20:28:37,334 | INFO | DBSCAN starting | rows=107589 | eps=0.639429 | min_samples=5
+2026-11-30 20:28:37,373 | INFO | DBSCAN pass 1: core detection.
+2026-11-30 20:28:43,568 | INFO | DBSCAN core progress: 10240/107589 | core=10240
+2026-11-30 20:28:50,688 | INFO | DBSCAN core progress: 20224/107589 | core=20224
+2026-11-30 20:28:58,864 | INFO | DBSCAN core progress: 30208/107589 | core=30208
+2026-11-30 20:29:03,954 | INFO | DBSCAN core progress: 40192/107589 | core=40191
+2026-11-30 20:29:07,751 | INFO | DBSCAN core progress: 50176/107589 | core=50175
+2026-11-30 20:29:11,277 | INFO | DBSCAN core progress: 60160/107589 | core=60158
+2026-11-30 20:29:15,657 | INFO | DBSCAN core progress: 70144/107589 | core=70142
+2026-11-30 20:29:19,653 | INFO | DBSCAN core progress: 80128/107589 | core=80126
+2026-11-30 20:29:23,026 | INFO | DBSCAN core progress: 90112/107589 | core=90110
+2026-11-30 20:29:26,605 | INFO | DBSCAN core progress: 100096/107589 | core=100094
+2026-11-30 20:29:29,304 | INFO | DBSCAN core progress: 107589/107589 | core=107587
+2026-11-30 20:29:29,309 | INFO | DBSCAN core points: 107587/107589
+2026-11-30 20:29:29,311 | INFO | DBSCAN pass 2: core connectivity.
+2026-11-30 20:29:29,874 | INFO | DBSCAN connectivity: 256/107587
+2026-11-30 20:29:51,244 | INFO | DBSCAN connectivity: 10240/107587
+2026-11-30 20:30:10,471 | INFO | DBSCAN connectivity: 20224/107587
+2026-11-30 20:30:41,564 | INFO | DBSCAN connectivity: 30208/107587
+2026-11-30 20:31:02,746 | INFO | DBSCAN connectivity: 40192/107587
+2026-11-30 20:31:28,952 | INFO | DBSCAN connectivity: 50176/107587
+2026-11-30 20:31:51,318 | INFO | DBSCAN connectivity: 60160/107587
+2026-11-30 20:32:26,166 | INFO | DBSCAN connectivity: 70144/107587
+2026-11-30 20:32:39,483 | INFO | DBSCAN connectivity: 80128/107587
+2026-11-30 20:32:49,479 | INFO | DBSCAN connectivity: 90112/107587
+2026-11-30 20:33:04,035 | INFO | DBSCAN connectivity: 100096/107587
+2026-11-30 20:33:09,579 | INFO | DBSCAN pass 3: border assignment.
+2026-11-30 20:33:09,609 | INFO | DBSCAN border progress: 2/2
+2026-11-30 20:33:09,630 | INFO | DBSCAN completed | clusters=1 | noise=0 | noise_percentage=0.00%
+2026-11-30 20:33:10,866 | INFO | Visualization saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\hybrid\plots\dbscan_min5_eps0_639429.png
+2026-11-30 20:33:10,993 | INFO | RESULT | representation=hybrid | algorithm=DBSCAN_min5_eps0.639429 | clusters=1 | noise=0 | silhouette=None
+2026-11-30 20:33:11,980 | INFO | Hierarchical starting | rows=107589 | micro_clusters=1000 | target_clusters=12
+2026-11-30 20:33:26,175 | INFO | Micro-clustering completed | rows=107589 | centers=1000
+2026-11-30 20:33:26,175 | INFO | Custom Ward merging | centers=1000 | target=12
+2026-11-30 20:33:27,457 | INFO | Ward initial distances created | pairs=499500
+2026-11-30 20:33:27,683 | INFO | Ward progress | merges=100/988 | remaining_clusters=900 | heap_size=594086
+2026-11-30 20:33:27,829 | INFO | Ward progress | merges=200/988 | remaining_clusters=800 | heap_size=678570
+2026-11-30 20:33:27,954 | INFO | Ward progress | merges=300/988 | remaining_clusters=700 | heap_size=752912
+2026-11-30 20:33:28,094 | INFO | Ward progress | merges=400/988 | remaining_clusters=600 | heap_size=816629
+2026-11-30 20:33:28,213 | INFO | Ward progress | merges=500/988 | remaining_clusters=500 | heap_size=869507
+2026-11-30 20:33:28,320 | INFO | Ward progress | merges=600/988 | remaining_clusters=400 | heap_size=909584
+2026-11-30 20:33:28,506 | INFO | Ward progress | merges=700/988 | remaining_clusters=300 | heap_size=932983
+2026-11-30 20:33:29,070 | INFO | Ward progress | merges=800/988 | remaining_clusters=200 | heap_size=883533
+2026-11-30 20:33:32,723 | INFO | Ward progress | merges=900/988 | remaining_clusters=100 | heap_size=388567
+2026-11-30 20:33:34,818 | INFO | Ward progress | merges=988/988 | remaining_clusters=12 | heap_size=2089
+2026-11-30 20:33:34,825 | INFO | Custom Ward completed | centers=1000 | merges=988 | clusters=12
+2026-11-30 20:33:34,830 | INFO | Hierarchical article assignment completed | rows=107589 | clusters=12
+2026-11-30 20:33:34,854 | INFO | Hierarchical completed | rows=107589 | clusters=12 | model=C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\hybrid\models\hierarchical_model.joblib
+2026-11-30 20:33:36,036 | INFO | Visualization saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\hybrid\plots\hierarchical.png
+2026-11-30 20:33:36,109 | INFO | RESULT | representation=hybrid | algorithm=Hierarchical | clusters=12 | noise=0 | silhouette=0.08116690069437027
+2026-11-30 20:33:36,874 | INFO | Representation completed: hybrid | duration=352.97 seconds
+2026-11-30 20:38:46,974 | INFO | ===========================================================================
+2026-11-30 20:38:46,991 | INFO | CLUSTERING PIPELINE FINISHED
+2026-11-30 20:38:46,991 | INFO | ===========================================================================
+2026-11-30 20:38:46,992 | INFO | Dataset rows: 107589
+2026-11-30 20:38:46,992 | INFO | Completed experiments: 9
+2026-11-30 20:38:46,992 | INFO | Failed experiments: 0
+2026-11-30 20:38:46,993 | INFO | Total duration: 1364.54 seconds
+2026-11-30 20:38:46,999 | INFO | Overall status: completed
+2026-11-30 20:38:47,000 | INFO | ===========================================================================
+2026-11-30 22:35:06,968 | INFO | ===========================================================================
+2026-11-30 22:35:06,968 | INFO | NEWS ARTICLE MULTI-REPRESENTATION CLUSTERING
+2026-11-30 22:35:06,968 | INFO | ===========================================================================
+2026-11-30 22:35:06,970 | INFO | Reading processed dataset.
+2026-11-30 22:35:13,232 | INFO | Reading feature index.
+2026-11-30 22:35:13,329 | INFO | Loading feature matrices.
+2026-11-30 22:35:14,228 | INFO | Alignment verified | rows=107589 | tfidf=(107589, 100) | semantic=(107589, 384)
+2026-11-30 22:35:14,229 | INFO | Processed rows excluded because they lack feature vectors: 2360
+2026-11-30 22:35:14,262 | INFO | ===========================================================================
+2026-11-30 22:35:14,262 | INFO | STARTING REPRESENTATION: tfidf_only
+2026-11-30 22:35:14,380 | INFO | Representation built | name=tfidf_only | shape=(107589, 100)
+2026-11-30 22:35:14,380 | INFO | PCA starting | rows=107589 | input_features=100 | components=50
+2026-11-30 22:35:16,003 | INFO | PCA completed | shape=(107589, 50) | explained_variance=0.63798
+2026-11-30 22:35:16,298 | INFO | KMeans starting | rows=107589 | clusters=12
+2026-11-30 22:35:16,830 | INFO | KMeans completed | actual_clusters=12
+2026-11-30 22:35:18,847 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\tfidf_only\plots\minibatchkmeans.png
+2026-11-30 22:35:18,847 | INFO | RESULT | representation=tfidf_only | algorithm=MiniBatchKMeans | status=completed | quality=valid_clusters | clusters=12 | noise=0 | silhouette=0.12615089118480682
+2026-11-30 22:35:30,926 | INFO | DBSCAN epsilon candidates | min_samples=5 | values=[0.48429154, 0.5366227, 0.58164032, 0.62526734]
+2026-11-30 22:35:30,996 | INFO | DBSCAN epsilon candidates | min_samples=10 | values=[0.53040563, 0.58100894, 0.62683998, 0.6680794]
+2026-11-30 22:35:30,996 | INFO | Starting DBSCAN_min5_eps0.484292
+2026-11-30 22:35:31,003 | INFO | DBSCAN starting | rows=107589 | eps=0.48429154 | min_samples=5
+2026-11-30 22:35:33,524 | INFO | DBSCAN core detection: 10048/107589 | core=5886
+2026-11-30 22:35:35,820 | INFO | DBSCAN core detection: 20032/107589 | core=12857
+2026-11-30 22:35:38,122 | INFO | DBSCAN core detection: 30016/107589 | core=20302
+2026-11-30 22:35:40,462 | INFO | DBSCAN core detection: 40000/107589 | core=28503
+2026-11-30 22:35:42,792 | INFO | DBSCAN core detection: 50048/107589 | core=36542
+2026-11-30 22:35:45,159 | INFO | DBSCAN core detection: 60032/107589 | core=43929
+2026-11-30 22:35:47,516 | INFO | DBSCAN core detection: 70016/107589 | core=51825
+2026-11-30 22:35:49,731 | INFO | DBSCAN core detection: 80000/107589 | core=58304
+2026-11-30 22:35:52,089 | INFO | DBSCAN core detection: 90048/107589 | core=65854
+2026-11-30 22:35:54,322 | INFO | DBSCAN core detection: 100032/107589 | core=73657
+2026-11-30 22:35:56,003 | INFO | DBSCAN core detection: 107589/107589 | core=78571
+2026-11-30 22:35:56,004 | INFO | DBSCAN core points: 78571/107589
+2026-11-30 22:35:56,021 | INFO | DBSCAN connectivity: 64/78571
+2026-11-30 22:35:59,220 | INFO | DBSCAN connectivity: 10048/78571
+2026-11-30 22:36:01,982 | INFO | DBSCAN connectivity: 20032/78571
+2026-11-30 22:36:06,396 | INFO | DBSCAN connectivity: 30016/78571
+2026-11-30 22:36:11,366 | INFO | DBSCAN connectivity: 40000/78571
+2026-11-30 22:36:22,000 | INFO | DBSCAN connectivity: 50048/78571
+2026-11-30 22:36:25,336 | INFO | DBSCAN connectivity: 60032/78571
+2026-11-30 22:36:28,211 | INFO | DBSCAN connectivity: 70016/78571
+2026-11-30 22:36:32,062 | INFO | DBSCAN border assignment: 64/29018
+2026-11-30 22:36:34,309 | INFO | DBSCAN border assignment: 10048/29018
+2026-11-30 22:36:36,446 | INFO | DBSCAN border assignment: 20032/29018
+2026-11-30 22:36:38,446 | INFO | DBSCAN finished | clusters=46 | noise=16759 | noise_pct=15.577
+2026-11-30 22:36:38,451 | INFO | Starting DBSCAN_min5_eps0.536623
+2026-11-30 22:36:38,456 | INFO | DBSCAN starting | rows=107589 | eps=0.53662270 | min_samples=5
+2026-11-30 22:36:40,814 | INFO | DBSCAN core detection: 10048/107589 | core=8046
+2026-11-30 22:36:42,831 | INFO | DBSCAN core detection: 20032/107589 | core=16757
+2026-11-30 22:36:45,012 | INFO | DBSCAN core detection: 30016/107589 | core=25847
+2026-11-30 22:36:47,232 | INFO | DBSCAN core detection: 40000/107589 | core=34999
+2026-11-30 22:36:49,480 | INFO | DBSCAN core detection: 50048/107589 | core=44285
+2026-11-30 22:36:51,722 | INFO | DBSCAN core detection: 60032/107589 | core=53258
+2026-11-30 22:36:54,093 | INFO | DBSCAN core detection: 70016/107589 | core=62224
+2026-11-30 22:36:56,280 | INFO | DBSCAN core detection: 80000/107589 | core=70774
+2026-11-30 22:36:58,538 | INFO | DBSCAN core detection: 90048/107589 | core=79848
+2026-11-30 22:37:00,791 | INFO | DBSCAN core detection: 100032/107589 | core=88989
+2026-11-30 22:37:02,501 | INFO | DBSCAN core detection: 107589/107589 | core=95322
+2026-11-30 22:37:02,502 | INFO | DBSCAN core points: 95322/107589
+2026-11-30 22:37:02,521 | INFO | DBSCAN connectivity: 64/95322
+2026-11-30 22:37:06,596 | INFO | DBSCAN connectivity: 10048/95322
+2026-11-30 22:37:09,768 | INFO | DBSCAN connectivity: 20032/95322
+2026-11-30 22:37:14,646 | INFO | DBSCAN connectivity: 30016/95322
+2026-11-30 22:37:19,567 | INFO | DBSCAN connectivity: 40000/95322
+2026-11-30 22:37:26,046 | INFO | DBSCAN connectivity: 50048/95322
+2026-11-30 22:37:42,158 | INFO | DBSCAN connectivity: 60032/95322
+2026-11-30 22:37:46,231 | INFO | DBSCAN connectivity: 70016/95322
+2026-11-30 22:37:49,819 | INFO | DBSCAN connectivity: 80000/95322
+2026-11-30 22:37:55,279 | INFO | DBSCAN connectivity: 90048/95322
+2026-11-30 22:37:56,726 | INFO | DBSCAN border assignment: 64/12267
+2026-11-30 22:37:58,951 | INFO | DBSCAN border assignment: 10048/12267
+2026-11-30 22:37:59,444 | INFO | DBSCAN finished | clusters=5 | noise=4934 | noise_pct=4.586
+2026-11-30 22:37:59,448 | INFO | Starting DBSCAN_min5_eps0.581640
+2026-11-30 22:37:59,451 | INFO | DBSCAN starting | rows=107589 | eps=0.58164032 | min_samples=5
+2026-11-30 22:38:01,763 | INFO | DBSCAN core detection: 10048/107589 | core=9350
+2026-11-30 22:38:03,875 | INFO | DBSCAN core detection: 20032/107589 | core=18903
+2026-11-30 22:38:06,004 | INFO | DBSCAN core detection: 30016/107589 | core=28626
+2026-11-30 22:38:08,136 | INFO | DBSCAN core detection: 40000/107589 | core=38330
+2026-11-30 22:38:10,414 | INFO | DBSCAN core detection: 50048/107589 | core=48150
+2026-11-30 22:38:12,655 | INFO | DBSCAN core detection: 60032/107589 | core=57865
+2026-11-30 22:38:15,058 | INFO | DBSCAN core detection: 70016/107589 | core=67468
+2026-11-30 22:38:17,307 | INFO | DBSCAN core detection: 80000/107589 | core=77030
+2026-11-30 22:38:19,446 | INFO | DBSCAN core detection: 90048/107589 | core=86800
+2026-11-30 22:38:21,710 | INFO | DBSCAN core detection: 100032/107589 | core=96521
+2026-11-30 22:38:23,372 | INFO | DBSCAN core detection: 107589/107589 | core=103705
+2026-11-30 22:38:23,372 | INFO | DBSCAN core points: 103705/107589
+2026-11-30 22:38:23,392 | INFO | DBSCAN connectivity: 64/103705
+2026-11-30 22:38:28,662 | INFO | DBSCAN connectivity: 10048/103705
+2026-11-30 22:38:32,433 | INFO | DBSCAN connectivity: 20032/103705
+2026-11-30 22:38:36,796 | INFO | DBSCAN connectivity: 30016/103705
+2026-11-30 22:38:44,914 | INFO | DBSCAN connectivity: 40000/103705
+2026-11-30 22:38:54,011 | INFO | DBSCAN connectivity: 50048/103705
+2026-11-30 22:39:10,213 | INFO | DBSCAN connectivity: 60032/103705
+2026-11-30 22:39:19,814 | INFO | DBSCAN connectivity: 70016/103705
+2026-11-30 22:39:25,826 | INFO | DBSCAN connectivity: 80000/103705
+2026-11-30 22:39:29,981 | INFO | DBSCAN connectivity: 90048/103705
+2026-11-30 22:39:36,194 | INFO | DBSCAN connectivity: 100032/103705
+2026-11-30 22:39:37,229 | INFO | DBSCAN border assignment: 64/3884
+2026-11-30 22:39:38,089 | INFO | DBSCAN finished | clusters=1 | noise=968 | noise_pct=0.900
+2026-11-30 22:39:38,093 | INFO | Starting DBSCAN_min5_eps0.625267
+2026-11-30 22:39:38,096 | INFO | DBSCAN starting | rows=107589 | eps=0.62526734 | min_samples=5
+2026-11-30 22:39:40,419 | INFO | DBSCAN core detection: 10048/107589 | core=9911
+2026-11-30 22:39:42,620 | INFO | DBSCAN core detection: 20032/107589 | core=19802
+2026-11-30 22:39:45,023 | INFO | DBSCAN core detection: 30016/107589 | core=29745
+2026-11-30 22:39:47,459 | INFO | DBSCAN core detection: 40000/107589 | core=39667
+2026-11-30 22:39:49,861 | INFO | DBSCAN core detection: 50048/107589 | core=49677
+2026-11-30 22:39:52,286 | INFO | DBSCAN core detection: 60032/107589 | core=59619
+2026-11-30 22:39:54,787 | INFO | DBSCAN core detection: 70016/107589 | core=69540
+2026-11-30 22:39:57,065 | INFO | DBSCAN core detection: 80000/107589 | core=79466
+2026-11-30 22:39:59,395 | INFO | DBSCAN core detection: 90048/107589 | core=89467
+2026-11-30 22:40:01,641 | INFO | DBSCAN core detection: 100032/107589 | core=99412
+2026-11-30 22:40:03,357 | INFO | DBSCAN core detection: 107589/107589 | core=106908
+2026-11-30 22:40:03,358 | INFO | DBSCAN core points: 106908/107589
+2026-11-30 22:40:03,385 | INFO | DBSCAN connectivity: 64/106908
+2026-11-30 22:40:10,511 | INFO | DBSCAN connectivity: 10048/106908
+2026-11-30 22:40:15,412 | INFO | DBSCAN connectivity: 20032/106908
+2026-11-30 22:40:21,226 | INFO | DBSCAN connectivity: 30016/106908
+2026-11-30 22:40:32,464 | INFO | DBSCAN connectivity: 40000/106908
+2026-11-30 22:40:52,279 | INFO | DBSCAN connectivity: 50048/106908
+2026-11-30 22:41:16,880 | INFO | DBSCAN connectivity: 60032/106908
+2026-11-30 22:41:51,398 | INFO | DBSCAN connectivity: 70016/106908
+2026-11-30 22:42:06,062 | INFO | DBSCAN connectivity: 80000/106908
+2026-11-30 22:42:16,550 | INFO | DBSCAN connectivity: 90048/106908
+2026-11-30 22:42:29,314 | INFO | DBSCAN connectivity: 100032/106908
+2026-11-30 22:42:33,107 | INFO | DBSCAN border assignment: 64/681
+2026-11-30 22:42:33,344 | INFO | DBSCAN finished | clusters=1 | noise=93 | noise_pct=0.086
+2026-11-30 22:42:33,349 | INFO | Starting DBSCAN_min10_eps0.530406
+2026-11-30 22:42:33,355 | INFO | DBSCAN starting | rows=107589 | eps=0.53040563 | min_samples=10
+2026-11-30 22:42:36,940 | INFO | DBSCAN core detection: 10048/107589 | core=6476
+2026-11-30 22:42:40,341 | INFO | DBSCAN core detection: 20032/107589 | core=13886
+2026-11-30 22:42:43,897 | INFO | DBSCAN core detection: 30016/107589 | core=21921
+2026-11-30 22:42:47,516 | INFO | DBSCAN core detection: 40000/107589 | core=30441
+2026-11-30 22:42:51,013 | INFO | DBSCAN core detection: 50048/107589 | core=39013
+2026-11-30 22:42:54,588 | INFO | DBSCAN core detection: 60032/107589 | core=47014
+2026-11-30 22:42:58,367 | INFO | DBSCAN core detection: 70016/107589 | core=55291
+2026-11-30 22:43:01,868 | INFO | DBSCAN core detection: 80000/107589 | core=62529
+2026-11-30 22:43:05,546 | INFO | DBSCAN core detection: 90048/107589 | core=70724
+2026-11-30 22:43:09,204 | INFO | DBSCAN core detection: 100032/107589 | core=79051
+2026-11-30 22:43:11,972 | INFO | DBSCAN core detection: 107589/107589 | core=84436
+2026-11-30 22:43:11,972 | INFO | DBSCAN core points: 84436/107589
+2026-11-30 22:43:12,007 | INFO | DBSCAN connectivity: 64/84436
+2026-11-30 22:43:19,179 | INFO | DBSCAN connectivity: 10048/84436
+2026-11-30 22:43:24,721 | INFO | DBSCAN connectivity: 20032/84436
+2026-11-30 22:43:34,703 | INFO | DBSCAN connectivity: 30016/84436
+2026-11-30 22:43:45,726 | INFO | DBSCAN connectivity: 40000/84436
+2026-11-30 22:43:57,784 | INFO | DBSCAN connectivity: 50048/84436
+2026-11-30 22:44:01,983 | INFO | DBSCAN connectivity: 60032/84436
+2026-11-30 22:44:04,634 | INFO | DBSCAN connectivity: 70016/84436
+2026-11-30 22:44:08,153 | INFO | DBSCAN connectivity: 80000/84436
+2026-11-30 22:44:08,967 | INFO | DBSCAN border assignment: 64/23153
+2026-11-30 22:44:10,358 | INFO | DBSCAN border assignment: 10048/23153
+2026-11-30 22:44:11,740 | INFO | DBSCAN border assignment: 20032/23153
+2026-11-30 22:44:12,214 | INFO | DBSCAN finished | clusters=3 | noise=7625 | noise_pct=7.087
+2026-11-30 22:44:12,218 | INFO | Starting DBSCAN_min10_eps0.581009
+2026-11-30 22:44:12,221 | INFO | DBSCAN starting | rows=107589 | eps=0.58100894 | min_samples=10
+2026-11-30 22:44:13,876 | INFO | DBSCAN core detection: 10048/107589 | core=8534
+2026-11-30 22:44:15,833 | INFO | DBSCAN core detection: 20032/107589 | core=17555
+2026-11-30 22:44:17,604 | INFO | DBSCAN core detection: 30016/107589 | core=26900
+2026-11-30 22:44:19,111 | INFO | DBSCAN core detection: 40000/107589 | core=36260
+2026-11-30 22:44:20,611 | INFO | DBSCAN core detection: 50048/107589 | core=45821
+2026-11-30 22:44:22,142 | INFO | DBSCAN core detection: 60032/107589 | core=55126
+2026-11-30 22:44:23,946 | INFO | DBSCAN core detection: 70016/107589 | core=64373
+2026-11-30 22:44:25,345 | INFO | DBSCAN core detection: 80000/107589 | core=73397
+2026-11-30 22:44:26,783 | INFO | DBSCAN core detection: 90048/107589 | core=82815
+2026-11-30 22:44:28,258 | INFO | DBSCAN core detection: 100032/107589 | core=92221
+2026-11-30 22:44:29,418 | INFO | DBSCAN core detection: 107589/107589 | core=98918
+2026-11-30 22:44:29,419 | INFO | DBSCAN core points: 98918/107589
+2026-11-30 22:44:29,440 | INFO | DBSCAN connectivity: 64/98918
+2026-11-30 22:44:33,131 | INFO | DBSCAN connectivity: 10048/98918
+2026-11-30 22:44:35,940 | INFO | DBSCAN connectivity: 20032/98918
+2026-11-30 22:44:40,233 | INFO | DBSCAN connectivity: 30016/98918
+2026-11-30 22:44:45,465 | INFO | DBSCAN connectivity: 40000/98918
+2026-11-30 22:44:51,764 | INFO | DBSCAN connectivity: 50048/98918
+2026-11-30 22:45:07,938 | INFO | DBSCAN connectivity: 60032/98918
+2026-11-30 22:45:12,036 | INFO | DBSCAN connectivity: 70016/98918
+2026-11-30 22:45:15,557 | INFO | DBSCAN connectivity: 80000/98918
+2026-11-30 22:45:18,825 | INFO | DBSCAN connectivity: 90048/98918
+2026-11-30 22:45:22,933 | INFO | DBSCAN border assignment: 64/8671
+2026-11-30 22:45:24,122 | INFO | DBSCAN finished | clusters=1 | noise=1270 | noise_pct=1.180
+2026-11-30 22:45:24,126 | INFO | Starting DBSCAN_min10_eps0.626840
+2026-11-30 22:45:24,129 | INFO | DBSCAN starting | rows=107589 | eps=0.62683998 | min_samples=10
+2026-11-30 22:45:25,760 | INFO | DBSCAN core detection: 10048/107589 | core=9661
+2026-11-30 22:45:27,289 | INFO | DBSCAN core detection: 20032/107589 | core=19390
+2026-11-30 22:45:28,706 | INFO | DBSCAN core detection: 30016/107589 | core=29232
+2026-11-30 22:45:30,212 | INFO | DBSCAN core detection: 40000/107589 | core=39052
+2026-11-30 22:45:31,771 | INFO | DBSCAN core detection: 50048/107589 | core=49001
+2026-11-30 22:45:33,307 | INFO | DBSCAN core detection: 60032/107589 | core=58864
+2026-11-30 22:45:35,101 | INFO | DBSCAN core detection: 70016/107589 | core=68663
+2026-11-30 22:45:36,658 | INFO | DBSCAN core detection: 80000/107589 | core=78459
+2026-11-30 22:45:38,354 | INFO | DBSCAN core detection: 90048/107589 | core=88375
+2026-11-30 22:45:39,906 | INFO | DBSCAN core detection: 100032/107589 | core=98222
+2026-11-30 22:45:41,012 | INFO | DBSCAN core detection: 107589/107589 | core=105585
+2026-11-30 22:45:41,012 | INFO | DBSCAN core points: 105585/107589
+2026-11-30 22:45:41,040 | INFO | DBSCAN connectivity: 64/105585
+2026-11-30 22:45:45,963 | INFO | DBSCAN connectivity: 10048/105585
+2026-11-30 22:45:49,414 | INFO | DBSCAN connectivity: 20032/105585
+2026-11-30 22:45:53,261 | INFO | DBSCAN connectivity: 30016/105585
+2026-11-30 22:46:01,335 | INFO | DBSCAN connectivity: 40000/105585
+2026-11-30 22:46:10,412 | INFO | DBSCAN connectivity: 50048/105585
+2026-11-30 22:46:23,665 | INFO | DBSCAN connectivity: 60032/105585
+2026-11-30 22:46:36,146 | INFO | DBSCAN connectivity: 70016/105585
+2026-11-30 22:46:42,685 | INFO | DBSCAN connectivity: 80000/105585
+2026-11-30 22:46:47,593 | INFO | DBSCAN connectivity: 90048/105585
+2026-11-30 22:46:53,813 | INFO | DBSCAN connectivity: 100032/105585
+2026-11-30 22:46:55,155 | INFO | DBSCAN border assignment: 64/2004
+2026-11-30 22:46:55,489 | INFO | DBSCAN finished | clusters=1 | noise=108 | noise_pct=0.100
+2026-11-30 22:46:55,494 | INFO | Starting DBSCAN_min10_eps0.668079
+2026-11-30 22:46:55,497 | INFO | DBSCAN starting | rows=107589 | eps=0.66807940 | min_samples=10
+2026-11-30 22:46:57,512 | INFO | DBSCAN core detection: 10048/107589 | core=9984
+2026-11-30 22:46:59,409 | INFO | DBSCAN core detection: 20032/107589 | core=19928
+2026-11-30 22:47:01,251 | INFO | DBSCAN core detection: 30016/107589 | core=29901
+2026-11-30 22:47:03,102 | INFO | DBSCAN core detection: 40000/107589 | core=39863
+2026-11-30 22:47:04,971 | INFO | DBSCAN core detection: 50048/107589 | core=49897
+2026-11-30 22:47:06,807 | INFO | DBSCAN core detection: 60032/107589 | core=59868
+2026-11-30 22:47:08,967 | INFO | DBSCAN core detection: 70016/107589 | core=69829
+2026-11-30 22:47:10,791 | INFO | DBSCAN core detection: 80000/107589 | core=79791
+2026-11-30 22:47:12,718 | INFO | DBSCAN core detection: 90048/107589 | core=89828
+2026-11-30 22:47:14,527 | INFO | DBSCAN core detection: 100032/107589 | core=99800
+2026-11-30 22:47:15,885 | INFO | DBSCAN core detection: 107589/107589 | core=107335
+2026-11-30 22:47:15,886 | INFO | DBSCAN core points: 107335/107589
+2026-11-30 22:47:15,921 | INFO | DBSCAN connectivity: 64/107335
+2026-11-30 22:47:24,029 | INFO | DBSCAN connectivity: 10048/107335
+2026-11-30 22:47:29,283 | INFO | DBSCAN connectivity: 20032/107335
+2026-11-30 22:47:35,918 | INFO | DBSCAN connectivity: 30016/107335
+2026-11-30 22:47:47,130 | INFO | DBSCAN connectivity: 40000/107335
+2026-11-30 22:47:59,139 | INFO | DBSCAN connectivity: 50048/107335
+2026-11-30 22:48:11,546 | INFO | DBSCAN connectivity: 60032/107335
+2026-11-30 22:48:30,071 | INFO | DBSCAN connectivity: 70016/107335
+2026-11-30 22:48:39,805 | INFO | DBSCAN connectivity: 80000/107335
+2026-11-30 22:48:46,066 | INFO | DBSCAN connectivity: 90048/107335
+2026-11-30 22:48:52,684 | INFO | DBSCAN connectivity: 100032/107335
+2026-11-30 22:48:54,993 | INFO | DBSCAN border assignment: 64/254
+2026-11-30 22:48:55,031 | INFO | DBSCAN finished | clusters=1 | noise=2 | noise_pct=0.002
+2026-11-30 22:48:55,472 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\tfidf_only\plots\dbscan_min5_eps0_484292.png
+2026-11-30 22:48:55,472 | INFO | RESULT | representation=tfidf_only | algorithm=DBSCAN_min5_eps0.484292 | status=completed | quality=valid_clusters | clusters=46 | noise=16759 | silhouette=-0.05064259096980095
+2026-11-30 22:49:05,554 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\tfidf_only\plots\dbscan_min5_eps0_536623.png
+2026-11-30 22:49:05,554 | INFO | RESULT | representation=tfidf_only | algorithm=DBSCAN_min5_eps0.536623 | status=completed | quality=valid_clusters | clusters=5 | noise=4934 | silhouette=None
+2026-11-30 22:49:14,143 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\tfidf_only\plots\dbscan_min5_eps0_581640.png
+2026-11-30 22:49:14,144 | INFO | RESULT | representation=tfidf_only | algorithm=DBSCAN_min5_eps0.581640 | status=completed | quality=degenerate_fewer_than_two_clusters | clusters=1 | noise=968 | silhouette=None
+2026-11-30 22:49:22,674 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\tfidf_only\plots\dbscan_min5_eps0_625267.png
+2026-11-30 22:49:22,674 | INFO | RESULT | representation=tfidf_only | algorithm=DBSCAN_min5_eps0.625267 | status=completed | quality=degenerate_fewer_than_two_clusters | clusters=1 | noise=93 | silhouette=None
+2026-11-30 22:49:31,157 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\tfidf_only\plots\dbscan_min10_eps0_530406.png
+2026-11-30 22:49:31,158 | INFO | RESULT | representation=tfidf_only | algorithm=DBSCAN_min10_eps0.530406 | status=completed | quality=valid_clusters | clusters=3 | noise=7625 | silhouette=None
+2026-11-30 22:49:39,609 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\tfidf_only\plots\dbscan_min10_eps0_581009.png
+2026-11-30 22:49:39,609 | INFO | RESULT | representation=tfidf_only | algorithm=DBSCAN_min10_eps0.581009 | status=completed | quality=degenerate_fewer_than_two_clusters | clusters=1 | noise=1270 | silhouette=None
+2026-11-30 22:49:48,557 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\tfidf_only\plots\dbscan_min10_eps0_626840.png
+2026-11-30 22:49:48,558 | INFO | RESULT | representation=tfidf_only | algorithm=DBSCAN_min10_eps0.626840 | status=completed | quality=degenerate_fewer_than_two_clusters | clusters=1 | noise=108 | silhouette=None
+2026-11-30 22:49:57,115 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\tfidf_only\plots\dbscan_min10_eps0_668079.png
+2026-11-30 22:49:57,116 | INFO | RESULT | representation=tfidf_only | algorithm=DBSCAN_min10_eps0.668079 | status=completed | quality=degenerate_fewer_than_two_clusters | clusters=1 | noise=2 | silhouette=None
+2026-11-30 22:50:05,582 | INFO | Hierarchical micro-clustering | rows=107589 | micro=1000
+2026-11-30 22:50:09,399 | INFO | Ward merging | centers=1000 | target=12
+2026-11-30 22:50:09,449 | INFO | Ward progress: 100/988 merges | remaining=900
+2026-11-30 22:50:09,499 | INFO | Ward progress: 200/988 merges | remaining=800
+2026-11-30 22:50:09,542 | INFO | Ward progress: 300/988 merges | remaining=700
+2026-11-30 22:50:09,578 | INFO | Ward progress: 400/988 merges | remaining=600
+2026-11-30 22:50:09,616 | INFO | Ward progress: 500/988 merges | remaining=500
+2026-11-30 22:50:09,653 | INFO | Ward progress: 600/988 merges | remaining=400
+2026-11-30 22:50:09,738 | INFO | Ward progress: 700/988 merges | remaining=300
+2026-11-30 22:50:09,850 | INFO | Ward progress: 800/988 merges | remaining=200
+2026-11-30 22:50:11,034 | INFO | Ward progress: 900/988 merges | remaining=100
+2026-11-30 22:50:12,416 | INFO | Ward progress: 988/988 merges | remaining=12
+2026-11-30 22:50:12,428 | INFO | Hierarchical completed | rows=107589 | clusters=12
+2026-11-30 22:50:12,747 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\tfidf_only\plots\hierarchical.png
+2026-11-30 22:50:12,747 | INFO | RESULT | representation=tfidf_only | algorithm=Hierarchical | status=completed | quality=valid_clusters | clusters=12 | noise=0 | silhouette=0.1246844232082367
+2026-11-30 22:50:29,172 | INFO | ===========================================================================
+2026-11-30 22:50:29,172 | INFO | STARTING REPRESENTATION: semantic_only
+2026-11-30 22:50:30,185 | INFO | Representation built | name=semantic_only | shape=(107589, 384)
+2026-11-30 22:50:30,185 | INFO | PCA starting | rows=107589 | input_features=384 | components=50
+2026-11-30 22:50:44,925 | INFO | PCA completed | shape=(107589, 50) | explained_variance=0.50594
+2026-11-30 22:50:45,079 | INFO | KMeans starting | rows=107589 | clusters=12
+2026-11-30 22:50:45,246 | INFO | KMeans completed | actual_clusters=12
+2026-11-30 22:50:45,634 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\semantic_only\plots\minibatchkmeans.png
+2026-11-30 22:50:45,634 | INFO | RESULT | representation=semantic_only | algorithm=MiniBatchKMeans | status=completed | quality=valid_clusters | clusters=12 | noise=0 | silhouette=0.091667540371418
+2026-11-30 22:50:54,105 | INFO | DBSCAN epsilon candidates | min_samples=5 | values=[0.52347735, 0.55400532, 0.58205797, 0.60849931]
+2026-11-30 22:50:54,156 | INFO | DBSCAN epsilon candidates | min_samples=10 | values=[0.56525975, 0.59290546, 0.61746451, 0.64097497]
+2026-11-30 22:50:54,157 | INFO | Starting DBSCAN_min5_eps0.523477
+2026-11-30 22:50:54,160 | INFO | DBSCAN starting | rows=107589 | eps=0.52347735 | min_samples=5
+2026-11-30 22:50:56,488 | INFO | DBSCAN core detection: 10048/107589 | core=8234
+2026-11-30 22:50:58,634 | INFO | DBSCAN core detection: 20032/107589 | core=17404
+2026-11-30 22:51:00,803 | INFO | DBSCAN core detection: 30016/107589 | core=26557
+2026-11-30 22:51:02,969 | INFO | DBSCAN core detection: 40000/107589 | core=35826
+2026-11-30 22:51:04,988 | INFO | DBSCAN core detection: 50048/107589 | core=45264
+2026-11-30 22:51:06,632 | INFO | DBSCAN core detection: 60032/107589 | core=54123
+2026-11-30 22:51:08,203 | INFO | DBSCAN core detection: 70016/107589 | core=63056
+2026-11-30 22:51:09,846 | INFO | DBSCAN core detection: 80000/107589 | core=71296
+2026-11-30 22:51:11,464 | INFO | DBSCAN core detection: 90048/107589 | core=79998
+2026-11-30 22:51:13,113 | INFO | DBSCAN core detection: 100032/107589 | core=88891
+2026-11-30 22:51:14,336 | INFO | DBSCAN core detection: 107589/107589 | core=95550
+2026-11-30 22:51:14,336 | INFO | DBSCAN core points: 95550/107589
+2026-11-30 22:51:14,353 | INFO | DBSCAN connectivity: 64/95550
+2026-11-30 22:51:16,591 | INFO | DBSCAN connectivity: 10048/95550
+2026-11-30 22:51:19,277 | INFO | DBSCAN connectivity: 20032/95550
+2026-11-30 22:51:22,373 | INFO | DBSCAN connectivity: 30016/95550
+2026-11-30 22:51:25,019 | INFO | DBSCAN connectivity: 40000/95550
+2026-11-30 22:51:27,330 | INFO | DBSCAN connectivity: 50048/95550
+2026-11-30 22:51:31,172 | INFO | DBSCAN connectivity: 60032/95550
+2026-11-30 22:51:33,090 | INFO | DBSCAN connectivity: 70016/95550
+2026-11-30 22:51:34,958 | INFO | DBSCAN connectivity: 80000/95550
+2026-11-30 22:51:37,664 | INFO | DBSCAN connectivity: 90048/95550
+2026-11-30 22:51:38,741 | INFO | DBSCAN border assignment: 64/12039
+2026-11-30 22:51:40,675 | INFO | DBSCAN border assignment: 10048/12039
+2026-11-30 22:51:41,079 | INFO | DBSCAN finished | clusters=9 | noise=3652 | noise_pct=3.394
+2026-11-30 22:51:41,084 | INFO | Starting DBSCAN_min5_eps0.554005
+2026-11-30 22:51:41,087 | INFO | DBSCAN starting | rows=107589 | eps=0.55400532 | min_samples=5
+2026-11-30 22:51:43,329 | INFO | DBSCAN core detection: 10048/107589 | core=9443
+2026-11-30 22:51:45,282 | INFO | DBSCAN core detection: 20032/107589 | core=19181
+2026-11-30 22:51:47,173 | INFO | DBSCAN core detection: 30016/107589 | core=28901
+2026-11-30 22:51:48,978 | INFO | DBSCAN core detection: 40000/107589 | core=38647
+2026-11-30 22:51:50,715 | INFO | DBSCAN core detection: 50048/107589 | core=48514
+2026-11-30 22:51:52,485 | INFO | DBSCAN core detection: 60032/107589 | core=58149
+2026-11-30 22:51:54,259 | INFO | DBSCAN core detection: 70016/107589 | core=67768
+2026-11-30 22:51:55,890 | INFO | DBSCAN core detection: 80000/107589 | core=77191
+2026-11-30 22:51:57,475 | INFO | DBSCAN core detection: 90048/107589 | core=86819
+2026-11-30 22:51:59,156 | INFO | DBSCAN core detection: 100032/107589 | core=96437
+2026-11-30 22:52:00,412 | INFO | DBSCAN core detection: 107589/107589 | core=103724
+2026-11-30 22:52:00,412 | INFO | DBSCAN core points: 103724/107589
+2026-11-30 22:52:00,432 | INFO | DBSCAN connectivity: 64/103724
+2026-11-30 22:52:03,039 | INFO | DBSCAN connectivity: 10048/103724
+2026-11-30 22:52:05,929 | INFO | DBSCAN connectivity: 20032/103724
+2026-11-30 22:52:09,083 | INFO | DBSCAN connectivity: 30016/103724
+2026-11-30 22:52:13,960 | INFO | DBSCAN connectivity: 40000/103724
+2026-11-30 22:52:17,615 | INFO | DBSCAN connectivity: 50048/103724
+2026-11-30 22:52:22,613 | INFO | DBSCAN connectivity: 60032/103724
+2026-11-30 22:52:25,735 | INFO | DBSCAN connectivity: 70016/103724
+2026-11-30 22:52:27,911 | INFO | DBSCAN connectivity: 80000/103724
+2026-11-30 22:52:30,007 | INFO | DBSCAN connectivity: 90048/103724
+2026-11-30 22:52:33,079 | INFO | DBSCAN connectivity: 100032/103724
+2026-11-30 22:52:33,845 | INFO | DBSCAN border assignment: 64/3865
+2026-11-30 22:52:34,482 | INFO | DBSCAN finished | clusters=3 | noise=664 | noise_pct=0.617
+2026-11-30 22:52:34,486 | INFO | Starting DBSCAN_min5_eps0.582058
+2026-11-30 22:52:34,490 | INFO | DBSCAN starting | rows=107589 | eps=0.58205797 | min_samples=5
+2026-11-30 22:52:36,302 | INFO | DBSCAN core detection: 10048/107589 | core=9908
+2026-11-30 22:52:37,925 | INFO | DBSCAN core detection: 20032/107589 | core=19841
+2026-11-30 22:52:39,578 | INFO | DBSCAN core detection: 30016/107589 | core=29766
+2026-11-30 22:52:41,292 | INFO | DBSCAN core detection: 40000/107589 | core=39697
+2026-11-30 22:52:42,968 | INFO | DBSCAN core detection: 50048/107589 | core=49714
+2026-11-30 22:52:44,824 | INFO | DBSCAN core detection: 60032/107589 | core=59633
+2026-11-30 22:52:46,589 | INFO | DBSCAN core detection: 70016/107589 | core=69540
+2026-11-30 22:52:48,213 | INFO | DBSCAN core detection: 80000/107589 | core=79413
+2026-11-30 22:52:49,871 | INFO | DBSCAN core detection: 90048/107589 | core=89386
+2026-11-30 22:52:51,592 | INFO | DBSCAN core detection: 100032/107589 | core=99313
+2026-11-30 22:52:52,884 | INFO | DBSCAN core detection: 107589/107589 | core=106813
+2026-11-30 22:52:52,885 | INFO | DBSCAN core points: 106813/107589
+2026-11-30 22:52:52,903 | INFO | DBSCAN connectivity: 64/106813
+2026-11-30 22:52:56,173 | INFO | DBSCAN connectivity: 10048/106813
+2026-11-30 22:52:59,633 | INFO | DBSCAN connectivity: 20032/106813
+2026-11-30 22:53:04,143 | INFO | DBSCAN connectivity: 30016/106813
+2026-11-30 22:53:08,731 | INFO | DBSCAN connectivity: 40000/106813
+2026-11-30 22:53:13,031 | INFO | DBSCAN connectivity: 50048/106813
+2026-11-30 22:53:17,951 | INFO | DBSCAN connectivity: 60032/106813
+2026-11-30 22:53:23,576 | INFO | DBSCAN connectivity: 70016/106813
+2026-11-30 22:53:26,150 | INFO | DBSCAN connectivity: 80000/106813
+2026-11-30 22:53:28,442 | INFO | DBSCAN connectivity: 90048/106813
+2026-11-30 22:53:32,215 | INFO | DBSCAN connectivity: 100032/106813
+2026-11-30 22:53:33,702 | INFO | DBSCAN border assignment: 64/776
+2026-11-30 22:53:33,839 | INFO | DBSCAN finished | clusters=1 | noise=80 | noise_pct=0.074
+2026-11-30 22:53:33,843 | INFO | Starting DBSCAN_min5_eps0.608499
+2026-11-30 22:53:33,846 | INFO | DBSCAN starting | rows=107589 | eps=0.60849931 | min_samples=5
+2026-11-30 22:53:35,675 | INFO | DBSCAN core detection: 10048/107589 | core=10028
+2026-11-30 22:53:37,428 | INFO | DBSCAN core detection: 20032/107589 | core=20003
+2026-11-30 22:53:39,159 | INFO | DBSCAN core detection: 30016/107589 | core=29980
+2026-11-30 22:53:40,919 | INFO | DBSCAN core detection: 40000/107589 | core=39959
+2026-11-30 22:53:42,593 | INFO | DBSCAN core detection: 50048/107589 | core=50001
+2026-11-30 22:53:44,350 | INFO | DBSCAN core detection: 60032/107589 | core=59979
+2026-11-30 22:53:46,276 | INFO | DBSCAN core detection: 70016/107589 | core=69957
+2026-11-30 22:53:47,906 | INFO | DBSCAN core detection: 80000/107589 | core=79931
+2026-11-30 22:53:49,613 | INFO | DBSCAN core detection: 90048/107589 | core=89969
+2026-11-30 22:53:51,437 | INFO | DBSCAN core detection: 100032/107589 | core=99950
+2026-11-30 22:53:52,733 | INFO | DBSCAN core detection: 107589/107589 | core=107501
+2026-11-30 22:53:52,734 | INFO | DBSCAN core points: 107501/107589
+2026-11-30 22:53:52,763 | INFO | DBSCAN connectivity: 64/107501
+2026-11-30 22:53:57,179 | INFO | DBSCAN connectivity: 10048/107501
+2026-11-30 22:54:01,512 | INFO | DBSCAN connectivity: 20032/107501
+2026-11-30 22:54:07,621 | INFO | DBSCAN connectivity: 30016/107501
+2026-11-30 22:54:13,311 | INFO | DBSCAN connectivity: 40000/107501
+2026-11-30 22:54:19,206 | INFO | DBSCAN connectivity: 50048/107501
+2026-11-30 22:54:25,160 | INFO | DBSCAN connectivity: 60032/107501
+2026-11-30 22:54:33,146 | INFO | DBSCAN connectivity: 70016/107501
+2026-11-30 22:54:36,394 | INFO | DBSCAN connectivity: 80000/107501
+2026-11-30 22:54:39,079 | INFO | DBSCAN connectivity: 90048/107501
+2026-11-30 22:54:43,257 | INFO | DBSCAN connectivity: 100032/107501
+2026-11-30 22:54:45,241 | INFO | DBSCAN border assignment: 64/88
+2026-11-30 22:54:45,248 | INFO | DBSCAN finished | clusters=1 | noise=7 | noise_pct=0.007
+2026-11-30 22:54:45,253 | INFO | Starting DBSCAN_min10_eps0.565260
+2026-11-30 22:54:45,256 | INFO | DBSCAN starting | rows=107589 | eps=0.56525975 | min_samples=10
+2026-11-30 22:54:47,113 | INFO | DBSCAN core detection: 10048/107589 | core=8992
+2026-11-30 22:54:48,772 | INFO | DBSCAN core detection: 20032/107589 | core=18484
+2026-11-30 22:54:50,476 | INFO | DBSCAN core detection: 30016/107589 | core=28017
+2026-11-30 22:54:52,123 | INFO | DBSCAN core detection: 40000/107589 | core=37574
+2026-11-30 22:54:53,786 | INFO | DBSCAN core detection: 50048/107589 | core=47299
+2026-11-30 22:54:55,434 | INFO | DBSCAN core detection: 60032/107589 | core=56697
+2026-11-30 22:54:57,128 | INFO | DBSCAN core detection: 70016/107589 | core=66088
+2026-11-30 22:54:58,775 | INFO | DBSCAN core detection: 80000/107589 | core=75117
+2026-11-30 22:55:00,444 | INFO | DBSCAN core detection: 90048/107589 | core=84468
+2026-11-30 22:55:02,123 | INFO | DBSCAN core detection: 100032/107589 | core=93853
+2026-11-30 22:55:03,349 | INFO | DBSCAN core detection: 107589/107589 | core=100939
+2026-11-30 22:55:03,350 | INFO | DBSCAN core points: 100939/107589
+2026-11-30 22:55:03,375 | INFO | DBSCAN connectivity: 64/100939
+2026-11-30 22:55:06,338 | INFO | DBSCAN connectivity: 10048/100939
+2026-11-30 22:55:09,689 | INFO | DBSCAN connectivity: 20032/100939
+2026-11-30 22:55:13,350 | INFO | DBSCAN connectivity: 30016/100939
+2026-11-30 22:55:17,246 | INFO | DBSCAN connectivity: 40000/100939
+2026-11-30 22:55:20,782 | INFO | DBSCAN connectivity: 50048/100939
+2026-11-30 22:55:26,986 | INFO | DBSCAN connectivity: 60032/100939
+2026-11-30 22:55:30,141 | INFO | DBSCAN connectivity: 70016/100939
+2026-11-30 22:55:32,819 | INFO | DBSCAN connectivity: 80000/100939
+2026-11-30 22:55:35,101 | INFO | DBSCAN connectivity: 90048/100939
+2026-11-30 22:55:38,202 | INFO | DBSCAN connectivity: 100032/100939
+2026-11-30 22:55:38,461 | INFO | DBSCAN border assignment: 64/6650
+2026-11-30 22:55:39,576 | INFO | DBSCAN finished | clusters=1 | noise=410 | noise_pct=0.381
+2026-11-30 22:55:39,580 | INFO | Starting DBSCAN_min10_eps0.592905
+2026-11-30 22:55:39,583 | INFO | DBSCAN starting | rows=107589 | eps=0.59290546 | min_samples=10
+2026-11-30 22:55:41,534 | INFO | DBSCAN core detection: 10048/107589 | core=9773
+2026-11-30 22:55:43,607 | INFO | DBSCAN core detection: 20032/107589 | core=19659
+2026-11-30 22:55:45,626 | INFO | DBSCAN core detection: 30016/107589 | core=29532
+2026-11-30 22:55:47,596 | INFO | DBSCAN core detection: 40000/107589 | core=39418
+2026-11-30 22:55:49,617 | INFO | DBSCAN core detection: 50048/107589 | core=49390
+2026-11-30 22:55:51,534 | INFO | DBSCAN core detection: 60032/107589 | core=59242
+2026-11-30 22:55:53,363 | INFO | DBSCAN core detection: 70016/107589 | core=69066
+2026-11-30 22:55:55,054 | INFO | DBSCAN core detection: 80000/107589 | core=78835
+2026-11-30 22:55:56,821 | INFO | DBSCAN core detection: 90048/107589 | core=88752
+2026-11-30 22:55:58,735 | INFO | DBSCAN core detection: 100032/107589 | core=98608
+2026-11-30 22:56:00,032 | INFO | DBSCAN core detection: 107589/107589 | core=106057
+2026-11-30 22:56:00,033 | INFO | DBSCAN core points: 106057/107589
+2026-11-30 22:56:00,060 | INFO | DBSCAN connectivity: 64/106057
+2026-11-30 22:56:03,819 | INFO | DBSCAN connectivity: 10048/106057
+2026-11-30 22:56:07,721 | INFO | DBSCAN connectivity: 20032/106057
+2026-11-30 22:56:13,096 | INFO | DBSCAN connectivity: 30016/106057
+2026-11-30 22:56:18,825 | INFO | DBSCAN connectivity: 40000/106057
+2026-11-30 22:56:23,692 | INFO | DBSCAN connectivity: 50048/106057
+2026-11-30 22:56:29,693 | INFO | DBSCAN connectivity: 60032/106057
+2026-11-30 22:56:35,515 | INFO | DBSCAN connectivity: 70016/106057
+2026-11-30 22:56:38,285 | INFO | DBSCAN connectivity: 80000/106057
+2026-11-30 22:56:40,623 | INFO | DBSCAN connectivity: 90048/106057
+2026-11-30 22:56:44,737 | INFO | DBSCAN connectivity: 100032/106057
+2026-11-30 22:56:46,054 | INFO | DBSCAN border assignment: 64/1532
+2026-11-30 22:56:46,299 | INFO | DBSCAN finished | clusters=1 | noise=34 | noise_pct=0.032
+2026-11-30 22:56:46,304 | INFO | Starting DBSCAN_min10_eps0.617465
+2026-11-30 22:56:46,307 | INFO | DBSCAN starting | rows=107589 | eps=0.61746451 | min_samples=10
+2026-11-30 22:56:48,232 | INFO | DBSCAN core detection: 10048/107589 | core=9997
+2026-11-30 22:56:49,920 | INFO | DBSCAN core detection: 20032/107589 | core=19960
+2026-11-30 22:56:51,668 | INFO | DBSCAN core detection: 30016/107589 | core=29923
+2026-11-30 22:56:53,351 | INFO | DBSCAN core detection: 40000/107589 | core=39891
+2026-11-30 22:56:55,256 | INFO | DBSCAN core detection: 50048/107589 | core=49927
+2026-11-30 22:56:57,176 | INFO | DBSCAN core detection: 60032/107589 | core=59897
+2026-11-30 22:56:58,998 | INFO | DBSCAN core detection: 70016/107589 | core=69863
+2026-11-30 22:57:00,664 | INFO | DBSCAN core detection: 80000/107589 | core=79823
+2026-11-30 22:57:02,473 | INFO | DBSCAN core detection: 90048/107589 | core=89850
+2026-11-30 22:57:04,181 | INFO | DBSCAN core detection: 100032/107589 | core=99824
+2026-11-30 22:57:05,486 | INFO | DBSCAN core detection: 107589/107589 | core=107368
+2026-11-30 22:57:05,487 | INFO | DBSCAN core points: 107368/107589
+2026-11-30 22:57:05,519 | INFO | DBSCAN connectivity: 64/107368
+2026-11-30 22:57:10,596 | INFO | DBSCAN connectivity: 10048/107368
+2026-11-30 22:57:15,940 | INFO | DBSCAN connectivity: 20032/107368
+2026-11-30 22:57:23,628 | INFO | DBSCAN connectivity: 30016/107368
+2026-11-30 22:57:29,853 | INFO | DBSCAN connectivity: 40000/107368
+2026-11-30 22:57:36,168 | INFO | DBSCAN connectivity: 50048/107368
+2026-11-30 22:57:42,500 | INFO | DBSCAN connectivity: 60032/107368
+2026-11-30 22:57:51,391 | INFO | DBSCAN connectivity: 70016/107368
+2026-11-30 22:57:54,859 | INFO | DBSCAN connectivity: 80000/107368
+2026-11-30 22:57:57,835 | INFO | DBSCAN connectivity: 90048/107368
+2026-11-30 22:58:02,240 | INFO | DBSCAN connectivity: 100032/107368
+2026-11-30 22:58:04,179 | INFO | DBSCAN border assignment: 64/221
+2026-11-30 22:58:04,213 | INFO | DBSCAN finished | clusters=1 | noise=2 | noise_pct=0.002
+2026-11-30 22:58:04,218 | INFO | Starting DBSCAN_min10_eps0.640975
+2026-11-30 22:58:04,221 | INFO | DBSCAN starting | rows=107589 | eps=0.64097497 | min_samples=10
+2026-11-30 22:58:06,120 | INFO | DBSCAN core detection: 10048/107589 | core=10042
+2026-11-30 22:58:07,806 | INFO | DBSCAN core detection: 20032/107589 | core=20023
+2026-11-30 22:58:09,789 | INFO | DBSCAN core detection: 30016/107589 | core=30006
+2026-11-30 22:58:11,608 | INFO | DBSCAN core detection: 40000/107589 | core=39988
+2026-11-30 22:58:13,359 | INFO | DBSCAN core detection: 50048/107589 | core=50035
+2026-11-30 22:58:15,120 | INFO | DBSCAN core detection: 60032/107589 | core=60016
+2026-11-30 22:58:17,045 | INFO | DBSCAN core detection: 70016/107589 | core=70000
+2026-11-30 22:58:18,760 | INFO | DBSCAN core detection: 80000/107589 | core=79983
+2026-11-30 22:58:20,507 | INFO | DBSCAN core detection: 90048/107589 | core=90030
+2026-11-30 22:58:22,318 | INFO | DBSCAN core detection: 100032/107589 | core=100012
+2026-11-30 22:58:23,625 | INFO | DBSCAN core detection: 107589/107589 | core=107567
+2026-11-30 22:58:23,625 | INFO | DBSCAN core points: 107567/107589
+2026-11-30 22:58:23,670 | INFO | DBSCAN connectivity: 64/107567
+2026-11-30 22:58:30,445 | INFO | DBSCAN connectivity: 10048/107567
+2026-11-30 22:58:36,678 | INFO | DBSCAN connectivity: 20032/107567
+2026-11-30 22:58:47,108 | INFO | DBSCAN connectivity: 30016/107567
+2026-11-30 22:58:54,624 | INFO | DBSCAN connectivity: 40000/107567
+2026-11-30 22:59:03,379 | INFO | DBSCAN connectivity: 50048/107567
+2026-11-30 22:59:11,166 | INFO | DBSCAN connectivity: 60032/107567
+2026-11-30 22:59:22,466 | INFO | DBSCAN connectivity: 70016/107567
+2026-11-30 22:59:26,924 | INFO | DBSCAN connectivity: 80000/107567
+2026-11-30 22:59:30,598 | INFO | DBSCAN connectivity: 90048/107567
+2026-11-30 22:59:35,716 | INFO | DBSCAN connectivity: 100032/107567
+2026-11-30 22:59:37,981 | INFO | DBSCAN border assignment: 22/22
+2026-11-30 22:59:37,983 | INFO | DBSCAN finished | clusters=1 | noise=0 | noise_pct=0.000
+2026-11-30 22:59:38,303 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\semantic_only\plots\dbscan_min5_eps0_523477.png
+2026-11-30 22:59:38,303 | INFO | RESULT | representation=semantic_only | algorithm=DBSCAN_min5_eps0.523477 | status=completed | quality=valid_clusters | clusters=9 | noise=3652 | silhouette=-0.01123443990945816
+2026-11-30 22:59:48,243 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\semantic_only\plots\dbscan_min5_eps0_554005.png
+2026-11-30 22:59:48,243 | INFO | RESULT | representation=semantic_only | algorithm=DBSCAN_min5_eps0.554005 | status=completed | quality=valid_clusters | clusters=3 | noise=664 | silhouette=None
+2026-11-30 23:00:20,916 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\semantic_only\plots\dbscan_min5_eps0_582058.png
+2026-11-30 23:00:20,916 | INFO | RESULT | representation=semantic_only | algorithm=DBSCAN_min5_eps0.582058 | status=completed | quality=degenerate_fewer_than_two_clusters | clusters=1 | noise=80 | silhouette=None
+2026-11-30 23:00:41,732 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\semantic_only\plots\dbscan_min5_eps0_608499.png
+2026-11-30 23:00:41,732 | INFO | RESULT | representation=semantic_only | algorithm=DBSCAN_min5_eps0.608499 | status=completed | quality=degenerate_fewer_than_two_clusters | clusters=1 | noise=7 | silhouette=None
+2026-11-30 23:01:08,121 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\semantic_only\plots\dbscan_min10_eps0_565260.png
+2026-11-30 23:01:08,121 | INFO | RESULT | representation=semantic_only | algorithm=DBSCAN_min10_eps0.565260 | status=completed | quality=degenerate_fewer_than_two_clusters | clusters=1 | noise=410 | silhouette=None
+2026-11-30 23:01:27,648 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\semantic_only\plots\dbscan_min10_eps0_592905.png
+2026-11-30 23:01:27,648 | INFO | RESULT | representation=semantic_only | algorithm=DBSCAN_min10_eps0.592905 | status=completed | quality=degenerate_fewer_than_two_clusters | clusters=1 | noise=34 | silhouette=None
+2026-11-30 23:01:54,502 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\semantic_only\plots\dbscan_min10_eps0_617465.png
+2026-11-30 23:01:54,502 | INFO | RESULT | representation=semantic_only | algorithm=DBSCAN_min10_eps0.617465 | status=completed | quality=degenerate_fewer_than_two_clusters | clusters=1 | noise=2 | silhouette=None
+2026-11-30 23:02:03,863 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\semantic_only\plots\dbscan_min10_eps0_640975.png
+2026-11-30 23:02:03,863 | INFO | RESULT | representation=semantic_only | algorithm=DBSCAN_min10_eps0.640975 | status=completed | quality=degenerate_fewer_than_two_clusters | clusters=1 | noise=0 | silhouette=None
+2026-11-30 23:02:13,288 | INFO | Hierarchical micro-clustering | rows=107589 | micro=1000
+2026-11-30 23:02:17,093 | INFO | Ward merging | centers=1000 | target=12
+2026-11-30 23:02:17,149 | INFO | Ward progress: 100/988 merges | remaining=900
+2026-11-30 23:02:17,199 | INFO | Ward progress: 200/988 merges | remaining=800
+2026-11-30 23:02:17,245 | INFO | Ward progress: 300/988 merges | remaining=700
+2026-11-30 23:02:17,290 | INFO | Ward progress: 400/988 merges | remaining=600
+2026-11-30 23:02:17,336 | INFO | Ward progress: 500/988 merges | remaining=500
+2026-11-30 23:02:17,377 | INFO | Ward progress: 600/988 merges | remaining=400
+2026-11-30 23:02:17,442 | INFO | Ward progress: 700/988 merges | remaining=300
+2026-11-30 23:02:17,677 | INFO | Ward progress: 800/988 merges | remaining=200
+2026-11-30 23:02:19,297 | INFO | Ward progress: 900/988 merges | remaining=100
+2026-11-30 23:02:20,130 | INFO | Ward progress: 988/988 merges | remaining=12
+2026-11-30 23:02:20,141 | INFO | Hierarchical completed | rows=107589 | clusters=12
+2026-11-30 23:02:20,477 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\semantic_only\plots\hierarchical.png
+2026-11-30 23:02:20,478 | INFO | RESULT | representation=semantic_only | algorithm=Hierarchical | status=completed | quality=valid_clusters | clusters=12 | noise=0 | silhouette=0.08166253566741943
+2026-11-30 23:02:49,583 | INFO | ===========================================================================
+2026-11-30 23:02:49,583 | INFO | STARTING REPRESENTATION: hybrid
+2026-11-30 23:02:52,190 | INFO | Representation built | name=hybrid | shape=(107589, 484)
+2026-11-30 23:02:52,190 | INFO | PCA starting | rows=107589 | input_features=484 | components=50
+2026-11-30 23:03:06,641 | INFO | PCA completed | shape=(107589, 50) | explained_variance=0.49587
+2026-11-30 23:03:06,794 | INFO | KMeans starting | rows=107589 | clusters=12
+2026-11-30 23:03:07,029 | INFO | KMeans completed | actual_clusters=12
+2026-11-30 23:03:07,337 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\hybrid\plots\minibatchkmeans.png
+2026-11-30 23:03:07,338 | INFO | RESULT | representation=hybrid | algorithm=MiniBatchKMeans | status=completed | quality=valid_clusters | clusters=12 | noise=0 | silhouette=0.09876635670661926
+2026-11-30 23:03:32,327 | INFO | DBSCAN epsilon candidates | min_samples=5 | values=[0.51252187, 0.54317313, 0.57128342, 0.59790347]
+2026-11-30 23:03:32,382 | INFO | DBSCAN epsilon candidates | min_samples=10 | values=[0.55381529, 0.5811297, 0.6063797, 0.63132113]
+2026-11-30 23:03:32,383 | INFO | Starting DBSCAN_min5_eps0.512522
+2026-11-30 23:03:32,386 | INFO | DBSCAN starting | rows=107589 | eps=0.51252187 | min_samples=5
+2026-11-30 23:03:34,479 | INFO | DBSCAN core detection: 10048/107589 | core=8121
+2026-11-30 23:03:36,351 | INFO | DBSCAN core detection: 20032/107589 | core=17272
+2026-11-30 23:03:38,319 | INFO | DBSCAN core detection: 30016/107589 | core=26401
+2026-11-30 23:03:40,160 | INFO | DBSCAN core detection: 40000/107589 | core=35646
+2026-11-30 23:03:42,044 | INFO | DBSCAN core detection: 50048/107589 | core=45028
+2026-11-30 23:03:43,728 | INFO | DBSCAN core detection: 60032/107589 | core=53842
+2026-11-30 23:03:45,280 | INFO | DBSCAN core detection: 70016/107589 | core=62717
+2026-11-30 23:03:46,780 | INFO | DBSCAN core detection: 80000/107589 | core=70862
+2026-11-30 23:03:48,258 | INFO | DBSCAN core detection: 90048/107589 | core=79468
+2026-11-30 23:03:49,769 | INFO | DBSCAN core detection: 100032/107589 | core=88350
+2026-11-30 23:03:50,919 | INFO | DBSCAN core detection: 107589/107589 | core=94978
+2026-11-30 23:03:50,919 | INFO | DBSCAN core points: 94978/107589
+2026-11-30 23:03:50,937 | INFO | DBSCAN connectivity: 64/94978
+2026-11-30 23:03:52,997 | INFO | DBSCAN connectivity: 10048/94978
+2026-11-30 23:03:55,416 | INFO | DBSCAN connectivity: 20032/94978
+2026-11-30 23:03:58,269 | INFO | DBSCAN connectivity: 30016/94978
+2026-11-30 23:04:00,766 | INFO | DBSCAN connectivity: 40000/94978
+2026-11-30 23:04:02,929 | INFO | DBSCAN connectivity: 50048/94978
+2026-11-30 23:04:06,522 | INFO | DBSCAN connectivity: 60032/94978
+2026-11-30 23:04:08,391 | INFO | DBSCAN connectivity: 70016/94978
+2026-11-30 23:04:10,151 | INFO | DBSCAN connectivity: 80000/94978
+2026-11-30 23:04:12,888 | INFO | DBSCAN connectivity: 90048/94978
+2026-11-30 23:04:13,841 | INFO | DBSCAN border assignment: 64/12611
+2026-11-30 23:04:15,497 | INFO | DBSCAN border assignment: 10048/12611
+2026-11-30 23:04:15,935 | INFO | DBSCAN finished | clusters=13 | noise=3921 | noise_pct=3.644
+2026-11-30 23:04:15,939 | INFO | Starting DBSCAN_min5_eps0.543173
+2026-11-30 23:04:15,942 | INFO | DBSCAN starting | rows=107589 | eps=0.54317313 | min_samples=5
+2026-11-30 23:04:17,706 | INFO | DBSCAN core detection: 10048/107589 | core=9397
+2026-11-30 23:04:19,350 | INFO | DBSCAN core detection: 20032/107589 | core=19124
+2026-11-30 23:04:21,006 | INFO | DBSCAN core detection: 30016/107589 | core=28834
+2026-11-30 23:04:22,692 | INFO | DBSCAN core detection: 40000/107589 | core=38584
+2026-11-30 23:04:24,256 | INFO | DBSCAN core detection: 50048/107589 | core=48432
+2026-11-30 23:04:25,909 | INFO | DBSCAN core detection: 60032/107589 | core=58044
+2026-11-30 23:04:27,602 | INFO | DBSCAN core detection: 70016/107589 | core=67652
+2026-11-30 23:04:29,213 | INFO | DBSCAN core detection: 80000/107589 | core=77032
+2026-11-30 23:04:30,870 | INFO | DBSCAN core detection: 90048/107589 | core=86626
+2026-11-30 23:04:32,596 | INFO | DBSCAN core detection: 100032/107589 | core=96214
+2026-11-30 23:04:33,839 | INFO | DBSCAN core detection: 107589/107589 | core=103479
+2026-11-30 23:04:33,839 | INFO | DBSCAN core points: 103479/107589
+2026-11-30 23:04:33,858 | INFO | DBSCAN connectivity: 64/103479
+2026-11-30 23:04:36,465 | INFO | DBSCAN connectivity: 10048/103479
+2026-11-30 23:04:39,440 | INFO | DBSCAN connectivity: 20032/103479
+2026-11-30 23:04:42,608 | INFO | DBSCAN connectivity: 30016/103479
+2026-11-30 23:04:46,594 | INFO | DBSCAN connectivity: 40000/103479
+2026-11-30 23:04:49,703 | INFO | DBSCAN connectivity: 50048/103479
+2026-11-30 23:04:54,331 | INFO | DBSCAN connectivity: 60032/103479
+2026-11-30 23:04:57,465 | INFO | DBSCAN connectivity: 70016/103479
+2026-11-30 23:04:59,646 | INFO | DBSCAN connectivity: 80000/103479
+2026-11-30 23:05:01,783 | INFO | DBSCAN connectivity: 90048/103479
+2026-11-30 23:05:04,928 | INFO | DBSCAN connectivity: 100032/103479
+2026-11-30 23:05:05,657 | INFO | DBSCAN border assignment: 64/4110
+2026-11-30 23:05:06,298 | INFO | DBSCAN finished | clusters=2 | noise=763 | noise_pct=0.709
+2026-11-30 23:05:06,303 | INFO | Starting DBSCAN_min5_eps0.571283
+2026-11-30 23:05:06,306 | INFO | DBSCAN starting | rows=107589 | eps=0.57128342 | min_samples=5
+2026-11-30 23:05:08,176 | INFO | DBSCAN core detection: 10048/107589 | core=9897
+2026-11-30 23:05:09,853 | INFO | DBSCAN core detection: 20032/107589 | core=19825
+2026-11-30 23:05:11,470 | INFO | DBSCAN core detection: 30016/107589 | core=29750
+2026-11-30 23:05:13,264 | INFO | DBSCAN core detection: 40000/107589 | core=39681
+2026-11-30 23:05:15,089 | INFO | DBSCAN core detection: 50048/107589 | core=49696
+2026-11-30 23:05:17,385 | INFO | DBSCAN core detection: 60032/107589 | core=59607
+2026-11-30 23:05:19,669 | INFO | DBSCAN core detection: 70016/107589 | core=69499
+2026-11-30 23:05:21,251 | INFO | DBSCAN core detection: 80000/107589 | core=79356
+2026-11-30 23:05:23,015 | INFO | DBSCAN core detection: 90048/107589 | core=89325
+2026-11-30 23:05:24,690 | INFO | DBSCAN core detection: 100032/107589 | core=99250
+2026-11-30 23:05:25,899 | INFO | DBSCAN core detection: 107589/107589 | core=106749
+2026-11-30 23:05:25,900 | INFO | DBSCAN core points: 106749/107589
+2026-11-30 23:05:25,924 | INFO | DBSCAN connectivity: 64/106749
+2026-11-30 23:05:29,216 | INFO | DBSCAN connectivity: 10048/106749
+2026-11-30 23:05:32,731 | INFO | DBSCAN connectivity: 20032/106749
+2026-11-30 23:05:37,098 | INFO | DBSCAN connectivity: 30016/106749
+2026-11-30 23:05:41,873 | INFO | DBSCAN connectivity: 40000/106749
+2026-11-30 23:05:46,345 | INFO | DBSCAN connectivity: 50048/106749
+2026-11-30 23:05:51,606 | INFO | DBSCAN connectivity: 60032/106749
+2026-11-30 23:05:57,260 | INFO | DBSCAN connectivity: 70016/106749
+2026-11-30 23:05:59,851 | INFO | DBSCAN connectivity: 80000/106749
+2026-11-30 23:06:02,136 | INFO | DBSCAN connectivity: 90048/106749
+2026-11-30 23:06:06,151 | INFO | DBSCAN connectivity: 100032/106749
+2026-11-30 23:06:07,774 | INFO | DBSCAN border assignment: 64/840
+2026-11-30 23:06:07,921 | INFO | DBSCAN finished | clusters=1 | noise=82 | noise_pct=0.076
+2026-11-30 23:06:07,926 | INFO | Starting DBSCAN_min5_eps0.597903
+2026-11-30 23:06:07,929 | INFO | DBSCAN starting | rows=107589 | eps=0.59790347 | min_samples=5
+2026-11-30 23:06:09,882 | INFO | DBSCAN core detection: 10048/107589 | core=10023
+2026-11-30 23:06:11,572 | INFO | DBSCAN core detection: 20032/107589 | core=19995
+2026-11-30 23:06:13,243 | INFO | DBSCAN core detection: 30016/107589 | core=29974
+2026-11-30 23:06:14,985 | INFO | DBSCAN core detection: 40000/107589 | core=39952
+2026-11-30 23:06:16,753 | INFO | DBSCAN core detection: 50048/107589 | core=49993
+2026-11-30 23:06:18,486 | INFO | DBSCAN core detection: 60032/107589 | core=59971
+2026-11-30 23:06:20,674 | INFO | DBSCAN core detection: 70016/107589 | core=69949
+2026-11-30 23:06:22,675 | INFO | DBSCAN core detection: 80000/107589 | core=79919
+2026-11-30 23:06:24,491 | INFO | DBSCAN core detection: 90048/107589 | core=89957
+2026-11-30 23:06:26,232 | INFO | DBSCAN core detection: 100032/107589 | core=99936
+2026-11-30 23:06:27,473 | INFO | DBSCAN core detection: 107589/107589 | core=107486
+2026-11-30 23:06:27,473 | INFO | DBSCAN core points: 107486/107589
+2026-11-30 23:06:27,499 | INFO | DBSCAN connectivity: 64/107486
+2026-11-30 23:06:31,882 | INFO | DBSCAN connectivity: 10048/107486
+2026-11-30 23:06:36,305 | INFO | DBSCAN connectivity: 20032/107486
+2026-11-30 23:06:42,694 | INFO | DBSCAN connectivity: 30016/107486
+2026-11-30 23:06:48,444 | INFO | DBSCAN connectivity: 40000/107486
+2026-11-30 23:06:54,259 | INFO | DBSCAN connectivity: 50048/107486
+2026-11-30 23:07:00,097 | INFO | DBSCAN connectivity: 60032/107486
+2026-11-30 23:07:08,151 | INFO | DBSCAN connectivity: 70016/107486
+2026-11-30 23:07:11,280 | INFO | DBSCAN connectivity: 80000/107486
+2026-11-30 23:07:14,024 | INFO | DBSCAN connectivity: 90048/107486
+2026-11-30 23:07:18,412 | INFO | DBSCAN connectivity: 100032/107486
+2026-11-30 23:07:20,567 | INFO | DBSCAN border assignment: 64/103
+2026-11-30 23:07:20,578 | INFO | DBSCAN finished | clusters=1 | noise=12 | noise_pct=0.011
+2026-11-30 23:07:20,583 | INFO | Starting DBSCAN_min10_eps0.553815
+2026-11-30 23:07:20,586 | INFO | DBSCAN starting | rows=107589 | eps=0.55381529 | min_samples=10
+2026-11-30 23:07:22,466 | INFO | DBSCAN core detection: 10048/107589 | core=8902
+2026-11-30 23:07:24,106 | INFO | DBSCAN core detection: 20032/107589 | core=18354
+2026-11-30 23:07:25,813 | INFO | DBSCAN core detection: 30016/107589 | core=27864
+2026-11-30 23:07:27,475 | INFO | DBSCAN core detection: 40000/107589 | core=37412
+2026-11-30 23:07:29,179 | INFO | DBSCAN core detection: 50048/107589 | core=47105
+2026-11-30 23:07:30,813 | INFO | DBSCAN core detection: 60032/107589 | core=56462
+2026-11-30 23:07:32,522 | INFO | DBSCAN core detection: 70016/107589 | core=65809
+2026-11-30 23:07:34,136 | INFO | DBSCAN core detection: 80000/107589 | core=74744
+2026-11-30 23:07:35,762 | INFO | DBSCAN core detection: 90048/107589 | core=84030
+2026-11-30 23:07:37,405 | INFO | DBSCAN core detection: 100032/107589 | core=93380
+2026-11-30 23:07:38,643 | INFO | DBSCAN core detection: 107589/107589 | core=100417
+2026-11-30 23:07:38,644 | INFO | DBSCAN core points: 100417/107589
+2026-11-30 23:07:38,662 | INFO | DBSCAN connectivity: 64/100417
+2026-11-30 23:07:41,645 | INFO | DBSCAN connectivity: 10048/100417
+2026-11-30 23:07:45,084 | INFO | DBSCAN connectivity: 20032/100417
+2026-11-30 23:07:48,877 | INFO | DBSCAN connectivity: 30016/100417
+2026-11-30 23:07:52,835 | INFO | DBSCAN connectivity: 40000/100417
+2026-11-30 23:07:56,141 | INFO | DBSCAN connectivity: 50048/100417
+2026-11-30 23:08:02,187 | INFO | DBSCAN connectivity: 60032/100417
+2026-11-30 23:08:04,877 | INFO | DBSCAN connectivity: 70016/100417
+2026-11-30 23:08:07,133 | INFO | DBSCAN connectivity: 80000/100417
+2026-11-30 23:08:09,345 | INFO | DBSCAN connectivity: 90048/100417
+2026-11-30 23:08:12,572 | INFO | DBSCAN connectivity: 100032/100417
+2026-11-30 23:08:12,738 | INFO | DBSCAN border assignment: 64/7172
+2026-11-30 23:08:13,903 | INFO | DBSCAN finished | clusters=1 | noise=500 | noise_pct=0.465
+2026-11-30 23:08:13,907 | INFO | Starting DBSCAN_min10_eps0.581130
+2026-11-30 23:08:13,910 | INFO | DBSCAN starting | rows=107589 | eps=0.58112970 | min_samples=10
+2026-11-30 23:08:15,805 | INFO | DBSCAN core detection: 10048/107589 | core=9727
+2026-11-30 23:08:17,501 | INFO | DBSCAN core detection: 20032/107589 | core=19602
+2026-11-30 23:08:19,264 | INFO | DBSCAN core detection: 30016/107589 | core=29475
+2026-11-30 23:08:20,937 | INFO | DBSCAN core detection: 40000/107589 | core=39347
+2026-11-30 23:08:22,639 | INFO | DBSCAN core detection: 50048/107589 | core=49303
+2026-11-30 23:08:24,367 | INFO | DBSCAN core detection: 60032/107589 | core=59133
+2026-11-30 23:08:26,099 | INFO | DBSCAN core detection: 70016/107589 | core=68935
+2026-11-30 23:08:27,756 | INFO | DBSCAN core detection: 80000/107589 | core=78674
+2026-11-30 23:08:29,416 | INFO | DBSCAN core detection: 90048/107589 | core=88561
+2026-11-30 23:08:31,058 | INFO | DBSCAN core detection: 100032/107589 | core=98403
+2026-11-30 23:08:32,299 | INFO | DBSCAN core detection: 107589/107589 | core=105842
+2026-11-30 23:08:32,300 | INFO | DBSCAN core points: 105842/107589
+2026-11-30 23:08:32,320 | INFO | DBSCAN connectivity: 64/105842
+2026-11-30 23:08:36,019 | INFO | DBSCAN connectivity: 10048/105842
+2026-11-30 23:08:39,927 | INFO | DBSCAN connectivity: 20032/105842
+2026-11-30 23:08:44,726 | INFO | DBSCAN connectivity: 30016/105842
+2026-11-30 23:08:49,845 | INFO | DBSCAN connectivity: 40000/105842
+2026-11-30 23:08:54,510 | INFO | DBSCAN connectivity: 50048/105842
+2026-11-30 23:09:01,100 | INFO | DBSCAN connectivity: 60032/105842
+2026-11-30 23:09:07,096 | INFO | DBSCAN connectivity: 70016/105842
+2026-11-30 23:09:09,999 | INFO | DBSCAN connectivity: 80000/105842
+2026-11-30 23:09:12,718 | INFO | DBSCAN connectivity: 90048/105842
+2026-11-30 23:09:17,386 | INFO | DBSCAN connectivity: 100032/105842
+2026-11-30 23:09:18,898 | INFO | DBSCAN border assignment: 64/1747
+2026-11-30 23:09:19,299 | INFO | DBSCAN finished | clusters=1 | noise=46 | noise_pct=0.043
+2026-11-30 23:09:19,303 | INFO | Starting DBSCAN_min10_eps0.606380
+2026-11-30 23:09:19,306 | INFO | DBSCAN starting | rows=107589 | eps=0.60637970 | min_samples=10
+2026-11-30 23:09:21,205 | INFO | DBSCAN core detection: 10048/107589 | core=9992
+2026-11-30 23:09:22,951 | INFO | DBSCAN core detection: 20032/107589 | core=19952
+2026-11-30 23:09:24,735 | INFO | DBSCAN core detection: 30016/107589 | core=29914
+2026-11-30 23:09:26,462 | INFO | DBSCAN core detection: 40000/107589 | core=39886
+2026-11-30 23:09:28,211 | INFO | DBSCAN core detection: 50048/107589 | core=49919
+2026-11-30 23:09:30,042 | INFO | DBSCAN core detection: 60032/107589 | core=59883
+2026-11-30 23:09:32,111 | INFO | DBSCAN core detection: 70016/107589 | core=69844
+2026-11-30 23:09:33,747 | INFO | DBSCAN core detection: 80000/107589 | core=79796
+2026-11-30 23:09:35,433 | INFO | DBSCAN core detection: 90048/107589 | core=89821
+2026-11-30 23:09:37,127 | INFO | DBSCAN core detection: 100032/107589 | core=99793
+2026-11-30 23:09:38,398 | INFO | DBSCAN core detection: 107589/107589 | core=107332
+2026-11-30 23:09:38,399 | INFO | DBSCAN core points: 107332/107589
+2026-11-30 23:09:38,429 | INFO | DBSCAN connectivity: 64/107332
+2026-11-30 23:09:43,346 | INFO | DBSCAN connectivity: 10048/107332
+2026-11-30 23:09:48,179 | INFO | DBSCAN connectivity: 20032/107332
+2026-11-30 23:09:55,311 | INFO | DBSCAN connectivity: 30016/107332
+2026-11-30 23:10:01,836 | INFO | DBSCAN connectivity: 40000/107332
+2026-11-30 23:10:08,553 | INFO | DBSCAN connectivity: 50048/107332
+2026-11-30 23:10:14,910 | INFO | DBSCAN connectivity: 60032/107332
+2026-11-30 23:10:23,725 | INFO | DBSCAN connectivity: 70016/107332
+2026-11-30 23:10:27,154 | INFO | DBSCAN connectivity: 80000/107332
+2026-11-30 23:10:30,138 | INFO | DBSCAN connectivity: 90048/107332
+2026-11-30 23:10:34,811 | INFO | DBSCAN connectivity: 100032/107332
+2026-11-30 23:10:36,761 | INFO | DBSCAN border assignment: 64/257
+2026-11-30 23:10:36,804 | INFO | DBSCAN finished | clusters=1 | noise=2 | noise_pct=0.002
+2026-11-30 23:10:36,808 | INFO | Starting DBSCAN_min10_eps0.631321
+2026-11-30 23:10:36,811 | INFO | DBSCAN starting | rows=107589 | eps=0.63132113 | min_samples=10
+2026-11-30 23:10:38,803 | INFO | DBSCAN core detection: 10048/107589 | core=10043
+2026-11-30 23:10:40,554 | INFO | DBSCAN core detection: 20032/107589 | core=20024
+2026-11-30 23:10:42,339 | INFO | DBSCAN core detection: 30016/107589 | core=30007
+2026-11-30 23:10:44,158 | INFO | DBSCAN core detection: 40000/107589 | core=39989
+2026-11-30 23:10:46,099 | INFO | DBSCAN core detection: 50048/107589 | core=50036
+2026-11-30 23:10:48,034 | INFO | DBSCAN core detection: 60032/107589 | core=60017
+2026-11-30 23:10:50,004 | INFO | DBSCAN core detection: 70016/107589 | core=70000
+2026-11-30 23:10:51,673 | INFO | DBSCAN core detection: 80000/107589 | core=79982
+2026-11-30 23:10:53,453 | INFO | DBSCAN core detection: 90048/107589 | core=90027
+2026-11-30 23:10:55,281 | INFO | DBSCAN core detection: 100032/107589 | core=100009
+2026-11-30 23:10:56,603 | INFO | DBSCAN core detection: 107589/107589 | core=107565
+2026-11-30 23:10:56,604 | INFO | DBSCAN core points: 107565/107589
+2026-11-30 23:10:56,645 | INFO | DBSCAN connectivity: 64/107565
+2026-11-30 23:11:03,516 | INFO | DBSCAN connectivity: 10048/107565
+2026-11-30 23:11:09,661 | INFO | DBSCAN connectivity: 20032/107565
+2026-11-30 23:11:19,689 | INFO | DBSCAN connectivity: 30016/107565
+2026-11-30 23:11:27,143 | INFO | DBSCAN connectivity: 40000/107565
+2026-11-30 23:11:35,578 | INFO | DBSCAN connectivity: 50048/107565
+2026-11-30 23:11:43,376 | INFO | DBSCAN connectivity: 60032/107565
+2026-11-30 23:11:54,622 | INFO | DBSCAN connectivity: 70016/107565
+2026-11-30 23:11:59,107 | INFO | DBSCAN connectivity: 80000/107565
+2026-11-30 23:12:02,845 | INFO | DBSCAN connectivity: 90048/107565
+2026-11-30 23:12:08,174 | INFO | DBSCAN connectivity: 100032/107565
+2026-11-30 23:12:10,502 | INFO | DBSCAN border assignment: 24/24
+2026-11-30 23:12:10,503 | INFO | DBSCAN finished | clusters=1 | noise=1 | noise_pct=0.001
+2026-11-30 23:12:10,823 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\hybrid\plots\dbscan_min5_eps0_512522.png
+2026-11-30 23:12:10,824 | INFO | RESULT | representation=hybrid | algorithm=DBSCAN_min5_eps0.512522 | status=completed | quality=valid_clusters | clusters=13 | noise=3921 | silhouette=-0.014644231647253036
+2026-11-30 23:12:31,446 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\hybrid\plots\dbscan_min5_eps0_543173.png
+2026-11-30 23:12:31,447 | INFO | RESULT | representation=hybrid | algorithm=DBSCAN_min5_eps0.543173 | status=completed | quality=valid_clusters | clusters=2 | noise=763 | silhouette=None
+2026-11-30 23:12:40,300 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\hybrid\plots\dbscan_min5_eps0_571283.png
+2026-11-30 23:12:40,301 | INFO | RESULT | representation=hybrid | algorithm=DBSCAN_min5_eps0.571283 | status=completed | quality=degenerate_fewer_than_two_clusters | clusters=1 | noise=82 | silhouette=None
+2026-11-30 23:12:57,633 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\hybrid\plots\dbscan_min5_eps0_597903.png
+2026-11-30 23:12:57,633 | INFO | RESULT | representation=hybrid | algorithm=DBSCAN_min5_eps0.597903 | status=completed | quality=degenerate_fewer_than_two_clusters | clusters=1 | noise=12 | silhouette=None
+2026-11-30 23:13:07,081 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\hybrid\plots\dbscan_min10_eps0_553815.png
+2026-11-30 23:13:07,081 | INFO | RESULT | representation=hybrid | algorithm=DBSCAN_min10_eps0.553815 | status=completed | quality=degenerate_fewer_than_two_clusters | clusters=1 | noise=500 | silhouette=None
+2026-11-30 23:13:17,505 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\hybrid\plots\dbscan_min10_eps0_581130.png
+2026-11-30 23:13:17,506 | INFO | RESULT | representation=hybrid | algorithm=DBSCAN_min10_eps0.581130 | status=completed | quality=degenerate_fewer_than_two_clusters | clusters=1 | noise=46 | silhouette=None
+2026-11-30 23:13:42,896 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\hybrid\plots\dbscan_min10_eps0_606380.png
+2026-11-30 23:13:42,896 | INFO | RESULT | representation=hybrid | algorithm=DBSCAN_min10_eps0.606380 | status=completed | quality=degenerate_fewer_than_two_clusters | clusters=1 | noise=2 | silhouette=None
+2026-11-30 23:14:01,341 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\hybrid\plots\dbscan_min10_eps0_631321.png
+2026-11-30 23:14:01,341 | INFO | RESULT | representation=hybrid | algorithm=DBSCAN_min10_eps0.631321 | status=completed | quality=degenerate_fewer_than_two_clusters | clusters=1 | noise=1 | silhouette=None
+2026-11-30 23:14:17,949 | INFO | Hierarchical micro-clustering | rows=107589 | micro=1000
+2026-11-30 23:14:21,791 | INFO | Ward merging | centers=1000 | target=12
+2026-11-30 23:14:21,854 | INFO | Ward progress: 100/988 merges | remaining=900
+2026-11-30 23:14:21,910 | INFO | Ward progress: 200/988 merges | remaining=800
+2026-11-30 23:14:21,958 | INFO | Ward progress: 300/988 merges | remaining=700
+2026-11-30 23:14:22,001 | INFO | Ward progress: 400/988 merges | remaining=600
+2026-11-30 23:14:22,041 | INFO | Ward progress: 500/988 merges | remaining=500
+2026-11-30 23:14:22,083 | INFO | Ward progress: 600/988 merges | remaining=400
+2026-11-30 23:14:22,138 | INFO | Ward progress: 700/988 merges | remaining=300
+2026-11-30 23:14:22,361 | INFO | Ward progress: 800/988 merges | remaining=200
+2026-11-30 23:14:23,794 | INFO | Ward progress: 900/988 merges | remaining=100
+2026-11-30 23:14:24,674 | INFO | Ward progress: 988/988 merges | remaining=12
+2026-11-30 23:14:24,685 | INFO | Hierarchical completed | rows=107589 | clusters=12
+2026-11-30 23:14:24,995 | INFO | Plot saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\hybrid\plots\hierarchical.png
+2026-11-30 23:14:24,995 | INFO | RESULT | representation=hybrid | algorithm=Hierarchical | status=completed | quality=valid_clusters | clusters=12 | noise=0 | silhouette=0.08116690069437027
+2026-11-30 23:15:19,589 | INFO | ===========================================================================
+2026-11-30 23:15:19,589 | INFO | CLUSTERING PIPELINE FINISHED
+2026-11-30 23:15:19,590 | INFO | Rows: 107589
+2026-11-30 23:15:19,590 | INFO | Completed experiments: 30
+2026-11-30 23:15:19,590 | INFO | Failed experiments: 0
+2026-11-30 23:15:19,590 | INFO | Degenerate experiments: 17
+2026-11-30 23:15:19,590 | INFO | Duration: 2402.64 seconds
+2026-11-30 23:15:19,590 | INFO | Status: completed
+2026-11-30 23:15:19,590 | INFO | ===========================================================================

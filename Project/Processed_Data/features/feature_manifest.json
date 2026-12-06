@@ -1,0 +1,19 @@
+{
+    "signature": "442011bce8d5a7106f2b908f04b4efe48e42ec0d5fc8726835609728537bcf2c",
+    "completed_at": "2026-11-29T17:18:08.215238+00:00",
+    "total_articles": 107589,
+    "outputs": {
+        "tfidf": {
+            "title": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\features\\tfidf_title_features.npz",
+            "summary": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\features\\tfidf_summary_features.npz",
+            "combined": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\features\\tfidf_combined_features.npz"
+        },
+        "svd": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\features\\tfidf_svd_features.npy",
+        "semantic": {
+            "title": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\features\\semantic_title_embeddings.npy",
+            "summary": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\features\\semantic_summary_embeddings.npy",
+            "combined": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\features\\semantic_embeddings.npy"
+        },
+        "index": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Processed_Data\\feature_index.csv"
+    }
+}

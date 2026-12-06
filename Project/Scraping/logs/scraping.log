@@ -1,0 +1,93 @@
+2026-11-26 18:00:37,413 | INFO | ======================================================================
+2026-11-26 18:00:37,414 | INFO | NEWS ARTICLE PROCESSING PIPELINE
+2026-11-26 18:00:37,414 | INFO | ======================================================================
+2026-11-26 18:00:37,414 | INFO | Configured publishers: 39
+2026-11-26 18:00:37,415 | INFO | Target: 100000
+2026-11-26 18:00:37,415 | INFO | Workers: 48
+2026-11-26 18:00:37,439 | INFO | Previously saved articles: 0
+2026-11-26 18:00:37,439 | INFO | ============================================================
+2026-11-26 18:00:37,440 | INFO | PHASE 1: URL DISCOVERY
+2026-11-26 18:00:37,440 | INFO | ============================================================
+2026-11-26 18:00:37,441 | INFO | Starting discovery from 39 configured publishers
+2026-11-26 18:00:37,443 | INFO | Discovering source: OpenAI
+2026-11-26 18:00:37,444 | INFO | Discovering source: Google Research
+2026-11-26 18:00:37,445 | INFO | Discovering source: Hugging Face
+2026-11-26 18:00:37,446 | INFO | Discovering source: TechCrunch
+2026-11-26 18:00:37,447 | INFO | Discovering source: The Verge
+2026-11-26 18:00:37,448 | INFO | Discovering source: Ars Technica
+2026-11-26 18:00:37,448 | INFO | Discovering source: Engadget
+2026-11-26 18:00:37,451 | INFO | Discovering source: ZDNET
+2026-11-26 18:00:37,455 | INFO | Discovering source: The Register
+2026-11-26 18:00:37,459 | INFO | Discovering source: Tom's Hardware
+2026-11-26 18:00:37,461 | INFO | Discovering source: TechRadar
+2026-11-26 18:00:37,468 | INFO | Discovering source: Android Authority
+2026-11-26 18:00:38,631 | WARNING | RSS homepage failed https://arstechnica.com/: 405 Client Error: Not Allowed for url: https://arstechnica.com/
+2026-11-26 18:00:39,319 | INFO | The Register: discovered 0 unique URLs
+2026-11-26 18:00:39,320 | INFO | Discovering source: 9to5Google
+2026-11-26 18:00:40,419 | INFO | Ars Technica: discovered 0 unique URLs
+2026-11-26 18:00:40,420 | INFO | Discovering source: 9to5Mac
+2026-11-26 18:00:46,904 | WARNING | RSS homepage failed https://www.androidauthority.com/: 403 Client Error: Forbidden for url: https://www.androidauthority.com/
+2026-11-26 18:00:48,846 | INFO | Android Authority: discovered 0 unique URLs
+2026-11-26 18:00:48,859 | INFO | Discovering source: MacRumors
+2026-11-26 18:00:50,563 | INFO | Hugging Face: discovered 35420 unique URLs
+2026-11-26 18:00:50,573 | INFO | Discovering source: NVIDIA Blog
+2026-11-26 18:00:52,697 | INFO | Google Research: discovered 21017 unique URLs
+2026-11-26 18:00:52,703 | INFO | Discovering source: AWS Machine Learning Blog
+2026-11-26 18:00:57,540 | INFO | OpenAI: discovered 2327 unique URLs
+2026-11-26 18:00:57,572 | INFO | Discovering source: Google Cloud Blog
+2026-11-26 18:01:04,216 | INFO | Engadget: discovered 99999 unique URLs
+2026-11-26 18:01:04,308 | INFO | Discovering source: Cloudflare Blog
+2026-11-26 18:01:15,633 | INFO | MacRumors: discovered 76397 unique URLs
+2026-11-26 18:01:15,683 | INFO | Discovering source: GitHub Blog
+2026-11-26 18:01:17,355 | INFO | AWS Machine Learning Blog: discovered 100000 unique URLs
+2026-11-26 18:01:17,402 | INFO | Discovering source: GitLab Blog
+2026-11-26 18:01:20,668 | INFO | Cloudflare Blog: discovered 10294 unique URLs
+2026-11-26 18:01:20,698 | INFO | Discovering source: Stack Overflow Blog
+2026-11-26 18:01:25,192 | INFO | GitLab Blog: discovered 6261 unique URLs
+2026-11-26 18:01:25,194 | INFO | Discovering source: InfoQ
+2026-11-26 18:01:25,666 | INFO | ZDNET: discovered 100000 unique URLs
+2026-11-26 18:01:25,693 | INFO | Discovering source: Smashing Magazine
+2026-11-26 18:01:26,416 | INFO | The Verge: discovered 99593 unique URLs
+2026-11-26 18:01:26,458 | INFO | Discovering source: Web.dev
+2026-11-26 18:01:26,681 | INFO | Stack Overflow Blog: discovered 3970 unique URLs
+2026-11-26 18:01:26,689 | INFO | Discovering source: Chrome Developers
+2026-11-26 18:01:32,769 | INFO | Smashing Magazine: discovered 7959 unique URLs
+2026-11-26 18:01:32,772 | INFO | Discovering source: Mozilla Hacks
+2026-11-26 18:01:33,693 | INFO | GitHub Blog: discovered 9800 unique URLs
+2026-11-26 18:01:33,698 | INFO | Discovering source: Python Insider
+2026-11-26 18:01:36,317 | INFO | TechRadar: discovered 99758 unique URLs
+2026-11-26 18:01:36,363 | INFO | Discovering source: PyTorch Blog
+2026-11-26 18:01:38,249 | INFO | Python Insider: discovered 50 unique URLs
+2026-11-26 18:01:38,254 | INFO | Discovering source: TensorFlow Blog
+2026-11-26 18:01:42,702 | INFO | Mozilla Hacks: discovered 2892 unique URLs
+2026-11-26 18:01:42,704 | INFO | Discovering source: KDnuggets
+2026-11-26 18:01:43,410 | WARNING | RSS homepage failed https://www.kdnuggets.com/: 403 Client Error: Forbidden for url: https://www.kdnuggets.com/
+2026-11-26 18:01:43,627 | INFO | KDnuggets: discovered 0 unique URLs
+2026-11-26 18:01:43,628 | INFO | Discovering source: Stanford HAI
+2026-11-26 18:01:46,567 | INFO | TensorFlow Blog: discovered 409 unique URLs
+2026-11-26 18:01:46,568 | INFO | Discovering source: MIT CSAIL
+2026-11-26 18:01:48,435 | INFO | Stanford HAI: discovered 2344 unique URLs
+2026-11-26 18:01:48,436 | INFO | Discovering source: ScienceDaily
+2026-11-26 18:01:58,747 | INFO | PyTorch Blog: discovered 915 unique URLs
+2026-11-26 18:01:58,748 | INFO | Discovering source: Phys.org
+2026-11-26 18:02:00,814 | WARNING | RSS homepage failed https://phys.org/: 403 Client Error: Forbidden for url: https://phys.org/
+2026-11-26 18:02:04,082 | INFO | MIT CSAIL: discovered 8190 unique URLs
+2026-11-26 18:02:04,085 | INFO | Discovering source: The Conversation Technology
+2026-11-26 18:02:04,208 | INFO | Phys.org: discovered 0 unique URLs
+2026-11-26 18:02:04,208 | INFO | Discovering source: BBC Technology
+2026-11-26 18:02:04,881 | WARNING | RSS homepage failed https://theconversation.com/technology: 404 Client Error: Not Found for url: https://theconversation.com/technology
+2026-11-26 18:02:10,422 | INFO | ScienceDaily: discovered 100000 unique URLs
+2026-11-26 18:02:10,440 | INFO | Discovering source: The Guardian Technology
+2026-11-26 18:02:10,768 | INFO | InfoQ: discovered 82045 unique URLs
+2026-11-26 18:02:10,824 | INFO | Discovering source: Rest of World
+2026-11-26 18:02:14,645 | INFO | BBC Technology: discovered 100000 unique URLs
+2026-11-26 18:02:15,549 | INFO | Tom's Hardware: discovered 86846 unique URLs
+2026-11-26 18:02:17,180 | INFO | Rest of World: discovered 2828 unique URLs
+2026-11-26 18:02:20,178 | INFO | TechCrunch: discovered 100000 unique URLs
+2026-11-26 18:02:29,923 | INFO | NVIDIA Blog: discovered 23425 unique URLs
+2026-11-26 18:02:46,460 | INFO | The Guardian Technology: discovered 549 unique URLs
+2026-11-26 18:02:47,785 | INFO | The Conversation Technology: discovered 100000 unique URLs
+2026-11-26 18:05:47,829 | INFO | Web.dev: discovered 10 unique URLs
+2026-11-26 18:07:55,591 | INFO | Chrome Developers: discovered 10 unique URLs
+2026-11-26 18:17:49,907 | INFO | 9to5Google: discovered 79884 unique URLs
+2026-11-26 18:29:58,445 | INFO | 9to5Mac: discovered 99997 unique URLs

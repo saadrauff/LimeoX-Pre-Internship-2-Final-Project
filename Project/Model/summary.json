@@ -1,0 +1,279 @@
+{
+    "status": "success",
+    "model_metadata": {
+        "pipeline_name": "TF-IDF K-Means + RoBERTa Supervised Classifier",
+        "notebook_file": "Tfidf K-Means.ipynb",
+        "base_model": "roberta-base",
+        "architecture": "RobertaForSequenceClassification",
+        "num_labels": 5,
+        "labels": [
+            "Entertainment",
+            "Health",
+            "Lifestyle",
+            "Science",
+            "Technology"
+        ],
+        "label2id": {
+            "Entertainment": 0,
+            "Health": 1,
+            "Lifestyle": 2,
+            "Science": 3,
+            "Technology": 4
+        },
+        "generated_at": "2026-12-05T08:32:15.945834"
+    },
+    "input_files": {
+        "raw_cluster_data": "Cluster_Data/cluster_data.csv",
+        "manually_validated_cluster_data": "Manually Validated Cluster Data/cluster.csv"
+    },
+    "dataset_accounting": {
+        "total_processed_articles": 109949,
+        "articles_with_cluster_assignments": 107589,
+        "articles_excluded": 2366,
+        "final_labeled_articles": 107583,
+        "accounting_valid": true
+    },
+    "exclusion_details": {
+        "reason": "Unclustered records excluded (2,360) and exact duplicate title+summary records removed (6)",
+        "excluded_article_count": 2366,
+        "excluded_percentage": 2.15
+    },
+    "split_configuration": {
+        "input_file": "Manually Validated Cluster Data/cluster.csv",
+        "cluster_column": "Manually_Verified_Category",
+        "input_text_format": "title + ' — ' + summary",
+        "train_ratio": 0.7,
+        "validation_ratio": 0.15,
+        "test_ratio": 0.15,
+        "random_state": 42,
+        "stratified": true,
+        "minimum_class_samples": 5
+    },
+    "actual_split_counts": {
+        "train": 75308,
+        "validation": 16137,
+        "test": 16138
+    },
+    "overall_class_distribution": {
+        "Entertainment": 6164,
+        "Health": 6955,
+        "Lifestyle": 16935,
+        "Science": 6117,
+        "Technology": 71412
+    },
+    "splits": {
+        "train": {
+            "article_count": 75308,
+            "percentage_of_labeled_articles": 70.0,
+            "percentage_of_all_processed_articles": 68.49,
+            "class_distribution": {
+                "Entertainment": 4315,
+                "Health": 4868,
+                "Lifestyle": 11855,
+                "Science": 4282,
+                "Technology": 49988
+            }
+        },
+        "validation": {
+            "article_count": 16137,
+            "percentage_of_labeled_articles": 15.0,
+            "percentage_of_all_processed_articles": 14.68,
+            "class_distribution": {
+                "Entertainment": 924,
+                "Health": 1044,
+                "Lifestyle": 2539,
+                "Science": 918,
+                "Technology": 10712
+            }
+        },
+        "test": {
+            "article_count": 16138,
+            "percentage_of_labeled_articles": 15.0,
+            "percentage_of_all_processed_articles": 14.68,
+            "class_distribution": {
+                "Entertainment": 925,
+                "Health": 1043,
+                "Lifestyle": 2541,
+                "Science": 917,
+                "Technology": 10712
+            }
+        }
+    },
+    "balancing": {
+        "applied": true,
+        "method": "Smoothed Inverse-Frequency Weighted Cross-Entropy Loss (WeightedLossTrainer)",
+        "smoothing_power": 0.65,
+        "formula": "normalized_weights = ((N / (K * n_c)) ** 0.65) / mean",
+        "applied_on": "Training split only (post-split to prevent validation/test leakage)",
+        "normalized_class_weights": {
+            "Entertainment": 1.3775,
+            "Health": 1.2735,
+            "Lifestyle": 0.7259,
+            "Science": 1.3844,
+            "Technology": 0.2387
+        }
+    },
+    "training_configuration": {
+        "max_sequence_length": 256,
+        "train_batch_size": 32,
+        "eval_batch_size": 64,
+        "num_train_epochs": 6,
+        "steps_per_epoch": 2354,
+        "total_training_steps": 14124,
+        "warmup_ratio": 0.1,
+        "warmup_steps": 1412,
+        "learning_rate": 2e-05,
+        "lr_scheduler_type": "cosine",
+        "weight_decay": 0.01,
+        "mixed_precision_fp16": true,
+        "metric_for_best_model": "macro_f1",
+        "early_stopping_patience": 2,
+        "training_duration": "59m 59s"
+    },
+    "epoch_history": [
+        {
+            "epoch": 1,
+            "step": 2354,
+            "train_loss": 0.524603,
+            "val_loss": 0.331123,
+            "val_accuracy": 0.9098,
+            "val_macro_precision": 0.8228,
+            "val_macro_recall": 0.8795,
+            "val_macro_f1": 0.8487,
+            "val_weighted_f1": 0.9119
+        },
+        {
+            "epoch": 2,
+            "step": 4708,
+            "train_loss": 0.288576,
+            "val_loss": 0.281098,
+            "val_accuracy": 0.9246,
+            "val_macro_precision": 0.8433,
+            "val_macro_recall": 0.8968,
+            "val_macro_f1": 0.8667,
+            "val_weighted_f1": 0.9262
+        },
+        {
+            "epoch": 3,
+            "step": 7062,
+            "train_loss": 0.207497,
+            "val_loss": 0.326613,
+            "val_accuracy": 0.9358,
+            "val_macro_precision": 0.8812,
+            "val_macro_recall": 0.8878,
+            "val_macro_f1": 0.8845,
+            "val_weighted_f1": 0.936
+        },
+        {
+            "epoch": 4,
+            "step": 9416,
+            "train_loss": 0.138995,
+            "val_loss": 0.376321,
+            "val_accuracy": 0.932,
+            "val_macro_precision": 0.8688,
+            "val_macro_recall": 0.8954,
+            "val_macro_f1": 0.8811,
+            "val_weighted_f1": 0.933
+        },
+        {
+            "epoch": 5,
+            "step": 11770,
+            "train_loss": 0.090538,
+            "val_loss": 0.465036,
+            "val_accuracy": 0.9395,
+            "val_macro_precision": 0.8908,
+            "val_macro_recall": 0.8921,
+            "val_macro_f1": 0.8913,
+            "val_weighted_f1": 0.9395
+        },
+        {
+            "epoch": 6,
+            "step": 14124,
+            "train_loss": 0.062903,
+            "val_loss": 0.487625,
+            "val_accuracy": 0.9413,
+            "val_macro_precision": 0.8976,
+            "val_macro_recall": 0.8921,
+            "val_macro_f1": 0.8948,
+            "val_weighted_f1": 0.9412
+        }
+    ],
+    "evaluation_results": {
+        "train_split": {
+            "accuracy": 0.991,
+            "macro_precision": 0.9834,
+            "macro_recall": 0.9885,
+            "macro_f1": 0.9859,
+            "weighted_f1": 0.991,
+            "loss": 0.039616
+        },
+        "validation_split": {
+            "accuracy": 0.9413,
+            "macro_precision": 0.8976,
+            "macro_recall": 0.8921,
+            "macro_f1": 0.8948,
+            "weighted_f1": 0.9412,
+            "loss": 0.487625
+        },
+        "test_split": {
+            "total_samples": 16138,
+            "accuracy": 0.9399,
+            "macro_precision": 0.8926,
+            "macro_recall": 0.8878,
+            "macro_f1": 0.8901,
+            "weighted_precision": 0.94,
+            "weighted_recall": 0.9399,
+            "weighted_f1": 0.9399,
+            "per_class_metrics": {
+                "Entertainment": {
+                    "precision": 0.887,
+                    "recall": 0.8573,
+                    "f1_score": 0.8719,
+                    "support": 925
+                },
+                "Health": {
+                    "precision": 0.9011,
+                    "recall": 0.8734,
+                    "f1_score": 0.887,
+                    "support": 1043
+                },
+                "Lifestyle": {
+                    "precision": 0.896,
+                    "recall": 0.9052,
+                    "f1_score": 0.9005,
+                    "support": 2541
+                },
+                "Science": {
+                    "precision": 0.8091,
+                    "recall": 0.8321,
+                    "f1_score": 0.8204,
+                    "support": 917
+                },
+                "Technology": {
+                    "precision": 0.97,
+                    "recall": 0.971,
+                    "f1_score": 0.9705,
+                    "support": 10712
+                }
+            }
+        }
+    },
+    "Files": {
+        "original_cluster_data": "Cluster_Data/cluster_data.csv",
+        "original_cluster_summary": "Cluster_Data/summary.json",
+        "validated_cluster_data": "Manually Validated Cluster Data/cluster.csv",
+        "validated_cluster_summary": "Manually Validated Cluster Data/summary.json",
+        "train": "Train-Test_Data/train.csv",
+        "validation": "Train-Test_Data/val.csv",
+        "test": "Train-Test_Data/test.csv",
+        "split_summary": "Train-Test_Data/summary.json",
+        "best_model_pt": "Model_Result/best_model.pt",
+        "best_model_hf": "Model_Result/best_model_hf/",
+        "checkpoint": "Model_Result/checkpoint/ckpkt_001.pt",
+        "confusion_matrix": "Model_Result/confusion_matrix.png",
+        "training_curves": "Model_Result/training_curves.png",
+        "train_log": "Model_Result/train.txt",
+        "test_log": "Model_Result/test.txt",
+        "test_report": "Model_Result/test_report.txt"
+    }
+}

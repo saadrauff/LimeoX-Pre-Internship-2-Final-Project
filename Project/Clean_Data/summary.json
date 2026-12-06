@@ -1,0 +1,100 @@
+{
+    "project_stage": "data_cleaning_and_validation",
+    "generated_at_utc": "2026-11-27T18:14:58.101436+00:00",
+    "input_file": "Scraper_Data\\scrapped_data.csv",
+    "output_file": "Clean_Data\\clean_data.csv",
+    "records_received": 110000,
+    "invalid_records_removed": 2,
+    "duplicates_identified": 49,
+    "records_removed_total": 51,
+    "valid_records_remaining": 109949,
+    "records_with_missing_fields": 54879,
+    "missing_values_by_field": {
+        "article_id": 0,
+        "title": 0,
+        "url": 0,
+        "source": 0,
+        "author": 41476,
+        "description": 6649,
+        "content": 0,
+        "published_datetime": 44771,
+        "published_date": 44771,
+        "published_time": 44771,
+        "image_url": 16986,
+        "language": 5724,
+        "scraped_at": 0,
+        "content_hash": 0
+    },
+    "removal_reasons": {
+        "duplicate_fingerprint": 49,
+        "content_too_short": 2
+    },
+    "cleaning_operations_performed": [
+        "UTF-8 and BOM-aware CSV reading",
+        "HTML entity decoding and visible-text extraction",
+        "Removal of scripts, styles, navigation, header, footer and other non-content HTML",
+        "Whitespace and control-character normalization",
+        "URL validation and normalization; tracking parameters removed",
+        "Publication and scrape datetime normalization where parseable",
+        "Missing-value assessment without fabricating optional metadata",
+        "Required-field and minimum text-length validation",
+        "Optional failed-scrape status filtering when a status field exists",
+        "Duplicate detection by normalized URL, content hash and article fingerprint",
+        "Stable article ID and content hash generation when absent",
+        "Final output schema and record validation"
+    ],
+    "input_columns": [
+        "article_id",
+        "title",
+        "url",
+        "source",
+        "author",
+        "description",
+        "content",
+        "published_datetime",
+        "published_date",
+        "published_time",
+        "image_url",
+        "language",
+        "scraped_at",
+        "content_hash"
+    ],
+    "output_columns": [
+        "article_id",
+        "title",
+        "url",
+        "source",
+        "author",
+        "description",
+        "content",
+        "published_datetime",
+        "published_date",
+        "published_time",
+        "image_url",
+        "language",
+        "scraped_at",
+        "content_hash"
+    ],
+    "configuration": {
+        "input_csv": "Scraper_Data/scrapped_data.csv",
+        "output_csv": "Clean_Data/clean_data.csv",
+        "summary_json": "Clean_Data/summary.json",
+        "required_fields": [
+            "title",
+            "url",
+            "content"
+        ],
+        "min_title_chars": 5,
+        "min_content_chars": 100,
+        "failed_status_values": [
+            "failed",
+            "error",
+            "timeout",
+            "blocked"
+        ],
+        "progress_interval": 10000,
+        "log_level": "INFO"
+    },
+    "raw_input_preserved": true,
+    "output_encoding": "utf-8-sig"
+}

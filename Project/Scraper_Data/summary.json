@@ -1,0 +1,170 @@
+{
+    "total_valid_unique_articles": 110000,
+    "total_discovered_urls": 1289357,
+    "sources": [
+        {
+            "source": "Engadget",
+            "count": 15385
+        },
+        {
+            "source": "ZDNET",
+            "count": 12854
+        },
+        {
+            "source": "AWS Machine Learning Blog",
+            "count": 11809
+        },
+        {
+            "source": "ScienceDaily",
+            "count": 9025
+        },
+        {
+            "source": "BBC Technology",
+            "count": 7433
+        },
+        {
+            "source": "KDnuggets",
+            "count": 6335
+        },
+        {
+            "source": "Smashing Magazine",
+            "count": 5800
+        },
+        {
+            "source": "Hugging Face",
+            "count": 5631
+        },
+        {
+            "source": "The Conversation Technology",
+            "count": 5460
+        },
+        {
+            "source": "GitLab Blog",
+            "count": 5273
+        },
+        {
+            "source": "The Verge",
+            "count": 4665
+        },
+        {
+            "source": "MIT CSAIL",
+            "count": 3472
+        },
+        {
+            "source": "NVIDIA Blog",
+            "count": 2696
+        },
+        {
+            "source": "Rest of World",
+            "count": 2551
+        },
+        {
+            "source": "TechRadar",
+            "count": 1594
+        },
+        {
+            "source": "OpenAI",
+            "count": 1589
+        },
+        {
+            "source": "InfoQ",
+            "count": 1522
+        },
+        {
+            "source": "Cloudflare Blog",
+            "count": 1470
+        },
+        {
+            "source": "9to5Google",
+            "count": 1141
+        },
+        {
+            "source": "Mozilla Hacks",
+            "count": 1126
+        },
+        {
+            "source": "Tom's Hardware",
+            "count": 643
+        },
+        {
+            "source": "GitHub Blog",
+            "count": 585
+        },
+        {
+            "source": "Google Cloud Blog",
+            "count": 584
+        },
+        {
+            "source": "TensorFlow Blog",
+            "count": 410
+        },
+        {
+            "source": "PyTorch Blog",
+            "count": 332
+        },
+        {
+            "source": "MacRumors",
+            "count": 197
+        },
+        {
+            "source": "Stack Overflow Blog",
+            "count": 112
+        },
+        {
+            "source": "9to5Mac",
+            "count": 102
+        },
+        {
+            "source": "Python Insider",
+            "count": 50
+        },
+        {
+            "source": "Google Research",
+            "count": 43
+        },
+        {
+            "source": "Web.dev",
+            "count": 41
+        },
+        {
+            "source": "Chrome Developers",
+            "count": 29
+        },
+        {
+            "source": "TechCrunch",
+            "count": 27
+        },
+        {
+            "source": "Android Authority",
+            "count": 14
+        }
+    ],
+    "missing_fields": {
+        "author": 41476,
+        "description": 6649,
+        "published_datetime": 44771,
+        "image_url": 16986,
+        "language": 5724
+    },
+    "url_status_counts": {
+        "completed": 108632,
+        "duplicate": 1199,
+        "failed": 17722,
+        "pending": 1000047,
+        "retry": 15020,
+        "selenium_pending": 2160,
+        "skipped": 144577
+    },
+    "request_attempts": 323427,
+    "selenium_attempts": 0,
+    "request_max_retries": 2,
+    "selenium_max_retries": 2,
+    "request_retry_limit": 3,
+    "selenium_retry_limit": 3,
+    "project_name": "News Article Processing Pipeline",
+    "target_articles": 110000,
+    "target_reached": true,
+    "generated_at": "2026-11-27T21:45:36",
+    "database_path": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Model_Result\\checkpoint\\news_scraper.sqlite3",
+    "csv_path": "C:\\Users\\muham\\OneDrive\\Desktop\\Project\\Scraper_Data\\scrapped_data.csv"
+}

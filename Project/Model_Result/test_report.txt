@@ -1,0 +1,12 @@
+Detailed Per-Class Classification Report (Precision, Recall, F1-Score):
+               precision    recall  f1-score   support
+
+Entertainment     0.8870    0.8573    0.8719       925
+       Health     0.9011    0.8734    0.8870      1043
+    Lifestyle     0.8960    0.9052    0.9005      2541
+      Science     0.8091    0.8321    0.8204       917
+   Technology     0.9700    0.9710    0.9705     10712
+
+     accuracy                         0.9399     16138
+    macro avg     0.8926    0.8878    0.8901     16138
+ weighted avg     0.9400    0.9399    0.9399     16138

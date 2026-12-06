@@ -1,0 +1,160 @@
+2026-11-29 23:11:23,150 | INFO | =================================================================
+2026-11-29 23:11:23,159 | INFO | NEWS ARTICLE CLUSTERING PIPELINE
+2026-11-29 23:11:23,159 | INFO | =================================================================
+2026-11-29 23:11:23,164 | ERROR | CLUSTERING FAILED: Processed dataset not found: C:\Users\muham\OneDrive\Desktop\Processed_Data\processed_data.csv
+Traceback (most recent call last):
+  File "C:\Users\muham\OneDrive\Desktop\Project\Clustering\main.py", line 81, in main
+    processed_df, feature_index_df = load_input_data(
+                                     ~~~~~~~~~~~~~~~^
+        config,
+        ^^^^^^^
+        project_root,
+        ^^^^^^^^^^^^^
+        logger
+        ^^^^^^
+    )
+    ^
+  File "C:\Users\muham\OneDrive\Desktop\Project\Clustering\utils.py", line 104, in load_input_data
+    raise FileNotFoundError(
+        f"Processed dataset not found: {processed_path}"
+    )
+FileNotFoundError: Processed dataset not found: C:\Users\muham\OneDrive\Desktop\Processed_Data\processed_data.csv
+2026-11-29 23:14:20,334 | INFO | =================================================================
+2026-11-29 23:14:20,335 | INFO | NEWS ARTICLE CLUSTERING PIPELINE
+2026-11-29 23:14:20,335 | INFO | =================================================================
+2026-11-29 23:14:38,402 | INFO | Processed dataset rows: 109949
+2026-11-29 23:14:38,411 | INFO | Valid feature rows: 107589
+2026-11-29 23:14:38,427 | INFO | Semantic embeddings loaded: C:\Users\muham\OneDrive\Desktop\Project\Processed_Data\features\semantic_embeddings.npy
+2026-11-29 23:14:38,435 | INFO | TF-IDF SVD features loaded: C:\Users\muham\OneDrive\Desktop\Project\Processed_Data\features\tfidf_svd_features.npy
+2026-11-29 23:14:40,447 | INFO | Combined feature matrix shape: (107589, 484)
+2026-11-29 23:14:40,524 | INFO | Running IncrementalPCA: components=50, batch_size=4096
+2026-11-29 23:15:36,446 | INFO | PCA explained variance: 0.4656
+2026-11-29 23:15:36,632 | INFO | Running MiniBatchKMeans on all feature rows.
+2026-11-29 23:15:38,402 | INFO | MiniBatchKMeans clusters: 12
+2026-11-29 23:15:38,404 | INFO | Low-confidence/unassigned articles: 544
+2026-11-29 23:15:41,175 | INFO | Running DBSCAN experiments on 15000 samples.
+2026-11-29 23:15:41,176 | INFO | DBSCAN experiment eps=0.35
+2026-11-29 23:15:42,056 | INFO | DBSCAN_eps_0.35 => clusters=35, noise=12956, silhouette=0.3784888684749603
+2026-11-29 23:15:42,057 | INFO | DBSCAN experiment eps=0.5
+2026-11-29 23:15:49,019 | INFO | DBSCAN_eps_0.5 => clusters=4, noise=1658, silhouette=-0.06906203925609589
+2026-11-29 23:15:49,020 | INFO | DBSCAN experiment eps=0.65
+2026-11-29 23:15:49,850 | INFO | DBSCAN_eps_0.65 => clusters=1, noise=0, silhouette=None
+2026-11-29 23:15:49,855 | INFO | Running Agglomerative clustering on 5000 samples.
+2026-11-29 23:15:58,015 | ERROR | CLUSTERING FAILED: DLL load failed while importing _hierarchy: An Application Control policy has blocked this file.
+Traceback (most recent call last):
+  File "C:\Users\muham\OneDrive\Desktop\Project\Clustering\main.py", line 164, in main
+    hierarchical_result = run_hierarchical_experiment(
+        reduced_X,
+        config,
+        logger
+    )
+  File "C:\Users\muham\OneDrive\Desktop\Project\Clustering\cluster.py", line 280, in run_hierarchical_experiment
+    labels = model.fit_predict(sample_X)
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\sklearn\cluster\_agglomerative.py", line 1117, in fit_predict
+    return super().fit_predict(X, y)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\sklearn\base.py", line 769, in fit_predict
+    self.fit(X, **kwargs)
+    ~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\sklearn\base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\sklearn\cluster\_agglomerative.py", line 992, in fit
+    return self._fit(X)
+           ~~~~~~~~~^^^
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\sklearn\cluster\_agglomerative.py", line 1064, in _fit
+    out = memory.cache(tree_builder)(
+        X,
+    ...<3 lines>...
+        **kwargs,
+    )
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\joblib\memory.py", line 331, in __call__
+    return self.func(*args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\sklearn\utils\_param_validation.py", line 191, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\sklearn\cluster\_agglomerative.py", line 298, in ward_tree
+    from scipy.cluster import hierarchy  # imports PIL
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\scipy\cluster\__init__.py", line 27, in <module>
+    from . import vq, hierarchy
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\scipy\cluster\hierarchy\__init__.py", line 100, in <module>
+    from ._hierarchy_impl import (
+    ...<6 lines>...
+    )
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\scipy\cluster\hierarchy\_hierarchy_impl.py", line 43, in <module>
+    from . import _hierarchy, _optimal_leaf_ordering  # type:ignore[attr-defined]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ImportError: DLL load failed while importing _hierarchy: An Application Control policy has blocked this file.
+2026-11-29 23:24:53,273 | INFO | =================================================================
+2026-11-29 23:24:53,274 | INFO | NEWS ARTICLE CLUSTERING PIPELINE
+2026-11-29 23:24:53,274 | INFO | =================================================================
+2026-11-29 23:25:15,943 | INFO | Processed dataset rows: 109949
+2026-11-29 23:25:15,955 | INFO | Valid feature rows: 107589
+2026-11-29 23:25:15,974 | INFO | Semantic embeddings loaded: C:\Users\muham\OneDrive\Desktop\Project\Processed_Data\features\semantic_embeddings.npy
+2026-11-29 23:25:15,984 | INFO | TF-IDF SVD features loaded: C:\Users\muham\OneDrive\Desktop\Project\Processed_Data\features\tfidf_svd_features.npy
+2026-11-29 23:25:17,440 | INFO | Combined feature matrix shape: (107589, 484)
+2026-11-29 23:25:17,488 | INFO | Running IncrementalPCA: components=50, batch_size=4096
+2026-11-29 23:26:25,060 | INFO | PCA explained variance: 0.4656
+2026-11-29 23:26:25,148 | INFO | Running MiniBatchKMeans on all feature rows.
+2026-11-29 23:26:26,835 | INFO | MiniBatchKMeans clusters: 12
+2026-11-29 23:26:26,837 | INFO | Low-confidence/unassigned articles: 544
+2026-11-29 23:26:30,246 | INFO | Running DBSCAN experiments on 15000 samples.
+2026-11-29 23:26:30,248 | INFO | DBSCAN experiment eps=0.35
+2026-11-29 23:26:30,996 | INFO | DBSCAN_eps_0.35 => clusters=35, noise=12956, silhouette=0.3784888684749603
+2026-11-29 23:26:30,997 | INFO | DBSCAN experiment eps=0.5
+2026-11-29 23:26:37,622 | INFO | DBSCAN_eps_0.5 => clusters=4, noise=1658, silhouette=-0.06906203925609589
+2026-11-29 23:26:37,623 | INFO | DBSCAN experiment eps=0.65
+2026-11-29 23:26:38,412 | INFO | DBSCAN_eps_0.65 => clusters=1, noise=0, silhouette=None
+2026-11-29 23:26:38,415 | INFO | Running Agglomerative clustering on 5000 samples.
+2026-11-29 23:26:44,063 | ERROR | Hierarchical clustering failed: DLL load failed while importing _hierarchy: An Application Control policy has blocked this file.
+Traceback (most recent call last):
+  File "C:\Users\muham\OneDrive\Desktop\Project\Clustering\cluster.py", line 347, in run_hierarchical_experiment
+    labels = model.fit_predict(sample_X)
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\sklearn\cluster\_agglomerative.py", line 1117, in fit_predict
+    return super().fit_predict(X, y)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\sklearn\base.py", line 769, in fit_predict
+    self.fit(X, **kwargs)
+    ~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\sklearn\base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\sklearn\cluster\_agglomerative.py", line 992, in fit
+    return self._fit(X)
+           ~~~~~~~~~^^^
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\sklearn\cluster\_agglomerative.py", line 1064, in _fit
+    out = memory.cache(tree_builder)(
+        X,
+    ...<3 lines>...
+        **kwargs,
+    )
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\joblib\memory.py", line 331, in __call__
+    return self.func(*args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\sklearn\utils\_param_validation.py", line 191, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\sklearn\cluster\_agglomerative.py", line 298, in ward_tree
+    from scipy.cluster import hierarchy  # imports PIL
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\scipy\cluster\__init__.py", line 27, in <module>
+    from . import vq, hierarchy
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\scipy\cluster\hierarchy\__init__.py", line 100, in <module>
+    from ._hierarchy_impl import (
+    ...<6 lines>...
+    )
+  File "C:\Users\muham\OneDrive\Desktop\Project\.venv\Lib\site-packages\scipy\cluster\hierarchy\_hierarchy_impl.py", line 43, in <module>
+    from . import _hierarchy, _optimal_leaf_ordering  # type:ignore[attr-defined]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ImportError: DLL load failed while importing _hierarchy: An Application Control policy has blocked this file.
+2026-11-29 23:26:44,249 | INFO | Similarity statistics saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\similarity_statistics.csv
+2026-11-29 23:27:16,757 | INFO | Cluster dataset saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\cluster_data.csv
+2026-11-29 23:27:17,073 | INFO | MiniBatchKMeans model saved.
+2026-11-29 23:27:17,128 | INFO | =================================================================
+2026-11-29 23:27:17,128 | INFO | CLUSTERING PIPELINE FINISHED
+2026-11-29 23:27:17,129 | INFO | Pipeline status: completed_with_warnings
+2026-11-29 23:27:17,129 | INFO | Total feature rows: 107589
+2026-11-29 23:27:17,130 | INFO | Assigned: 107045
+2026-11-29 23:27:17,131 | INFO | Unassigned: 544
+2026-11-29 23:27:17,148 | INFO | Clusters: 12
+2026-11-29 23:27:17,148 | INFO | Failed optional experiments: ['Agglomerative_sample']
+2026-11-29 23:27:17,153 | INFO | Summary saved: C:\Users\muham\OneDrive\Desktop\Project\Cluster_Data\summary.json
+2026-11-29 23:27:17,153 | INFO | =================================================================

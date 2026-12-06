@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.pyc
+.ipynb_checkpoints/
+Model_Result/best_model.pt
+Model_Result/checkpoint/
+Model_Result/best_model_hf/rng_state.pth
+Model_Result/best_model_hf/scaler.pt
+Model_Result/best_model_hf/scheduler.pt
+Model_Result/best_model_hf/training_args.bin
+*.npy
+*.npz
+*.joblib

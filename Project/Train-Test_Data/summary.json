@@ -1,0 +1,38 @@
+{
+    "random_seed": 42,
+    "split_ratios": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "counts": {
+        "total": 107589,
+        "train": 75312,
+        "validation": 16138,
+        "test": 16139
+    },
+    "class_distribution": {
+        "train": {
+            "Technology": 55163,
+            "Science": 6751,
+            "Health": 5581,
+            "Lifestyle": 5088,
+            "Entertainment": 2729
+        },
+        "validation": {
+            "Technology": 11820,
+            "Science": 1447,
+            "Health": 1196,
+            "Lifestyle": 1090,
+            "Entertainment": 585
+        },
+        "test": {
+            "Technology": 11821,
+            "Science": 1447,
+            "Health": 1196,
+            "Lifestyle": 1090,
+            "Entertainment": 585
+        }
+    },
+    "generated_at": "2026-12-05T08:32:15.945834"
+}

@@ -1,0 +1,536 @@
+2026-11-26 18:56:52,478 | INFO | ======================================================================
+2026-11-26 18:56:52,478 | INFO | NEWS ARTICLE PROCESSING PIPELINE
+2026-11-26 18:56:52,479 | INFO | ======================================================================
+2026-11-26 18:56:52,479 | INFO | Configured publishers: 39
+2026-11-26 18:56:52,479 | INFO | Target: 100000
+2026-11-26 18:56:52,479 | INFO | Workers: 48
+2026-11-26 18:56:52,502 | INFO | Previously saved articles: 0
+2026-11-26 18:56:52,502 | INFO | ============================================================
+2026-11-26 18:56:52,503 | INFO | PHASE 1: URL DISCOVERY
+2026-11-26 18:56:52,503 | INFO | ============================================================
+2026-11-26 18:56:52,504 | INFO | Starting discovery from 39 publishers
+2026-11-26 18:56:52,505 | INFO | Discovering source: OpenAI
+2026-11-26 18:56:52,507 | INFO | Discovering source: Google Research
+2026-11-26 18:56:52,507 | INFO | Discovering source: Hugging Face
+2026-11-26 18:56:52,509 | INFO | Discovering source: The Verge
+2026-11-26 18:56:52,508 | INFO | Discovering source: TechCrunch
+2026-11-26 18:56:52,510 | INFO | Discovering source: Ars Technica
+2026-11-26 18:56:52,511 | INFO | Discovering source: Engadget
+2026-11-26 18:56:52,511 | INFO | Discovering source: ZDNET
+2026-11-26 18:56:52,512 | INFO | Discovering source: The Register
+2026-11-26 18:56:52,515 | INFO | Discovering source: Tom's Hardware
+2026-11-26 18:56:52,519 | INFO | Discovering source: Android Authority
+2026-11-26 18:56:52,517 | INFO | Discovering source: TechRadar
+2026-11-26 18:56:53,132 | WARNING | RSS homepage failed https://www.androidauthority.com/: 403 Client Error: Forbidden for url: https://www.androidauthority.com/
+2026-11-26 18:56:53,634 | WARNING | RSS homepage failed https://arstechnica.com/: 405 Client Error: Not Allowed for url: https://arstechnica.com/
+2026-11-26 18:56:54,895 | INFO | Android Authority: discovered 0 unique URLs
+2026-11-26 18:56:54,896 | INFO | Discovering source: 9to5Google
+2026-11-26 18:56:54,896 | INFO | Discovery progress: 0/300000 unique URLs
+2026-11-26 18:56:55,589 | INFO | Ars Technica: discovered 0 unique URLs
+2026-11-26 18:56:55,611 | INFO | Discovering source: 9to5Mac
+2026-11-26 18:56:55,613 | INFO | Discovery progress: 0/300000 unique URLs
+2026-11-26 18:56:57,615 | INFO | The Register: discovered 0 unique URLs
+2026-11-26 18:56:57,616 | INFO | Discovering source: MacRumors
+2026-11-26 18:56:57,616 | INFO | Discovery progress: 0/300000 unique URLs
+2026-11-26 18:57:03,271 | INFO | Hugging Face: discovered 9083 unique URLs
+2026-11-26 18:57:03,273 | INFO | Discovering source: NVIDIA Blog
+2026-11-26 18:57:03,275 | INFO | Discovery progress: 9083/300000 unique URLs
+2026-11-26 18:57:03,696 | INFO | The Verge: discovered 9671 unique URLs
+2026-11-26 18:57:03,708 | INFO | Discovering source: AWS Machine Learning Blog
+2026-11-26 18:57:03,762 | INFO | Discovery progress: 18754/300000 unique URLs
+2026-11-26 18:57:04,370 | INFO | OpenAI: discovered 1543 unique URLs
+2026-11-26 18:57:04,370 | INFO | Discovering source: Google Cloud Blog
+2026-11-26 18:57:04,371 | INFO | Discovery progress: 20297/300000 unique URLs
+2026-11-26 18:57:04,489 | INFO | ZDNET: discovered 9900 unique URLs
+2026-11-26 18:57:04,491 | INFO | Discovering source: Cloudflare Blog
+2026-11-26 18:57:04,493 | INFO | Discovery progress: 30197/300000 unique URLs
+2026-11-26 18:57:06,040 | INFO | Google Research: discovered 10000 unique URLs
+2026-11-26 18:57:06,044 | INFO | Discovering source: GitHub Blog
+2026-11-26 18:57:06,046 | INFO | Discovery progress: 40197/300000 unique URLs
+2026-11-26 18:57:06,388 | INFO | TechCrunch: discovered 5820 unique URLs
+2026-11-26 18:57:06,389 | INFO | Discovering source: GitLab Blog
+2026-11-26 18:57:06,392 | INFO | Discovery progress: 46017/300000 unique URLs
+2026-11-26 18:57:07,190 | INFO | 9to5Mac: discovered 9878 unique URLs
+2026-11-26 18:57:07,191 | INFO | Discovering source: Stack Overflow Blog
+2026-11-26 18:57:07,193 | INFO | Discovery progress: 55895/300000 unique URLs
+2026-11-26 18:57:09,918 | INFO | Stack Overflow Blog: discovered 3970 unique URLs
+2026-11-26 18:57:09,919 | INFO | Discovering source: InfoQ
+2026-11-26 18:57:09,920 | INFO | Discovery progress: 59865/300000 unique URLs
+2026-11-26 18:57:10,588 | INFO | GitLab Blog: discovered 6261 unique URLs
+2026-11-26 18:57:10,589 | INFO | Discovering source: Smashing Magazine
+2026-11-26 18:57:10,591 | INFO | Discovery progress: 66126/300000 unique URLs
+2026-11-26 18:57:10,843 | INFO | MacRumors: discovered 9751 unique URLs
+2026-11-26 18:57:10,844 | INFO | Discovering source: Web.dev
+2026-11-26 18:57:10,846 | INFO | Discovery progress: 75877/300000 unique URLs
+2026-11-26 18:57:11,968 | INFO | Tom's Hardware: discovered 9705 unique URLs
+2026-11-26 18:57:11,969 | INFO | Discovering source: Chrome Developers
+2026-11-26 18:57:11,972 | INFO | Discovery progress: 85582/300000 unique URLs
+2026-11-26 18:57:17,011 | INFO | TechRadar: discovered 9626 unique URLs
+2026-11-26 18:57:17,012 | INFO | Discovering source: Mozilla Hacks
+2026-11-26 18:57:17,017 | INFO | Discovery progress: 95208/300000 unique URLs
+2026-11-26 18:57:17,176 | INFO | AWS Machine Learning Blog: discovered 9929 unique URLs
+2026-11-26 18:57:17,177 | INFO | Discovering source: Python Insider
+2026-11-26 18:57:17,179 | INFO | Discovery progress: 105137/300000 unique URLs
+2026-11-26 18:57:18,568 | INFO | Cloudflare Blog: discovered 10000 unique URLs
+2026-11-26 18:57:18,569 | INFO | Discovering source: PyTorch Blog
+2026-11-26 18:57:18,571 | INFO | Discovery progress: 115137/300000 unique URLs
+2026-11-26 18:57:19,320 | INFO | Python Insider: discovered 50 unique URLs
+2026-11-26 18:57:19,320 | INFO | Discovering source: TensorFlow Blog
+2026-11-26 18:57:19,320 | INFO | Discovery progress: 115187/300000 unique URLs
+2026-11-26 18:57:20,542 | INFO | GitHub Blog: discovered 9800 unique URLs
+2026-11-26 18:57:20,544 | INFO | Discovering source: KDnuggets
+2026-11-26 18:57:20,546 | INFO | Discovery progress: 124987/300000 unique URLs
+2026-11-26 18:57:24,524 | INFO | Mozilla Hacks: discovered 2892 unique URLs
+2026-11-26 18:57:24,525 | INFO | Discovering source: Stanford HAI
+2026-11-26 18:57:24,527 | INFO | Discovery progress: 127879/300000 unique URLs
+2026-11-26 18:57:28,753 | INFO | TensorFlow Blog: discovered 409 unique URLs
+2026-11-26 18:57:28,754 | INFO | Discovering source: MIT CSAIL
+2026-11-26 18:57:28,754 | INFO | Discovery progress: 128288/300000 unique URLs
+2026-11-26 18:57:29,628 | INFO | Smashing Magazine: discovered 7959 unique URLs
+2026-11-26 18:57:29,629 | INFO | Discovering source: ScienceDaily
+2026-11-26 18:57:29,631 | INFO | Discovery progress: 136247/300000 unique URLs
+2026-11-26 18:57:32,371 | INFO | KDnuggets: discovered 7354 unique URLs
+2026-11-26 18:57:32,372 | INFO | Discovering source: Phys.org
+2026-11-26 18:57:32,374 | INFO | Discovery progress: 143601/300000 unique URLs
+2026-11-26 18:57:33,678 | WARNING | RSS homepage failed https://phys.org/: 403 Client Error: Forbidden for url: https://phys.org/
+2026-11-26 18:57:36,953 | INFO | Phys.org: discovered 0 unique URLs
+2026-11-26 18:57:36,954 | INFO | Discovering source: The Conversation Technology
+2026-11-26 18:57:36,954 | INFO | Discovery progress: 143601/300000 unique URLs
+2026-11-26 18:57:38,951 | INFO | ScienceDaily: discovered 9933 unique URLs
+2026-11-26 18:57:38,952 | INFO | Discovering source: BBC Technology
+2026-11-26 18:57:38,955 | INFO | Discovery progress: 153534/300000 unique URLs
+2026-11-26 18:57:40,875 | INFO | MIT CSAIL: discovered 8190 unique URLs
+2026-11-26 18:57:40,876 | INFO | Discovering source: The Guardian Technology
+2026-11-26 18:57:40,879 | INFO | Discovery progress: 161724/300000 unique URLs
+2026-11-26 18:57:41,661 | INFO | PyTorch Blog: discovered 915 unique URLs
+2026-11-26 18:57:41,661 | INFO | Discovering source: Rest of World
+2026-11-26 18:57:41,662 | INFO | Discovery progress: 162639/300000 unique URLs
+2026-11-26 18:57:43,242 | INFO | NVIDIA Blog: discovered 4905 unique URLs
+2026-11-26 18:57:43,245 | INFO | Discovery progress: 167544/300000 unique URLs
+2026-11-26 18:57:43,627 | INFO | BBC Technology: discovered 10000 unique URLs
+2026-11-26 18:57:43,637 | INFO | Discovery progress: 177544/300000 unique URLs
+2026-11-26 18:57:44,090 | INFO | InfoQ: discovered 9985 unique URLs
+2026-11-26 18:57:44,094 | INFO | Discovery progress: 187529/300000 unique URLs
+2026-11-26 18:57:48,297 | INFO | Rest of World: discovered 2828 unique URLs
+2026-11-26 18:57:48,299 | INFO | Discovery progress: 190357/300000 unique URLs
+2026-11-26 18:57:58,216 | WARNING | RSS homepage failed https://theconversation.com/technology: 404 Client Error: Not Found for url: https://theconversation.com/technology
+2026-11-26 18:58:00,208 | INFO | Engadget: discovered 9919 unique URLs
+2026-11-26 18:58:00,211 | INFO | Discovery progress: 200276/300000 unique URLs
+2026-11-26 18:58:18,361 | INFO | The Guardian Technology: discovered 548 unique URLs
+2026-11-26 18:58:18,362 | INFO | Discovery progress: 200824/300000 unique URLs
+2026-11-26 18:58:24,424 | INFO | Stanford HAI: discovered 0 unique URLs
+2026-11-26 18:58:24,424 | INFO | Discovery progress: 200824/300000 unique URLs
+2026-11-26 18:58:54,394 | INFO | 9to5Google: discovered 9844 unique URLs
+2026-11-26 18:58:54,398 | INFO | Discovery progress: 210666/300000 unique URLs
+2026-11-26 18:59:27,313 | INFO | Web.dev: discovered 10 unique URLs
+2026-11-26 18:59:27,314 | INFO | Discovery progress: 210676/300000 unique URLs
+2026-11-26 18:59:34,189 | INFO | The Conversation Technology: discovered 10000 unique URLs
+2026-11-26 18:59:34,194 | INFO | Discovery progress: 220676/300000 unique URLs
+2026-11-26 19:00:32,359 | INFO | Chrome Developers: discovered 10 unique URLs
+2026-11-26 19:00:32,360 | INFO | Discovery progress: 220686/300000 unique URLs
+2026-11-26 19:01:16,734 | INFO | Google Cloud Blog: discovered 0 unique URLs
+2026-11-26 19:01:16,734 | INFO | Discovery progress: 220686/300000 unique URLs
+2026-11-26 19:01:16,770 | INFO | Total unique discovered URLs: 220686
+2026-11-26 19:01:17,946 | INFO | Discovered URLs: 220686
+2026-11-26 19:01:17,946 | INFO | New URLs added: 220686
+2026-11-26 19:01:17,946 | INFO | ============================================================
+2026-11-26 19:01:17,947 | INFO | PHASE 2: ARTICLE SCRAPING
+2026-11-26 19:01:17,947 | INFO | ============================================================
+2026-11-26 19:01:17,947 | INFO | =================================================================
+2026-11-26 19:01:17,947 | INFO | NEWS SCRAPING ENGINE STARTED
+2026-11-26 19:01:17,948 | INFO | Target: 100000
+2026-11-26 19:01:17,948 | INFO | Workers: 48
+2026-11-26 19:01:17,948 | INFO | Per-domain workers: 2
+2026-11-26 19:01:17,948 | INFO | =================================================================
+2026-11-26 19:03:19,190 | INFO | Outputs updated | Articles: 77
+2026-11-26 19:03:53,430 | INFO | Progress | Articles: 100/100000 | URLs: {'completed': 100, 'pending': 220539, 'processing': 47} | Stats: {'processed': 100, 'saved': 100, 'failed': 0, 'duplicates': 0, 'skipped': 0}
+2026-11-26 19:05:48,900 | INFO | Outputs updated | Articles: 101
+2026-11-26 19:07:49,350 | INFO | Outputs updated | Articles: 183
+2026-11-26 19:08:14,955 | INFO | Progress | Articles: 200/100000 | URLs: {'completed': 200, 'pending': 220486} | Stats: {'processed': 200, 'saved': 200, 'failed': 0, 'duplicates': 0, 'skipped': 0}
+2026-11-26 19:10:48,875 | INFO | Outputs updated | Articles: 201
+2026-11-26 19:12:49,782 | INFO | Outputs updated | Articles: 283
+2026-11-26 19:13:15,083 | INFO | Progress | Articles: 300/100000 | URLs: {'completed': 300, 'pending': 220338, 'processing': 48} | Stats: {'processed': 300, 'saved': 300, 'failed': 0, 'duplicates': 0, 'skipped': 0}
+2026-11-26 19:15:49,531 | INFO | Outputs updated | Articles: 301
+2026-11-26 19:17:49,974 | INFO | Outputs updated | Articles: 383
+2026-11-26 19:18:15,305 | INFO | Progress | Articles: 400/100000 | URLs: {'completed': 400, 'pending': 220286} | Stats: {'processed': 400, 'saved': 400, 'failed': 0, 'duplicates': 0, 'skipped': 0}
+2026-11-26 19:20:49,060 | INFO | Outputs updated | Articles: 401
+2026-11-26 19:22:49,747 | INFO | Outputs updated | Articles: 483
+2026-11-26 19:23:14,831 | INFO | Progress | Articles: 500/100000 | URLs: {'completed': 500, 'pending': 220139, 'processing': 47} | Stats: {'processed': 500, 'saved': 500, 'failed': 0, 'duplicates': 0, 'skipped': 0}
+2026-11-26 19:25:49,446 | INFO | Outputs updated | Articles: 501
+2026-11-26 19:27:49,874 | INFO | Outputs updated | Articles: 583
+2026-11-26 19:28:15,185 | INFO | Progress | Articles: 600/100000 | URLs: {'completed': 600, 'pending': 220086} | Stats: {'processed': 600, 'saved': 600, 'failed': 0, 'duplicates': 0, 'skipped': 0}
+2026-11-26 19:30:49,506 | INFO | Outputs updated | Articles: 601
+2026-11-26 19:32:50,019 | INFO | Outputs updated | Articles: 683
+2026-11-26 19:33:15,036 | INFO | Progress | Articles: 700/100000 | URLs: {'completed': 700, 'pending': 219938, 'processing': 48} | Stats: {'processed': 700, 'saved': 700, 'failed': 0, 'duplicates': 0, 'skipped': 0}
+2026-11-26 19:35:49,101 | INFO | Outputs updated | Articles: 701
+2026-11-26 19:37:49,549 | INFO | Outputs updated | Articles: 783
+2026-11-26 19:38:14,798 | INFO | Progress | Articles: 800/100000 | URLs: {'completed': 800, 'pending': 219886} | Stats: {'processed': 800, 'saved': 800, 'failed': 0, 'duplicates': 0, 'skipped': 0}
+2026-11-26 19:40:49,461 | INFO | Outputs updated | Articles: 801
+2026-11-26 19:42:49,946 | INFO | Outputs updated | Articles: 883
+2026-11-26 19:43:15,224 | INFO | Progress | Articles: 900/100000 | URLs: {'completed': 900, 'pending': 219739, 'processing': 47} | Stats: {'processed': 900, 'saved': 900, 'failed': 0, 'duplicates': 0, 'skipped': 0}
+2026-11-26 19:45:49,298 | INFO | Outputs updated | Articles: 901
+2026-11-26 19:50:49,776 | INFO | Outputs updated | Articles: 959
+2026-11-26 19:51:39,658 | INFO | Progress | Articles: 992/100000 | URLs: {'completed': 942, 'pending': 219686, 'processing': 50, 'skipped': 8} | Stats: {'processed': 1000, 'saved': 992, 'failed': 0, 'duplicates': 0, 'skipped': 8}
+2026-11-26 19:52:50,285 | INFO | Outputs updated | Articles: 1022
+2026-11-26 19:55:49,521 | INFO | Outputs updated | Articles: 1023
+2026-11-26 19:57:03,077 | INFO | Progress | Articles: 1063/100000 | URLs: {'completed': 1013, 'duplicate': 4, 'pending': 219538, 'processing': 98, 'skipped': 33} | Stats: {'processed': 1100, 'saved': 1063, 'failed': 0, 'duplicates': 4, 'skipped': 33}
+2026-11-26 19:57:50,277 | INFO | Outputs updated | Articles: 1088
+2026-11-26 20:00:50,327 | INFO | Outputs updated | Articles: 1106
+2026-11-26 20:02:02,984 | INFO | Progress | Articles: 1136/100000 | URLs: {'completed': 1086, 'duplicate': 7, 'pending': 219486, 'processing': 50, 'skipped': 57} | Stats: {'processed': 1200, 'saved': 1136, 'failed': 0, 'duplicates': 7, 'skipped': 57}
+2026-11-26 20:02:51,930 | INFO | Outputs updated | Articles: 1159
+2026-11-26 20:03:32,839 | WARNING | Stop signal received.
+2026-11-26 20:03:36,291 | WARNING | Stop signal received.
+2026-11-26 20:03:45,710 | WARNING | Stop signal received.
+2026-11-26 20:04:33,264 | WARNING | Stop signal received.
+2026-11-26 20:05:49,570 | INFO | Scraping engine stopped.
+2026-11-26 20:05:49,600 | INFO | Final counts: {'articles': 1171, 'url_states': {'completed': 1120, 'duplicate': 11, 'pending': 219391, 'processing': 97, 'retry': 1, 'skipped': 66}}
+2026-11-26 20:05:49,600 | INFO | Scraping statistics: {'processed': 1295, 'saved': 1171, 'failed': 1, 'duplicates': 11, 'skipped': 66}
+2026-11-26 20:05:49,959 | INFO | Outputs updated | Articles: 1171
+2026-11-26 20:05:49,963 | INFO | ======================================================================
+2026-11-26 20:05:49,964 | INFO | SCRAPING FINAL REPORT
+2026-11-26 20:05:49,964 | INFO | ======================================================================
+2026-11-26 20:05:49,964 | INFO | Valid unique articles: 1171
+2026-11-26 20:05:49,964 | INFO | Target: 100000
+2026-11-26 20:05:49,964 | INFO | Remaining: 98829
+2026-11-26 20:05:49,965 | WARNING | TARGET NOT REACHED: 98829 more articles required.
+2026-11-26 20:05:49,998 | INFO | Final database counts: {'articles': 1171, 'url_states': {'completed': 1120, 'duplicate': 11, 'pending': 219391, 'processing': 97, 'retry': 1, 'skipped': 66}}
+2026-11-26 20:05:49,998 | INFO | Scraping process finished.
+2026-11-26 20:16:46,425 | INFO | ======================================================================
+2026-11-26 20:16:46,426 | INFO | NEWS ARTICLE PROCESSING PIPELINE
+2026-11-26 20:16:46,426 | INFO | ======================================================================
+2026-11-26 20:16:46,427 | INFO | Configured publishers: 39
+2026-11-26 20:16:46,427 | INFO | Target: 100000
+2026-11-26 20:16:46,427 | INFO | Workers: 200
+2026-11-26 20:16:46,447 | INFO | Previously saved articles: 1171
+2026-11-26 20:16:46,447 | INFO | ============================================================
+2026-11-26 20:16:46,447 | INFO | PHASE 1: URL DISCOVERY
+2026-11-26 20:16:46,448 | INFO | ============================================================
+2026-11-26 20:16:46,448 | INFO | Starting discovery from 39 publishers
+2026-11-26 20:16:46,450 | INFO | Discovering source: OpenAI
+2026-11-26 20:16:46,451 | INFO | Discovering source: Google Research
+2026-11-26 20:16:46,452 | INFO | Discovering source: Hugging Face
+2026-11-26 20:16:46,453 | INFO | Discovering source: TechCrunch
+2026-11-26 20:16:46,453 | INFO | Discovering source: The Verge
+2026-11-26 20:16:46,455 | INFO | Discovering source: Ars Technica
+2026-11-26 20:16:46,455 | INFO | Discovering source: Engadget
+2026-11-26 20:16:46,456 | INFO | Discovering source: ZDNET
+2026-11-26 20:16:46,457 | INFO | Discovering source: The Register
+2026-11-26 20:16:46,457 | INFO | Discovering source: Tom's Hardware
+2026-11-26 20:16:46,461 | INFO | Discovering source: TechRadar
+2026-11-26 20:16:46,462 | INFO | Discovering source: Android Authority
+2026-11-26 20:16:52,876 | WARNING | RSS homepage failed https://arstechnica.com/: 405 Client Error: Not Allowed for url: https://arstechnica.com/
+2026-11-26 20:16:54,399 | INFO | The Register: discovered 0 unique URLs
+2026-11-26 20:16:54,400 | INFO | Discovering source: 9to5Google
+2026-11-26 20:16:54,400 | INFO | Discovery progress: 0/300000 unique URLs
+2026-11-26 20:16:54,664 | WARNING | RSS homepage failed https://www.androidauthority.com/: 403 Client Error: Forbidden for url: https://www.androidauthority.com/
+2026-11-26 20:16:55,017 | INFO | Ars Technica: discovered 0 unique URLs
+2026-11-26 20:16:55,024 | INFO | Discovering source: 9to5Mac
+2026-11-26 20:16:55,090 | INFO | Discovery progress: 0/300000 unique URLs
+2026-11-26 20:16:55,385 | INFO | OpenAI: discovered 673 unique URLs
+2026-11-26 20:16:55,386 | INFO | Discovering source: MacRumors
+2026-11-26 20:16:55,386 | INFO | Discovery progress: 673/300000 unique URLs
+2026-11-26 20:17:00,405 | INFO | Android Authority: discovered 0 unique URLs
+2026-11-26 20:17:00,406 | INFO | Discovering source: NVIDIA Blog
+2026-11-26 20:17:00,406 | INFO | Discovery progress: 673/300000 unique URLs
+2026-11-26 20:17:05,392 | INFO | Hugging Face: discovered 9083 unique URLs
+2026-11-26 20:17:05,394 | INFO | Discovering source: AWS Machine Learning Blog
+2026-11-26 20:17:05,396 | INFO | Discovery progress: 9756/300000 unique URLs
+2026-11-26 20:17:06,630 | INFO | ZDNET: discovered 9907 unique URLs
+2026-11-26 20:17:06,634 | INFO | Discovering source: Google Cloud Blog
+2026-11-26 20:17:06,636 | INFO | Discovery progress: 19663/300000 unique URLs
+2026-11-26 20:17:07,238 | INFO | The Verge: discovered 6378 unique URLs
+2026-11-26 20:17:07,240 | INFO | Discovering source: Cloudflare Blog
+2026-11-26 20:17:07,242 | INFO | Discovery progress: 26041/300000 unique URLs
+2026-11-26 20:17:08,651 | INFO | TechCrunch: discovered 1420 unique URLs
+2026-11-26 20:17:08,678 | INFO | Discovering source: GitHub Blog
+2026-11-26 20:17:08,686 | INFO | Discovery progress: 27461/300000 unique URLs
+2026-11-26 20:17:09,794 | INFO | MacRumors: discovered 7011 unique URLs
+2026-11-26 20:17:09,814 | INFO | Discovering source: GitLab Blog
+2026-11-26 20:17:09,817 | INFO | Discovery progress: 34472/300000 unique URLs
+2026-11-26 20:17:12,167 | INFO | Engadget: discovered 9919 unique URLs
+2026-11-26 20:17:12,171 | INFO | Discovering source: Stack Overflow Blog
+2026-11-26 20:17:12,175 | INFO | Discovery progress: 44391/300000 unique URLs
+2026-11-26 20:17:15,733 | INFO | Google Research: discovered 10000 unique URLs
+2026-11-26 20:17:15,735 | INFO | Discovering source: InfoQ
+2026-11-26 20:17:15,737 | INFO | Discovery progress: 54391/300000 unique URLs
+2026-11-26 20:17:16,662 | INFO | Stack Overflow Blog: discovered 3970 unique URLs
+2026-11-26 20:17:16,663 | INFO | Discovering source: Smashing Magazine
+2026-11-26 20:17:16,664 | INFO | Discovery progress: 58361/300000 unique URLs
+2026-11-26 20:17:17,742 | INFO | GitHub Blog: discovered 5174 unique URLs
+2026-11-26 20:17:17,744 | INFO | Discovering source: Web.dev
+2026-11-26 20:17:17,746 | INFO | Discovery progress: 63535/300000 unique URLs
+2026-11-26 20:17:18,100 | INFO | GitLab Blog: discovered 6261 unique URLs
+2026-11-26 20:17:18,101 | INFO | Discovering source: Chrome Developers
+2026-11-26 20:17:18,104 | INFO | Discovery progress: 69796/300000 unique URLs
+2026-11-26 20:17:19,726 | INFO | Tom's Hardware: discovered 2704 unique URLs
+2026-11-26 20:17:19,727 | INFO | Discovering source: Mozilla Hacks
+2026-11-26 20:17:19,728 | INFO | Discovery progress: 72500/300000 unique URLs
+2026-11-26 20:17:21,557 | INFO | AWS Machine Learning Blog: discovered 9929 unique URLs
+2026-11-26 20:17:21,559 | INFO | Discovering source: Python Insider
+2026-11-26 20:17:21,563 | INFO | Discovery progress: 82429/300000 unique URLs
+2026-11-26 20:17:26,324 | INFO | Smashing Magazine: discovered 7959 unique URLs
+2026-11-26 20:17:26,326 | INFO | Discovering source: PyTorch Blog
+2026-11-26 20:17:26,333 | INFO | Discovery progress: 90388/300000 unique URLs
+2026-11-26 20:17:27,078 | INFO | Cloudflare Blog: discovered 9516 unique URLs
+2026-11-26 20:17:27,079 | INFO | Discovering source: TensorFlow Blog
+2026-11-26 20:17:27,082 | INFO | Discovery progress: 99904/300000 unique URLs
+2026-11-26 20:17:27,556 | INFO | Python Insider: discovered 50 unique URLs
+2026-11-26 20:17:27,556 | INFO | Discovering source: KDnuggets
+2026-11-26 20:17:27,556 | INFO | Discovery progress: 99954/300000 unique URLs
+2026-11-26 20:17:29,028 | INFO | NVIDIA Blog: discovered 22 unique URLs
+2026-11-26 20:17:29,028 | INFO | Discovering source: Stanford HAI
+2026-11-26 20:17:29,028 | INFO | Discovery progress: 99976/300000 unique URLs
+2026-11-26 20:17:30,643 | INFO | Mozilla Hacks: discovered 2892 unique URLs
+2026-11-26 20:17:30,645 | INFO | Discovering source: MIT CSAIL
+2026-11-26 20:17:30,646 | INFO | Discovery progress: 102868/300000 unique URLs
+2026-11-26 20:17:33,714 | INFO | Stanford HAI: discovered 2344 unique URLs
+2026-11-26 20:17:33,715 | INFO | Discovering source: ScienceDaily
+2026-11-26 20:17:33,717 | INFO | Discovery progress: 105212/300000 unique URLs
+2026-11-26 20:17:34,181 | INFO | TensorFlow Blog: discovered 409 unique URLs
+2026-11-26 20:17:34,181 | INFO | Discovering source: Phys.org
+2026-11-26 20:17:34,182 | INFO | Discovery progress: 105621/300000 unique URLs
+2026-11-26 20:17:36,411 | INFO | TechRadar: discovered 6232 unique URLs
+2026-11-26 20:17:36,413 | INFO | Discovering source: The Conversation Technology
+2026-11-26 20:17:36,416 | INFO | Discovery progress: 111853/300000 unique URLs
+2026-11-26 20:17:36,604 | INFO | KDnuggets: discovered 6535 unique URLs
+2026-11-26 20:17:36,607 | INFO | Discovering source: BBC Technology
+2026-11-26 20:17:36,610 | INFO | Discovery progress: 118388/300000 unique URLs
+2026-11-26 20:17:37,898 | WARNING | RSS homepage failed https://theconversation.com/technology: 404 Client Error: Not Found for url: https://theconversation.com/technology
+2026-11-26 20:17:38,619 | WARNING | RSS homepage failed https://phys.org/: 403 Client Error: Forbidden for url: https://phys.org/
+2026-11-26 20:17:39,904 | INFO | BBC Technology: discovered 10000 unique URLs
+2026-11-26 20:17:39,906 | INFO | Discovering source: The Guardian Technology
+2026-11-26 20:17:39,912 | INFO | Discovery progress: 128388/300000 unique URLs
+2026-11-26 20:17:42,211 | INFO | Phys.org: discovered 0 unique URLs
+2026-11-26 20:17:42,211 | INFO | Discovering source: Rest of World
+2026-11-26 20:17:42,212 | INFO | Discovery progress: 128388/300000 unique URLs
+2026-11-26 20:17:44,150 | INFO | ScienceDaily: discovered 9933 unique URLs
+2026-11-26 20:17:44,156 | INFO | Discovery progress: 138321/300000 unique URLs
+2026-11-26 20:17:44,181 | INFO | PyTorch Blog: discovered 856 unique URLs
+2026-11-26 20:17:44,182 | INFO | Discovery progress: 139177/300000 unique URLs
+2026-11-26 20:17:45,898 | INFO | MIT CSAIL: discovered 8190 unique URLs
+2026-11-26 20:17:45,903 | INFO | Discovery progress: 147367/300000 unique URLs
+2026-11-26 20:17:47,889 | INFO | Rest of World: discovered 2828 unique URLs
+2026-11-26 20:17:47,960 | INFO | Discovery progress: 150195/300000 unique URLs
+2026-11-26 20:17:47,972 | INFO | The Conversation Technology: discovered 10000 unique URLs
+2026-11-26 20:17:47,982 | INFO | Discovery progress: 160195/300000 unique URLs
+2026-11-26 20:18:17,778 | INFO | The Guardian Technology: discovered 558 unique URLs
+2026-11-26 20:18:17,780 | INFO | Discovery progress: 160753/300000 unique URLs
+2026-11-26 20:18:23,803 | INFO | Google Cloud Blog: discovered 0 unique URLs
+2026-11-26 20:18:23,803 | INFO | Discovery progress: 160753/300000 unique URLs
+2026-11-26 20:18:31,048 | INFO | InfoQ: discovered 9985 unique URLs
+2026-11-26 20:18:31,056 | INFO | Discovery progress: 170738/300000 unique URLs
+2026-11-26 20:18:31,181 | INFO | 9to5Google: discovered 7246 unique URLs
+2026-11-26 20:18:31,195 | INFO | Discovery progress: 177984/300000 unique URLs
+2026-11-26 20:19:04,828 | INFO | 9to5Mac: discovered 7279 unique URLs
+2026-11-26 20:19:04,833 | INFO | Discovery progress: 185261/300000 unique URLs
+2026-11-26 20:20:34,555 | INFO | Web.dev: discovered 10 unique URLs
+2026-11-26 20:20:34,555 | INFO | Discovery progress: 185271/300000 unique URLs
+2026-11-26 20:22:15,430 | INFO | Chrome Developers: discovered 10 unique URLs
+2026-11-26 20:22:15,431 | INFO | Discovery progress: 185281/300000 unique URLs
+2026-11-26 20:22:15,486 | INFO | Total unique discovered URLs: 185281
+2026-11-26 20:22:17,544 | INFO | Discovered URLs: 185281
+2026-11-26 20:22:17,544 | INFO | New URLs added: 2429
+2026-11-26 20:22:17,545 | INFO | ============================================================
+2026-11-26 20:22:17,545 | INFO | PHASE 2: ARTICLE SCRAPING
+2026-11-26 20:22:17,545 | INFO | ============================================================
+2026-11-26 20:22:17,546 | INFO | =================================================================
+2026-11-26 20:22:17,546 | INFO | NEWS SCRAPING ENGINE STARTED
+2026-11-26 20:22:17,546 | INFO | Target: 100000
+2026-11-26 20:22:17,546 | INFO | Workers: 200
+2026-11-26 20:22:17,547 | INFO | Per-domain workers: 5
+2026-11-26 20:22:17,547 | INFO | =================================================================
+2026-11-26 20:24:47,866 | INFO | Progress | Articles: 1257/100000 | URLs: {'completed': 1206, 'duplicate': 14, 'pending': 221520, 'processing': 200, 'retry': 99, 'skipped': 76} | Stats: {'processed': 100, 'saved': 86, 'failed': 1, 'duplicates': 3, 'skipped': 10}
+2026-11-26 20:27:18,668 | INFO | Outputs updated | Articles: 1315
+2026-11-26 20:28:10,829 | INFO | Progress | Articles: 1343/100000 | URLs: {'completed': 1292, 'duplicate': 14, 'pending': 221420, 'processing': 200, 'retry': 99, 'skipped': 90} | Stats: {'processed': 200, 'saved': 172, 'failed': 1, 'duplicates': 3, 'skipped': 24}
+2026-11-26 20:32:20,060 | INFO | Outputs updated | Articles: 1395
+2026-11-26 20:33:11,360 | INFO | Progress | Articles: 1427/100000 | URLs: {'completed': 1376, 'duplicate': 17, 'pending': 221320, 'processing': 200, 'retry': 99, 'skipped': 103} | Stats: {'processed': 300, 'saved': 256, 'failed': 1, 'duplicates': 6, 'skipped': 37}
+2026-11-26 20:37:21,389 | INFO | Outputs updated | Articles: 1479
+2026-11-26 20:38:10,817 | INFO | Progress | Articles: 1504/100000 | URLs: {'completed': 1453, 'duplicate': 17, 'pending': 221220, 'processing': 200, 'retry': 99, 'skipped': 126} | Stats: {'processed': 400, 'saved': 333, 'failed': 1, 'duplicates': 6, 'skipped': 60}
+2026-11-26 20:42:22,802 | INFO | Outputs updated | Articles: 1559
+2026-11-26 20:43:10,680 | INFO | Progress | Articles: 1590/100000 | URLs: {'completed': 1539, 'duplicate': 17, 'pending': 221121, 'processing': 199, 'retry': 99, 'skipped': 140} | Stats: {'processed': 500, 'saved': 419, 'failed': 1, 'duplicates': 6, 'skipped': 74}
+2026-11-26 20:47:23,339 | INFO | Outputs updated | Articles: 1645
+2026-11-26 20:48:11,392 | INFO | Progress | Articles: 1667/100000 | URLs: {'completed': 1616, 'duplicate': 21, 'pending': 221020, 'processing': 200, 'retry': 99, 'skipped': 159} | Stats: {'processed': 600, 'saved': 496, 'failed': 1, 'duplicates': 10, 'skipped': 93}
+2026-11-26 20:52:25,064 | INFO | Outputs updated | Articles: 1705
+2026-11-26 20:53:10,917 | INFO | Progress | Articles: 1719/100000 | URLs: {'completed': 1668, 'duplicate': 22, 'pending': 220920, 'processing': 200, 'retry': 99, 'skipped': 206} | Stats: {'processed': 700, 'saved': 548, 'failed': 1, 'duplicates': 11, 'skipped': 140}
+2026-11-26 20:55:51,000 | WARNING | Stop signal received.
+2026-11-26 20:55:51,710 | INFO | Progress | Articles: 1725/100000 | URLs: {'completed': 1674, 'duplicate': 22, 'pending': 220914, 'processing': 199, 'retry': 99, 'skipped': 207} | Stats: {'processed': 902, 'saved': 554, 'failed': 1, 'duplicates': 11, 'skipped': 141}
+2026-11-26 20:55:52,067 | INFO | Progress | Articles: 1725/100000 | URLs: {'completed': 1674, 'duplicate': 22, 'pending': 220914, 'processing': 199, 'retry': 99, 'skipped': 207} | Stats: {'processed': 902, 'saved': 554, 'failed': 1, 'duplicates': 11, 'skipped': 141}
+2026-11-26 20:55:57,337 | INFO | Progress | Articles: 1727/100000 | URLs: {'completed': 1676, 'duplicate': 22, 'pending': 220914, 'processing': 195, 'retry': 99, 'skipped': 209} | Stats: {'processed': 906, 'saved': 556, 'failed': 1, 'duplicates': 11, 'skipped': 143}
+2026-11-26 20:55:57,939 | INFO | Scraping engine stopped.
+2026-11-26 20:55:57,975 | INFO | Final database counts: {'articles': 1727, 'url_states': {'completed': 1676, 'duplicate': 22, 'pending': 220914, 'processing': 195, 'retry': 99, 'skipped': 209}}
+2026-11-26 20:55:57,976 | INFO | Final scraping statistics: {'processed': 906, 'saved': 556, 'failed': 1, 'duplicates': 11, 'skipped': 143}
+2026-11-26 20:55:58,511 | INFO | Outputs updated | Articles: 1727
+2026-11-26 20:55:58,515 | INFO | ======================================================================
+2026-11-26 20:55:58,515 | INFO | SCRAPING FINAL REPORT
+2026-11-26 20:55:58,515 | INFO | ======================================================================
+2026-11-26 20:55:58,515 | INFO | Valid unique articles: 1727
+2026-11-26 20:55:58,515 | INFO | Target: 100000
+2026-11-26 20:55:58,516 | INFO | Remaining: 98273
+2026-11-26 20:55:58,516 | WARNING | TARGET NOT REACHED: 98273 more articles required.
+2026-11-26 20:55:58,549 | INFO | Final database counts: {'articles': 1727, 'url_states': {'completed': 1676, 'duplicate': 22, 'pending': 220914, 'processing': 195, 'retry': 99, 'skipped': 209}}
+2026-11-26 20:55:58,550 | INFO | Scraping process finished.
+2026-11-26 21:06:40,197 | INFO | ======================================================================
+2026-11-26 21:06:40,198 | INFO | NEWS ARTICLE PROCESSING PIPELINE
+2026-11-26 21:06:40,198 | INFO | ======================================================================
+2026-11-26 21:06:40,198 | INFO | Configured publishers: 39
+2026-11-26 21:06:40,199 | INFO | Target: 100000
+2026-11-26 21:06:40,199 | INFO | Workers: 120
+2026-11-26 21:06:40,219 | INFO | Previously saved articles: 1727
+2026-11-26 21:06:40,226 | INFO | ============================================================
+2026-11-26 21:06:40,227 | INFO | PHASE 1: URL DISCOVERY
+2026-11-26 21:06:40,227 | INFO | ============================================================
+2026-11-26 21:06:40,288 | INFO | Starting discovery from 39 publishers
+2026-11-26 21:06:40,328 | INFO | Discovering source: OpenAI
+2026-11-26 21:06:40,329 | INFO | Discovering source: Google Research
+2026-11-26 21:06:40,331 | INFO | Discovering source: Hugging Face
+2026-11-26 21:06:40,332 | INFO | Discovering source: TechCrunch
+2026-11-26 21:06:40,333 | INFO | Discovering source: The Verge
+2026-11-26 21:06:40,336 | INFO | Discovering source: Ars Technica
+2026-11-26 21:06:40,337 | INFO | Discovering source: Engadget
+2026-11-26 21:06:40,339 | INFO | Discovering source: ZDNET
+2026-11-26 21:06:40,342 | INFO | Discovering source: The Register
+2026-11-26 21:06:40,344 | INFO | Discovering source: Tom's Hardware
+2026-11-26 21:06:40,345 | INFO | Discovering source: TechRadar
+2026-11-26 21:06:40,353 | INFO | Discovering source: Android Authority
+2026-11-26 21:06:40,878 | WARNING | RSS homepage failed https://www.androidauthority.com/: 403 Client Error: Forbidden for url: https://www.androidauthority.com/
+2026-11-26 21:06:42,167 | INFO | Android Authority: discovered 0 unique URLs
+2026-11-26 21:06:42,168 | INFO | Discovering source: 9to5Google
+2026-11-26 21:06:42,168 | INFO | Discovery progress: 0/300000 unique URLs
+2026-11-26 21:06:42,494 | INFO | The Register: discovered 0 unique URLs
+2026-11-26 21:06:42,495 | INFO | Discovering source: 9to5Mac
+2026-11-26 21:06:42,495 | INFO | Discovery progress: 0/300000 unique URLs
+2026-11-26 21:06:42,776 | WARNING | RSS homepage failed https://arstechnica.com/: 405 Client Error: Not Allowed for url: https://arstechnica.com/
+2026-11-26 21:06:43,251 | INFO | Ars Technica: discovered 0 unique URLs
+2026-11-26 21:06:43,251 | INFO | Discovering source: MacRumors
+2026-11-26 21:06:43,251 | INFO | Discovery progress: 0/300000 unique URLs
+2026-11-26 21:06:48,058 | INFO | OpenAI: discovered 673 unique URLs
+2026-11-26 21:06:48,059 | INFO | Discovering source: NVIDIA Blog
+2026-11-26 21:06:48,059 | INFO | Discovery progress: 673/300000 unique URLs
+2026-11-26 21:06:48,664 | INFO | TechCrunch: discovered 1420 unique URLs
+2026-11-26 21:06:48,665 | INFO | Discovering source: AWS Machine Learning Blog
+2026-11-26 21:06:48,665 | INFO | Discovery progress: 2093/300000 unique URLs
+2026-11-26 21:06:49,349 | INFO | Hugging Face: discovered 9083 unique URLs
+2026-11-26 21:06:49,372 | INFO | Discovering source: Google Cloud Blog
+2026-11-26 21:06:49,375 | INFO | Discovery progress: 11176/300000 unique URLs
+2026-11-26 21:06:52,856 | INFO | The Verge: discovered 6380 unique URLs
+2026-11-26 21:06:52,928 | INFO | Discovering source: Cloudflare Blog
+2026-11-26 21:06:52,947 | INFO | Discovery progress: 17556/300000 unique URLs
+2026-11-26 21:06:54,172 | INFO | 9to5Google: discovered 7246 unique URLs
+2026-11-26 21:06:54,173 | INFO | Discovering source: GitHub Blog
+2026-11-26 21:06:54,177 | INFO | Discovery progress: 24802/300000 unique URLs
+2026-11-26 21:06:54,393 | INFO | Google Research: discovered 10000 unique URLs
+2026-11-26 21:06:54,395 | INFO | Discovering source: GitLab Blog
+2026-11-26 21:06:54,397 | INFO | Discovery progress: 34802/300000 unique URLs
+2026-11-26 21:06:55,362 | INFO | ZDNET: discovered 9895 unique URLs
+2026-11-26 21:06:55,363 | INFO | Discovering source: Stack Overflow Blog
+2026-11-26 21:06:55,368 | INFO | Discovery progress: 44697/300000 unique URLs
+2026-11-26 21:06:55,828 | INFO | 9to5Mac: discovered 7279 unique URLs
+2026-11-26 21:06:55,829 | INFO | Discovering source: InfoQ
+2026-11-26 21:06:55,832 | INFO | Discovery progress: 51974/300000 unique URLs
+2026-11-26 21:07:00,502 | INFO | MacRumors: discovered 7009 unique URLs
+2026-11-26 21:07:00,558 | INFO | Discovering source: Smashing Magazine
+2026-11-26 21:07:00,569 | INFO | Discovery progress: 58983/300000 unique URLs
+2026-11-26 21:07:00,618 | INFO | Stack Overflow Blog: discovered 3970 unique URLs
+2026-11-26 21:07:00,634 | INFO | Discovering source: Web.dev
+2026-11-26 21:07:00,638 | INFO | Discovery progress: 62953/300000 unique URLs
+2026-11-26 21:07:03,213 | INFO | GitHub Blog: discovered 5174 unique URLs
+2026-11-26 21:07:03,214 | INFO | Discovering source: Chrome Developers
+2026-11-26 21:07:03,216 | INFO | Discovery progress: 68127/300000 unique URLs
+2026-11-26 21:07:03,648 | INFO | GitLab Blog: discovered 6261 unique URLs
+2026-11-26 21:07:03,684 | INFO | Discovering source: Mozilla Hacks
+2026-11-26 21:07:03,697 | INFO | Discovery progress: 74388/300000 unique URLs
+2026-11-26 21:07:04,393 | INFO | AWS Machine Learning Blog: discovered 9929 unique URLs
+2026-11-26 21:07:04,401 | INFO | Discovery progress: 84317/300000 unique URLs
+2026-11-26 21:07:04,401 | INFO | Discovering source: Python Insider
+2026-11-26 21:07:07,606 | INFO | Python Insider: discovered 50 unique URLs
+2026-11-26 21:07:07,606 | INFO | Discovering source: PyTorch Blog
+2026-11-26 21:07:07,606 | INFO | Discovery progress: 84367/300000 unique URLs
+2026-11-26 21:07:07,681 | INFO | Smashing Magazine: discovered 7959 unique URLs
+2026-11-26 21:07:07,699 | INFO | Discovering source: TensorFlow Blog
+2026-11-26 21:07:07,709 | INFO | Discovery progress: 92326/300000 unique URLs
+2026-11-26 21:07:08,808 | INFO | Tom's Hardware: discovered 2703 unique URLs
+2026-11-26 21:07:08,809 | INFO | Discovering source: KDnuggets
+2026-11-26 21:07:08,810 | INFO | Discovery progress: 95029/300000 unique URLs
+2026-11-26 21:07:11,853 | INFO | Cloudflare Blog: discovered 9516 unique URLs
+2026-11-26 21:07:11,854 | INFO | Discovering source: Stanford HAI
+2026-11-26 21:07:11,858 | INFO | Discovery progress: 104545/300000 unique URLs
+2026-11-26 21:07:12,037 | INFO | Mozilla Hacks: discovered 2892 unique URLs
+2026-11-26 21:07:12,038 | INFO | Discovering source: MIT CSAIL
+2026-11-26 21:07:12,039 | INFO | Discovery progress: 107437/300000 unique URLs
+2026-11-26 21:07:14,984 | INFO | Stanford HAI: discovered 2344 unique URLs
+2026-11-26 21:07:14,985 | INFO | Discovering source: ScienceDaily
+2026-11-26 21:07:14,986 | INFO | Discovery progress: 109781/300000 unique URLs
+2026-11-26 21:07:15,374 | INFO | TensorFlow Blog: discovered 409 unique URLs
+2026-11-26 21:07:15,375 | INFO | Discovering source: Phys.org
+2026-11-26 21:07:15,375 | INFO | Discovery progress: 110190/300000 unique URLs
+2026-11-26 21:07:16,060 | INFO | TechRadar: discovered 6235 unique URLs
+2026-11-26 21:07:16,062 | INFO | Discovering source: The Conversation Technology
+2026-11-26 21:07:16,064 | INFO | Discovery progress: 116425/300000 unique URLs
+2026-11-26 21:07:16,893 | WARNING | RSS homepage failed https://phys.org/: 403 Client Error: Forbidden for url: https://phys.org/
+2026-11-26 21:07:17,292 | WARNING | RSS homepage failed https://theconversation.com/technology: 404 Client Error: Not Found for url: https://theconversation.com/technology
+2026-11-26 21:07:18,963 | INFO | KDnuggets: discovered 6533 unique URLs
+2026-11-26 21:07:18,966 | INFO | Discovering source: BBC Technology
+2026-11-26 21:07:18,970 | INFO | Discovery progress: 122958/300000 unique URLs
+2026-11-26 21:07:20,115 | INFO | PyTorch Blog: discovered 856 unique URLs
+2026-11-26 21:07:20,116 | INFO | Discovering source: The Guardian Technology
+2026-11-26 21:07:20,117 | INFO | Discovery progress: 123814/300000 unique URLs
+2026-11-26 21:07:20,771 | INFO | Phys.org: discovered 0 unique URLs
+2026-11-26 21:07:20,775 | INFO | Discovering source: Rest of World
+2026-11-26 21:07:20,776 | INFO | Discovery progress: 123814/300000 unique URLs
+2026-11-26 21:07:21,532 | INFO | ScienceDaily: discovered 9933 unique URLs
+2026-11-26 21:07:21,537 | INFO | Discovery progress: 133747/300000 unique URLs
+2026-11-26 21:07:22,559 | INFO | BBC Technology: discovered 10000 unique URLs
+2026-11-26 21:07:22,566 | INFO | Discovery progress: 143747/300000 unique URLs
+2026-11-26 21:07:24,801 | INFO | The Conversation Technology: discovered 10000 unique URLs
+2026-11-26 21:07:24,808 | INFO | Discovery progress: 153747/300000 unique URLs
+2026-11-26 21:07:27,396 | INFO | Rest of World: discovered 2828 unique URLs
+2026-11-26 21:07:27,398 | INFO | Discovery progress: 156575/300000 unique URLs
+2026-11-26 21:07:30,219 | INFO | NVIDIA Blog: discovered 22 unique URLs
+2026-11-26 21:07:30,220 | INFO | Discovery progress: 156597/300000 unique URLs
+2026-11-26 21:07:34,043 | INFO | MIT CSAIL: discovered 8190 unique URLs
+2026-11-26 21:07:34,048 | INFO | Discovery progress: 164787/300000 unique URLs
+2026-11-26 21:08:05,094 | INFO | InfoQ: discovered 9985 unique URLs
+2026-11-26 21:08:05,112 | INFO | Discovery progress: 174772/300000 unique URLs
+2026-11-26 21:08:05,208 | INFO | Google Cloud Blog: discovered 0 unique URLs
+2026-11-26 21:08:05,208 | INFO | Discovery progress: 174772/300000 unique URLs
+2026-11-26 21:08:11,928 | INFO | The Guardian Technology: discovered 558 unique URLs
+2026-11-26 21:08:11,929 | INFO | Discovery progress: 175330/300000 unique URLs
+2026-11-26 21:09:04,246 | INFO | Engadget: discovered 9921 unique URLs
+2026-11-26 21:09:04,252 | INFO | Discovery progress: 185251/300000 unique URLs
+2026-11-26 21:10:19,244 | INFO | Web.dev: discovered 10 unique URLs
+2026-11-26 21:10:19,244 | INFO | Discovery progress: 185261/300000 unique URLs
+2026-11-26 21:11:56,895 | INFO | Chrome Developers: discovered 10 unique URLs
+2026-11-26 21:11:56,895 | INFO | Discovery progress: 185271/300000 unique URLs
+2026-11-26 21:11:56,928 | INFO | Total unique discovered URLs: 185271
+2026-11-26 21:11:58,965 | INFO | Discovered URLs: 185271
+2026-11-26 21:11:58,965 | INFO | New URLs added: 5263
+2026-11-26 21:11:58,965 | INFO | ============================================================
+2026-11-26 21:11:58,966 | INFO | PHASE 2: ARTICLE SCRAPING
+2026-11-26 21:11:58,966 | INFO | ============================================================
+2026-11-26 21:11:58,966 | INFO | =================================================================
+2026-11-26 21:11:58,966 | INFO | NEWS SCRAPING ENGINE STARTED
+2026-11-26 21:11:58,966 | INFO | Target: 100000
+2026-11-26 21:11:58,966 | INFO | Workers: 120
+2026-11-26 21:11:58,967 | INFO | Per-domain workers: 5
+2026-11-26 21:11:58,967 | INFO | =================================================================
+2026-11-26 21:14:29,278 | INFO | Progress | Articles: 1815/100000 | Remaining: 98185 | URL states: {'completed': 1764, 'duplicate': 24, 'pending': 225957, 'processing': 120, 'retry': 294, 'skipped': 219} | Stats: {'processed': 100, 'saved': 88, 'failed': 0, 'duplicates': 2, 'skipped': 10}
+2026-11-26 21:18:11,366 | INFO | Progress | Articles: 1878/100000 | Remaining: 98122 | URL states: {'completed': 1827, 'duplicate': 26, 'pending': 225857, 'processing': 120, 'retry': 294, 'skipped': 254} | Stats: {'processed': 200, 'saved': 151, 'failed': 0, 'duplicates': 4, 'skipped': 45}
+2026-11-26 21:23:11,281 | INFO | Progress | Articles: 1956/100000 | Remaining: 98044 | URL states: {'completed': 1905, 'duplicate': 26, 'pending': 225758, 'processing': 119, 'retry': 294, 'skipped': 276} | Stats: {'processed': 300, 'saved': 229, 'failed': 0, 'duplicates': 4, 'skipped': 67}
+2026-11-26 21:28:11,610 | INFO | Progress | Articles: 2029/100000 | Remaining: 97971 | URL states: {'completed': 1978, 'duplicate': 28, 'pending': 225658, 'processing': 119, 'retry': 294, 'skipped': 301} | Stats: {'processed': 400, 'saved': 302, 'failed': 0, 'duplicates': 6, 'skipped': 92}
+2026-11-26 21:33:11,289 | INFO | Progress | Articles: 2114/100000 | Remaining: 97886 | URL states: {'completed': 2063, 'duplicate': 31, 'pending': 225557, 'processing': 120, 'retry': 294, 'skipped': 313} | Stats: {'processed': 500, 'saved': 387, 'failed': 0, 'duplicates': 9, 'skipped': 104}
+2026-11-26 21:35:48,544 | WARNING | Stop signal received.
+2026-11-26 21:35:50,246 | INFO | Scraping engine stopped.
+2026-11-26 21:35:50,281 | INFO | Final database counts: {'articles': 2118, 'url_states': {'completed': 2067, 'duplicate': 31, 'pending': 225557, 'processing': 115, 'retry': 294, 'skipped': 314}}
+2026-11-26 21:35:50,281 | INFO | Final scraping statistics: {'processed': 620, 'saved': 391, 'failed': 0, 'duplicates': 9, 'skipped': 105}
+2026-11-26 21:35:50,286 | INFO | Generating final outputs...
+2026-11-26 21:35:50,287 | INFO | Exporting final CSV...
+2026-11-26 21:35:50,869 | INFO | Outputs updated | Articles: 2118 | Remaining: 97882
+2026-11-26 21:35:50,873 | INFO | ======================================================================
+2026-11-26 21:35:50,874 | INFO | SCRAPING FINAL REPORT
+2026-11-26 21:35:50,874 | INFO | ======================================================================
+2026-11-26 21:35:50,874 | INFO | Valid unique articles: 2118
+2026-11-26 21:35:50,874 | INFO | Target: 100000
+2026-11-26 21:35:50,875 | INFO | Remaining: 97882
+2026-11-26 21:35:50,875 | WARNING | TARGET NOT REACHED: 97882 more articles required.
+2026-11-26 21:35:50,905 | INFO | Final database counts: {'articles': 2118, 'url_states': {'completed': 2067, 'duplicate': 31, 'pending': 225557, 'processing': 115, 'retry': 294, 'skipped': 314}}
+2026-11-26 21:35:50,906 | INFO | Scraping process finished.

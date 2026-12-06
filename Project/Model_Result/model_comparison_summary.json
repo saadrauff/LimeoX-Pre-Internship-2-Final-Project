@@ -1,0 +1,700 @@
+
+{
+  "project": "News Article Classification",
+  "report_type": "Final Model Experimentation and Selection Report",
+  "version": "1.0",
+  "random_seed": 42,
+
+  "project_objective": {
+    "description": "To develop and evaluate machine learning and deep learning approaches for automatically categorizing news articles using their titles and summaries.",
+    "input_features": [
+      "title",
+      "summary"
+    ],
+    "objective": "Compare different clustering strategies and transformer-based classification models, then select the most suitable model for final submission.",
+    "selection_approach": "The final model was selected by considering classification performance, category coverage, labeling reliability, inference requirements, and suitability for the intended classification task rather than choosing solely by the highest accuracy."
+  },
+
+  "experiments": [
+    {
+      "experiment_id": 1,
+      "experiment_name": "TF-IDF K-Means + RoBERTa",
+      "notebook": "Tfidf K-Means",
+      "clustering": {
+        "algorithm": "K-Means",
+        "feature_extraction": "TF-IDF",
+        "number_of_categories": 5,
+        "categories": [
+          "Entertainment",
+          "Health",
+          "Lifestyle",
+          "Science",
+          "Technology"
+        ]
+      },
+      "classification": {
+        "model": "roberta-base",
+        "architecture": "RoBERTa",
+        "num_labels": 5,
+        "input_features": [
+          "title",
+          "summary"
+        ],
+        "max_length": 256,
+        "epochs": 6,
+        "training_batch_size": 32,
+        "evaluation_batch_size": 64,
+        "learning_rate": 0.00002,
+        "scheduler": "Cosine",
+        "warmup_ratio": 0.1,
+        "weight_decay": 0.01,
+        "mixed_precision": "FP16",
+        "best_model_selection_metric": "validation_macro_f1"
+      },
+      "dataset": {
+        "raw_articles": 109949,
+        "excluded_unclustered_articles": 2360,
+        "clustered_articles": 107589,
+        "deduplicated_articles": 107583,
+        "split_ratio": "70/15/15",
+        "random_seed": 42,
+        "train_articles": 75308,
+        "validation_articles": 16137,
+        "test_articles": 16138
+      },
+      "class_balancing": {
+        "method": "Smoothed inverse-frequency weighted cross-entropy loss",
+        "applied_to": "Training set only",
+        "power_alpha": 0.65,
+        "undersampling": false,
+        "description": "Class weights were calculated from the training-set distribution and applied through weighted cross-entropy loss to reduce the effect of class imbalance without removing majority-class samples."
+      },
+      "training_history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.5246,
+          "validation_loss": 0.3311,
+          "validation_accuracy": 0.9098,
+          "validation_macro_f1": 0.8487
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.2886,
+          "validation_loss": 0.2811,
+          "validation_accuracy": 0.9246,
+          "validation_macro_f1": 0.8667
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.2075,
+          "validation_loss": 0.3266,
+          "validation_accuracy": 0.9358,
+          "validation_macro_f1": 0.8845
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.1390,
+          "validation_loss": 0.3763,
+          "validation_accuracy": 0.9320,
+          "validation_macro_f1": 0.8811
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.0905,
+          "validation_loss": 0.4650,
+          "validation_accuracy": 0.9395,
+          "validation_macro_f1": 0.8913
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.0629,
+          "validation_loss": 0.4876,
+          "validation_accuracy": 0.9413,
+          "validation_macro_f1": 0.8948
+        }
+      ],
+      "training_performance": {
+        "training_accuracy": 0.9910,
+        "training_macro_f1": 0.9859,
+        "best_validation_epoch": 6,
+        "best_validation_accuracy": 0.9413,
+        "best_validation_macro_f1": 0.8948
+      },
+      "test_performance": {
+        "test_samples": 16138,
+        "accuracy": 0.9399,
+        "macro_precision": 0.8926,
+        "macro_recall": 0.8878,
+        "macro_f1": 0.8901,
+        "weighted_precision": 0.9400,
+        "weighted_recall": 0.9399,
+        "weighted_f1": 0.9399,
+        "class_performance": {
+          "Entertainment": {
+            "precision": 0.8870,
+            "recall": 0.8573,
+            "f1_score": 0.8719,
+            "support": 925
+          },
+          "Health": {
+            "precision": 0.9011,
+            "recall": 0.8734,
+            "f1_score": 0.8870,
+            "support": 1043
+          },
+          "Lifestyle": {
+            "precision": 0.8960,
+            "recall": 0.9052,
+            "f1_score": 0.9005,
+            "support": 2541
+          },
+          "Science": {
+            "precision": 0.8091,
+            "recall": 0.8321,
+            "f1_score": 0.8204,
+            "support": 917
+          },
+          "Technology": {
+            "precision": 0.9700,
+            "recall": 0.9710,
+            "f1_score": 0.9705,
+            "support": 10712
+          }
+        }
+      },
+      "evaluation": {
+        "strengths": [
+          "Provides the required five-category classification structure.",
+          "Keeps Health and Lifestyle as separate categories.",
+          "Achieves 93.99% test accuracy and 0.8901 macro F1.",
+          "Uses weighted cross-entropy to address class imbalance without undersampling.",
+          "Does not require an additional class-specific probability multiplier during inference.",
+          "Uses title and summary as classification inputs."
+        ],
+        "selection_status": "selected",
+        "decision": "Selected as the final submission model because it provides the most suitable balance between category coverage, classification performance, class-balancing strategy, and inference simplicity."
+      }
+    },
+
+    {
+      "experiment_id": 2,
+      "experiment_name": "Semantic K-Means + RoBERTa",
+      "clustering": {
+        "algorithm": "K-Means",
+        "feature_extraction": "Semantic dense embeddings",
+        "number_of_categories": 6,
+        "categories": [
+          "Business",
+          "Entertainment",
+          "Health",
+          "Science",
+          "Society",
+          "Technology"
+        ]
+      },
+      "classification": {
+        "model": "roberta-base",
+        "architecture": "RoBERTa",
+        "num_labels": 6,
+        "input_features": [
+          "title",
+          "summary"
+        ],
+        "max_length": 256,
+        "epochs": 6,
+        "training_batch_size": 32,
+        "evaluation_batch_size": 64,
+        "learning_rate": 0.00002,
+        "scheduler": "Cosine",
+        "warmup_ratio": 0.1,
+        "mixed_precision": "FP16"
+      },
+      "dataset": {
+        "deduplicated_articles": 107583,
+        "training_articles_after_balancing": 60464,
+        "validation_articles": 16137,
+        "test_articles": 16138,
+        "balancing_strategy": "Class capping",
+        "technology_class_cap": 35000,
+        "training_class_distribution": {
+          "Technology": 35000,
+          "Entertainment": 7732,
+          "Health": 5810,
+          "Science": 5074,
+          "Society": 4580,
+          "Business": 2268
+        }
+      },
+      "training_history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.689099,
+          "validation_loss": 0.421817,
+          "validation_accuracy": 0.8489,
+          "validation_macro_f1": 0.7778
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.333133,
+          "validation_loss": 0.349120,
+          "validation_accuracy": 0.8867,
+          "validation_macro_f1": 0.8160
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.225516,
+          "validation_loss": 0.318332,
+          "validation_accuracy": 0.9125,
+          "validation_macro_f1": 0.8580
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.144530,
+          "validation_loss": 0.321668,
+          "validation_accuracy": 0.9309,
+          "validation_macro_f1": 0.8761
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.095732,
+          "validation_loss": 0.372668,
+          "validation_accuracy": 0.9308,
+          "validation_macro_f1": 0.8755
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.067893,
+          "validation_loss": 0.390740,
+          "validation_accuracy": 0.9299,
+          "validation_macro_f1": 0.8740
+        }
+      ],
+      "training_performance": {
+        "training_accuracy": 0.9792,
+        "training_macro_f1": 0.9712,
+        "best_validation_epoch": 4,
+        "best_validation_accuracy": 0.9309,
+        "best_validation_macro_f1": 0.8761
+      },
+      "test_performance": {
+        "test_samples": 16138,
+        "accuracy": 0.9304,
+        "macro_precision": 0.8567,
+        "macro_recall": 0.8973,
+        "macro_f1": 0.8759,
+        "weighted_precision": 0.9334,
+        "weighted_recall": 0.9304,
+        "weighted_f1": 0.9315,
+        "class_performance": {
+          "Business": {
+            "precision": 0.7406,
+            "recall": 0.8519,
+            "f1_score": 0.7923,
+            "support": 486
+          },
+          "Entertainment": {
+            "precision": 0.8455,
+            "recall": 0.9016,
+            "f1_score": 0.8727,
+            "support": 1657
+          },
+          "Health": {
+            "precision": 0.8916,
+            "recall": 0.9116,
+            "f1_score": 0.9015,
+            "support": 1245
+          },
+          "Science": {
+            "precision": 0.8472,
+            "recall": 0.9173,
+            "f1_score": 0.8808,
+            "support": 1088
+          },
+          "Society": {
+            "precision": 0.8368,
+            "recall": 0.8522,
+            "f1_score": 0.8444,
+            "support": 981
+          },
+          "Technology": {
+            "precision": 0.9784,
+            "recall": 0.9492,
+            "f1_score": 0.9636,
+            "support": 10681
+          }
+        }
+      },
+      "evaluation": {
+        "strengths": [
+          "Uses semantic embeddings to represent contextual meaning.",
+          "Provides six categories, including Business and Society.",
+          "Achieves 93.04% test accuracy."
+        ],
+        "limitations": [
+          "Its test accuracy and macro F1 are lower than the selected TF-IDF K-Means + RoBERTa model.",
+          "Business has comparatively weaker classification performance.",
+          "Training data was reduced through class capping."
+        ],
+        "selection_status": "not_selected",
+        "decision": "Not selected because its overall test performance was lower than the selected model and its category structure was not the preferred final classification structure."
+      }
+    },
+
+    {
+      "experiment_id": 3,
+      "experiment_name": "Hybrid K-Means + RoBERTa",
+      "clustering": {
+        "algorithm": "K-Means",
+        "feature_extraction": "Hybrid TF-IDF and semantic features",
+        "number_of_categories": 4,
+        "categories": [
+          "Business",
+          "Entertainment",
+          "Science",
+          "Technology"
+        ]
+      },
+      "classification": {
+        "model": "roberta-base",
+        "architecture": "RoBERTa",
+        "num_labels": 4,
+        "input_features": [
+          "title",
+          "summary"
+        ],
+        "epochs": 6
+      },
+      "dataset": {
+        "total_articles": 107583,
+        "split_ratio": "70/15/15",
+        "test_articles": 16139
+      },
+      "class_balancing": {
+        "method": "Weighted loss",
+        "additional_calibration": "Threshold calibration",
+        "business_probability_multiplier": 0.44,
+        "description": "Class balancing was combined with probability calibration to improve the prediction behavior of the Business category."
+      },
+      "validation_history": [
+        {
+          "epoch": 1,
+          "validation_accuracy": 0.9203,
+          "validation_macro_f1": 0.8507
+        },
+        {
+          "epoch": 2,
+          "validation_accuracy": 0.9251,
+          "validation_macro_f1": 0.8666
+        },
+        {
+          "epoch": 3,
+          "validation_accuracy": 0.9377,
+          "validation_macro_f1": 0.8814
+        },
+        {
+          "epoch": 4,
+          "validation_accuracy": 0.9382,
+          "validation_macro_f1": 0.8878
+        },
+        {
+          "epoch": 5,
+          "validation_accuracy": 0.9392,
+          "validation_macro_f1": 0.8867
+        },
+        {
+          "epoch": 6,
+          "validation_accuracy": 0.9390,
+          "validation_macro_f1": 0.8880
+        }
+      ],
+      "training_performance": {
+        "best_validation_accuracy_epoch": 5,
+        "best_validation_accuracy": 0.9392,
+        "best_validation_macro_f1_epoch": 6,
+        "best_validation_macro_f1": 0.8880
+      },
+      "test_performance": {
+        "test_samples": 16139,
+        "accuracy": 0.9407,
+        "macro_precision": 0.8892,
+        "macro_recall": 0.9081,
+        "macro_f1": 0.8982,
+        "weighted_precision": 0.9412,
+        "weighted_recall": 0.9407,
+        "weighted_f1": 0.9409,
+        "class_performance": {
+          "Business": {
+            "precision": 0.7531,
+            "recall": 0.8291,
+            "f1_score": 0.7893,
+            "support": 515
+          },
+          "Entertainment": {
+            "precision": 0.9337,
+            "recall": 0.9507,
+            "f1_score": 0.9421,
+            "support": 1764
+          },
+          "Science": {
+            "precision": 0.9069,
+            "recall": 0.8919,
+            "f1_score": 0.8993,
+            "support": 3441
+          },
+          "Technology": {
+            "precision": 0.9631,
+            "recall": 0.9606,
+            "f1_score": 0.9619,
+            "support": 10419
+          }
+        }
+      },
+      "evaluation": {
+        "strengths": [
+          "Achieves 94.07% test accuracy.",
+          "Achieves 0.8982 test macro F1, which is higher than the selected model.",
+          "Hybrid features combine lexical and semantic information."
+        ],
+        "limitations": [
+          "Uses four categories rather than the five-category structure selected for the final task.",
+          "Does not provide separate Health and Lifestyle categories.",
+          "Requires a Business probability multiplier of 0.44 during inference."
+        ],
+        "selection_status": "not_selected",
+        "decision": "Although this experiment achieved better test accuracy and macro F1 than the selected model, it was not chosen because its four-category structure did not meet the preferred final category coverage and its inference process required additional Business-specific probability calibration."
+      }
+    },
+
+    {
+      "experiment_id": 4,
+      "experiment_name": "Hybrid Hierarchical Clustering + DistilBERT",
+      "clustering": {
+        "algorithm": "Agglomerative Hierarchical Clustering",
+        "feature_extraction": "Hybrid TF-IDF and semantic feature fusion",
+        "semantic_embedding_dimension": 384,
+        "tfidf_svd_dimension": 100,
+        "combined_feature_dimension": 484,
+        "semantic_weight": 0.70,
+        "tfidf_weight": 0.30,
+        "pca_components": 50,
+        "number_of_microclusters": 12,
+        "categories": [
+          "Politics",
+          "Science",
+          "Sports",
+          "Technology"
+        ]
+      },
+      "classification": {
+        "model": "distilbert-base-multilingual-cased",
+        "architecture": "DistilBERT",
+        "num_labels": 4,
+        "input_features": [
+          "title",
+          "summary"
+        ],
+        "max_length": 128,
+        "epochs": 5,
+        "training_batch_size": 8,
+        "learning_rate": 0.00002,
+        "loss_function": "Weighted cross-entropy"
+      },
+      "dataset": {
+        "raw_articles": 109949,
+        "excluded_articles": 2360,
+        "clustered_articles": 107589,
+        "class_distribution": {
+          "Technology": 82472,
+          "Science": 11112,
+          "Sports": 7345,
+          "Politics": 6660
+        },
+        "split_ratio": "70/15/15",
+        "random_seed": 42,
+        "train_articles": 75312,
+        "validation_articles": 16138,
+        "test_articles": 16139
+      },
+      "test_performance": {
+        "test_samples": 16139,
+        "accuracy": 0.95539,
+        "macro_precision": 0.916274,
+        "macro_recall": 0.897224,
+        "macro_f1": 0.906100,
+        "weighted_precision": 0.954231,
+        "weighted_recall": 0.955388,
+        "weighted_f1": 0.954633,
+        "class_performance": {
+          "Politics": {
+            "precision": 0.808081,
+            "recall": 0.720721,
+            "f1_score": 0.761905,
+            "support": 999
+          },
+          "Science": {
+            "precision": 0.913175,
+            "recall": 0.902220,
+            "f1_score": 0.907664,
+            "support": 1667
+          },
+          "Sports": {
+            "precision": 0.974038,
+            "recall": 0.987296,
+            "f1_score": 0.980622,
+            "support": 1102
+          },
+          "Technology": {
+            "precision": 0.969801,
+            "recall": 0.978660,
+            "f1_score": 0.974210,
+            "support": 12371
+          }
+        },
+        "confusion_matrix": {
+          "label_order": [
+            "Politics",
+            "Science",
+            "Sports",
+            "Technology"
+          ],
+          "values": [
+            [720, 32, 8, 239],
+            [32, 1504, 3, 128],
+            [3, 1, 1088, 10],
+            [136, 110, 18, 12107]
+          ],
+          "image_path": "Model_Result/confusion_matrix.png"
+        }
+      },
+      "evaluation": {
+        "labeling_quality": "Problematic",
+        "identified_issue": "Incorrect category assignments were identified during dataset label validation. This indicates that some articles were assigned incorrect or misleading category labels.",
+        "impact": [
+          "The classifier may learn incorrect category relationships from mislabeled training examples.",
+          "High test metrics alone cannot establish the reliability of a dataset when its labels contain errors.",
+          "The model may reproduce incorrect category assignments learned from the dataset."
+        ],
+        "strengths": [
+          "Achieves the highest reported test accuracy among the four experiments.",
+          "Achieves the highest reported test macro F1 among the four experiments.",
+          "Uses hybrid features with hierarchical clustering."
+        ],
+        "limitations": [
+          "Labeling quality concerns reduce confidence in the reliability of the evaluation.",
+          "Uses a four-category structure that differs from the selected final category structure."
+        ],
+        "selection_status": "not_recommended_due_to_labeling_issues",
+        "decision": "Not recommended for final submission despite its strong numerical results because incorrect category assignments were identified in its labeled dataset. The reliability of the labels is essential for trustworthy training and evaluation, so its high accuracy and macro F1 cannot be considered sufficient evidence of a reliable final model."
+      }
+    }
+  ],
+
+  "comparative_evaluation": {
+    "test_metrics": {
+      "TF-IDF K-Means + RoBERTa": {
+        "accuracy": 0.9399,
+        "macro_f1": 0.8901,
+        "weighted_f1": 0.9399,
+        "categories": 5
+      },
+      "Semantic K-Means + RoBERTa": {
+        "accuracy": 0.9304,
+        "macro_f1": 0.8759,
+        "weighted_f1": 0.9315,
+        "categories": 6
+      },
+      "Hybrid K-Means + RoBERTa": {
+        "accuracy": 0.9407,
+        "macro_f1": 0.8982,
+        "weighted_f1": 0.9409,
+        "categories": 4
+      },
+      "Hybrid Hierarchical + DistilBERT": {
+        "accuracy": 0.95539,
+        "macro_f1": 0.9061,
+        "weighted_f1": 0.954633,
+        "categories": 4,
+        "labeling_quality": "Problematic"
+      }
+    },
+    "comparison_notes": [
+      "The four experiments use different category structures, so their metrics should be interpreted alongside their respective classification objectives.",
+      "Hybrid Hierarchical + DistilBERT achieved the highest reported numerical metrics, but its identified labeling issue makes its evaluation less trustworthy for final selection.",
+      "Hybrid K-Means + RoBERTa achieved better test accuracy and macro F1 than the selected model, but it used only four categories and required an additional Business probability multiplier during inference.",
+      "Semantic K-Means + RoBERTa used six categories but achieved lower test accuracy and macro F1 than the selected model.",
+      "TF-IDF K-Means + RoBERTa provides the preferred five-category structure, separates Health and Lifestyle, achieves strong test performance, and has a simpler inference process."
+    ]
+  },
+
+  "final_model_selection": {
+    "selected_experiment_id": 1,
+    "selected_model": "TF-IDF K-Means + RoBERTa",
+    "notebook": "Tfidf K-Means",
+    "clustering_algorithm": "K-Means",
+    "feature_extraction": "TF-IDF",
+    "classification_model": "roberta-base",
+    "number_of_categories": 5,
+    "categories": [
+      "Entertainment",
+      "Health",
+      "Lifestyle",
+      "Science",
+      "Technology"
+    ],
+    "test_accuracy": 0.9399,
+    "test_macro_f1": 0.8901,
+    "test_weighted_f1": 0.9399,
+    "selection_reasons": [
+      {
+        "criterion": "Required category coverage",
+        "reason": "The selected model provides five categories and keeps Health and Lifestyle separate, matching the preferred final classification structure. The Hybrid K-Means and Hybrid Hierarchical experiments use only four categories."
+      },
+      {
+        "criterion": "Comparison with Semantic K-Means",
+        "reason": "The selected model achieved 93.99% test accuracy and 0.8901 macro F1, compared with 93.04% accuracy and 0.8759 macro F1 from Semantic K-Means. Therefore, the selected model demonstrated stronger overall test performance."
+      },
+      {
+        "criterion": "Comparison with Hybrid K-Means",
+        "reason": "Hybrid K-Means achieved slightly higher test accuracy of 94.07% and macro F1 of 0.8982. However, it provides only four categories and requires a Business probability multiplier of 0.44 during inference. The selected model was preferred because it provides the required five-category coverage without this additional class-specific calibration."
+      },
+      {
+        "criterion": "Comparison with Hybrid Hierarchical",
+        "reason": "Hybrid Hierarchical achieved 95.54% test accuracy and 0.9061 macro F1, the highest reported metrics. However, incorrect category assignments were identified during label validation. This labeling problem reduces confidence in the reliability of its training labels and evaluation results, so it was not recommended for final submission."
+      },
+      {
+        "criterion": "Class imbalance handling",
+        "reason": "The selected model uses smoothed inverse-frequency weighted cross-entropy loss with alpha 0.65 on the training set, reducing the influence of class imbalance without undersampling the majority class."
+      },
+      {
+        "criterion": "Inference simplicity",
+        "reason": "The selected model does not require an additional class-specific probability multiplier during prediction, making its inference process more straightforward than the Hybrid K-Means approach."
+      },
+      {
+        "criterion": "Overall suitability",
+        "reason": "Considering category requirements, test performance, class-balancing strategy, labeling reliability, and inference simplicity together, TF-IDF K-Means + RoBERTa offers the most suitable overall solution for the intended final submission."
+      }
+    ],
+    "final_decision": "The TF-IDF K-Means + RoBERTa model is selected as the final submission model. The selection is based on its suitability for the required five-category classification task and its balanced combination of reliable evaluation, strong classification performance, class-imbalance handling, and straightforward inference. It is not claimed to have the highest numerical accuracy among all experiments; rather, it is the most appropriate model for the defined final requirements."
+  },
+
+  "submission_artifacts": {
+    "save_selected_model_only": true,
+    "selected_model": {
+      "name": "TF-IDF K-Means + RoBERTa",
+      "save_weights": true,
+      "save_tokenizer": true,
+      "save_model_configuration": true,
+      "save_label_mapping": true
+    },
+    "other_experiments": {
+      "save_model_weights": false,
+      "save_tokenizers": false,
+      "retain_experiment_metrics_in_this_report": true,
+      "description": "The other three experiments are documented for comparison and experimentation history. Their trained model weights are not required for the final submission."
+    },
+    "report": {
+      "file": "summary.json",
+      "description": "Contains the four experiment configurations, evaluation results, comparison, and final model selection rationale."
+    }
+  }
+}
